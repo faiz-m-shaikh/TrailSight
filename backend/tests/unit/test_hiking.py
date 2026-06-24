@@ -72,7 +72,18 @@ def test_all_zero_weights_are_rejected() -> None:
         HikingWeights(temperature=0, wind=0, precipitation=0, visibility=0, cloud_cover=0)
 
 
+def test_best_window_avoids_afternoon_rain() -> None:
+    hours = [make_hour(START + timedelta(hours=i), precipitation_mm=4 if i >= 5 else 0)
+             for i in range(10)]  # fmt: skip
+    result = best_window(hours, 4, START, START + timedelta(hours=10))
+    assert result is not None
+    assert result.window_end <= START + timedelta(hours=5)
 
 
+def test_best_window_is_none_when_the_hike_does_not_fit() -> None:
+    assert best_window(make_hours(10), 6, START, START + timedelta(hours=5)) is None
 
 
+def test_naismith_duration() -> None:
+    assert estimate_duration_hours(10_000, 600) == pytest.approx(3)
+    assert estimate_duration_hours(10_000, None) == pytest.approx(2)
