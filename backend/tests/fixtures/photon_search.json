@@ -1,0 +1,88 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "N",
+    "osm_id": 1744903493,
+    "osm_key": "natural",
+    "osm_value": "volcano",
+    "type": "other",
+    "name": "Mount Rainier",
+    "county": "Pierce",
+    "state": "Washington",
+    "country": "United States",
+    "countrycode": "US"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.7575158,
+     46.8522029
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "R",
+    "osm_id": 1399219,
+    "osm_key": "leisure",
+    "osm_value": "nature_reserve",
+    "type": "other",
+    "name": "Mount Rainier National Park",
+    "county": "Pierce",
+    "state": "Washington",
+    "country": "United States",
+    "postcode": "98352",
+    "countrycode": "US",
+    "extent": [
+     -121.9796972,
+     47.000608,
+     -121.4428388,
+     46.7079952
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.7063343,
+     46.854338
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "osm_type": "W",
+    "osm_id": 172874214,
+    "osm_key": "amenity",
+    "osm_value": "school",
+    "type": "house",
+    "name": "Mount Rainier High School",
+    "street": "Emmett Lane South",
+    "locality": "Central Des Moines",
+    "city": "Des Moines",
+    "county": "King",
+    "state": "Washington",
+    "country": "United States",
+    "postcode": "98198",
+    "countrycode": "US",
+    "extent": [
+     -122.309268,
+     47.4020964,
+     -122.3053122,
+     47.397662
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.3072339,
+     47.3994952
+    ]
+   }
+  }
+ ]
+}
