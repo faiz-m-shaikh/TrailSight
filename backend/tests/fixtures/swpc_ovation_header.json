@@ -1,0 +1,6 @@
+{
+ "Observation Time": "2026-12-27T20:17:00Z",
+ "Forecast Time": "2026-12-27T21:21:00Z",
+ "Data Format": "[Longitude, Latitude, Aurora]",
+ "type": "MultiPoint"
+}

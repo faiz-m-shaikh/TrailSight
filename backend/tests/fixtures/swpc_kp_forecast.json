@@ -1,0 +1,182 @@
+[
+ {
+  "time_tag": "2026-12-26T09:00:00",
+  "kp": 1.0,
+  "observed": "observed",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-26T12:00:00",
+  "kp": 0.67,
+  "observed": "observed",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-26T15:00:00",
+  "kp": 1.33,
+  "observed": "observed",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-26T18:00:00",
+  "kp": 2.33,
+  "observed": "observed",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-26T21:00:00",
+  "kp": 1.67,
+  "observed": "observed",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-27T00:00:00",
+  "kp": 1.33,
+  "observed": "observed",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-27T03:00:00",
+  "kp": 1.33,
+  "observed": "observed",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-27T06:00:00",
+  "kp": 1.33,
+  "observed": "observed",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-27T09:00:00",
+  "kp": 1.33,
+  "observed": "observed",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-27T12:00:00",
+  "kp": 1.0,
+  "observed": "observed",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-27T15:00:00",
+  "kp": 1.0,
+  "observed": "observed",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-27T18:00:00",
+  "kp": 3.0,
+  "observed": "estimated",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-27T21:00:00",
+  "kp": 3.67,
+  "observed": "estimated",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-28T00:00:00",
+  "kp": 1.67,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-28T03:00:00",
+  "kp": 1.33,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-28T06:00:00",
+  "kp": 1.33,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-28T09:00:00",
+  "kp": 1.33,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-28T12:00:00",
+  "kp": 1.33,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-28T15:00:00",
+  "kp": 1.33,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-28T18:00:00",
+  "kp": 1.67,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-28T21:00:00",
+  "kp": 1.67,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-29T00:00:00",
+  "kp": 1.67,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-29T03:00:00",
+  "kp": 1.67,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-29T06:00:00",
+  "kp": 1.67,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-29T09:00:00",
+  "kp": 1.33,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-29T12:00:00",
+  "kp": 0.67,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-29T15:00:00",
+  "kp": 0.67,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-29T18:00:00",
+  "kp": 1.67,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-29T21:00:00",
+  "kp": 1.67,
+  "observed": "predicted",
+  "noaa_scale": null
+ },
+ {
+  "time_tag": "2026-12-30T00:00:00",
+  "kp": 1.67,
+  "observed": "predicted",
+  "noaa_scale": null
+ }
+]
