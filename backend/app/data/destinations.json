@@ -1,0 +1,1109 @@
+{
+ "note": "Curated public destinations. Coordinates from OpenStreetMap (ODbL) or GeoNames (CC BY), elevation from Terrain Tiles. Activity tags are editorial.",
+ "destinations": [
+  {
+   "source_ref": "geonames:6690180",
+   "name": "El Chaltén",
+   "kind": "place",
+   "region": "Santa Cruz",
+   "country": "Argentina",
+   "latitude": -49.3299,
+   "longitude": -72.88605,
+   "elevation_m": 401,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5883649",
+   "name": "Algonquin Provincial Park",
+   "kind": "park",
+   "region": "Ontario",
+   "country": "Canada",
+   "latitude": 45.75012,
+   "longitude": -78.49956,
+   "elevation_m": 425,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5922111",
+   "name": "Churchill",
+   "kind": "place",
+   "region": "Manitoba",
+   "country": "Canada",
+   "latitude": 58.76811,
+   "longitude": -94.16674,
+   "elevation_m": 5,
+   "activities": [
+    "aurora"
+   ]
+  },
+  {
+   "source_ref": "geonames:7302396",
+   "name": "Gros Morne National Park",
+   "kind": "park",
+   "region": "Newfoundland and Labrador",
+   "country": "Canada",
+   "latitude": 49.6125,
+   "longitude": -57.53139,
+   "elevation_m": 531,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:6180550",
+   "name": "Whitehorse",
+   "kind": "place",
+   "region": "Yukon",
+   "country": "Canada",
+   "latitude": 60.71611,
+   "longitude": -135.05376,
+   "elevation_m": 646,
+   "activities": [
+    "aurora"
+   ]
+  },
+  {
+   "source_ref": "geonames:6185377",
+   "name": "Yellowknife",
+   "kind": "place",
+   "region": "Northwest Territories",
+   "country": "Canada",
+   "latitude": 62.45411,
+   "longitude": -114.37248,
+   "elevation_m": 167,
+   "activities": [
+    "aurora"
+   ]
+  },
+  {
+   "source_ref": "geonames:3871781",
+   "name": "San Pedro de Atacama",
+   "kind": "place",
+   "region": "Antofagasta",
+   "country": "Chile",
+   "latitude": -22.9111,
+   "longitude": -68.20113,
+   "elevation_m": 2443,
+   "activities": [
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:7536052",
+   "name": "Torres del Paine",
+   "kind": "place",
+   "region": "Region of Magallanes",
+   "country": "Chile",
+   "latitude": -50.98264,
+   "longitude": -72.49877,
+   "elevation_m": 102,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:638936",
+   "name": "Rovaniemi",
+   "kind": "place",
+   "region": "Lapland",
+   "country": "Finland",
+   "latitude": 66.49897,
+   "longitude": 25.68867,
+   "elevation_m": 106,
+   "activities": [
+    "aurora"
+   ]
+  },
+  {
+   "source_ref": "geonames:3027301",
+   "name": "Chamonix",
+   "kind": "place",
+   "region": "Auvergne-Rhône-Alpes",
+   "country": "France",
+   "latitude": 45.92375,
+   "longitude": 6.86933,
+   "elevation_m": 1041,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:10345299",
+   "name": "Kirkjufellsfoss",
+   "kind": "place",
+   "region": "West",
+   "country": "Iceland",
+   "latitude": 64.92625,
+   "longitude": -23.31101,
+   "elevation_m": 71,
+   "activities": [
+    "aurora",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:3165272",
+   "name": "Tre Cime di Lavaredo",
+   "kind": "place",
+   "region": "Veneto",
+   "country": "Italy",
+   "latitude": 46.619,
+   "longitude": 12.30185,
+   "elevation_m": 2740,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:1283011",
+   "name": "Namche Bazaar",
+   "kind": "place",
+   "region": "Koshi",
+   "country": "Nepal",
+   "latitude": 27.80528,
+   "longitude": 86.71058,
+   "elevation_m": 3433,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:2192136",
+   "name": "Aoraki / Mount Cook",
+   "kind": "mountain",
+   "region": "Canterbury",
+   "country": "New Zealand",
+   "latitude": -43.59513,
+   "longitude": 170.14217,
+   "elevation_m": 3736,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:2180967",
+   "name": "Tongariro National Park",
+   "kind": "park",
+   "region": null,
+   "country": "New Zealand",
+   "latitude": -39.25,
+   "longitude": 175.58333,
+   "elevation_m": 1888,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:3133895",
+   "name": "Tromsø",
+   "kind": "place",
+   "region": "Troms",
+   "country": "Norway",
+   "latitude": 69.6489,
+   "longitude": 18.95508,
+   "elevation_m": 7,
+   "activities": [
+    "aurora"
+   ]
+  },
+  {
+   "source_ref": "geonames:759825",
+   "name": "Rysy",
+   "kind": "mountain",
+   "region": "Lesser Poland",
+   "country": "Poland",
+   "latitude": 49.17907,
+   "longitude": 20.08842,
+   "elevation_m": 2440,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:3188835",
+   "name": "Triglav",
+   "kind": "mountain",
+   "region": "Municipality of Bohinj",
+   "country": "Slovenia",
+   "latitude": 46.37823,
+   "longitude": 13.83671,
+   "elevation_m": 2778,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:3360688",
+   "name": "Table Mountain",
+   "kind": "mountain",
+   "region": "Western Cape",
+   "country": "South Africa",
+   "latitude": -33.96216,
+   "longitude": 18.41352,
+   "elevation_m": 1071,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:2727664",
+   "name": "Abisko",
+   "kind": "place",
+   "region": "Norrbotten County",
+   "country": "Sweden",
+   "latitude": 68.34914,
+   "longitude": 18.82868,
+   "elevation_m": 387,
+   "activities": [
+    "aurora",
+    "hiking"
+   ]
+  },
+  {
+   "source_ref": "geonames:2657928",
+   "name": "Zermatt",
+   "kind": "place",
+   "region": "Valais",
+   "country": "Switzerland",
+   "latitude": 46.01998,
+   "longitude": 7.74863,
+   "elevation_m": 1608,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:2641744",
+   "name": "Ben Nevis",
+   "kind": "mountain",
+   "region": "Scotland",
+   "country": "United Kingdom",
+   "latitude": 56.79656,
+   "longitude": -5.00393,
+   "elevation_m": 1326,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:10104113",
+   "name": "Cairngorms National Park",
+   "kind": "park",
+   "region": "Scotland",
+   "country": "United Kingdom",
+   "latitude": 57.04395,
+   "longitude": -3.60334,
+   "elevation_m": 744,
+   "activities": [
+    "hiking",
+    "aurora",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:2638454",
+   "name": "Scafell Pike",
+   "kind": "mountain",
+   "region": "England",
+   "country": "United Kingdom",
+   "latitude": 54.45426,
+   "longitude": -3.21168,
+   "elevation_m": 962,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:2637569",
+   "name": "Snowdon",
+   "kind": "mountain",
+   "region": "Wales",
+   "country": "United Kingdom",
+   "latitude": 53.0685,
+   "longitude": -4.07623,
+   "elevation_m": 1039,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:4956449",
+   "name": "Acadia National Park",
+   "kind": "park",
+   "region": "Maine",
+   "country": "United States",
+   "latitude": 44.35073,
+   "longitude": -68.24411,
+   "elevation_m": 123,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5534542",
+   "name": "Arches National Park",
+   "kind": "park",
+   "region": "Utah",
+   "country": "United States",
+   "latitude": 38.72254,
+   "longitude": -109.58635,
+   "elevation_m": 1506,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5762546",
+   "name": "Badlands National Park",
+   "kind": "park",
+   "region": "South Dakota",
+   "country": "United States",
+   "latitude": 43.834,
+   "longitude": -102.39395,
+   "elevation_m": 823,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:4957608",
+   "name": "Baxter State Park",
+   "kind": "park",
+   "region": "Maine",
+   "country": "United States",
+   "latitude": 46.09116,
+   "longitude": -68.95644,
+   "elevation_m": 441,
+   "activities": [
+    "hiking",
+    "aurora",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5516970",
+   "name": "Big Bend National Park",
+   "kind": "park",
+   "region": "Texas",
+   "country": "United States",
+   "latitude": 29.29778,
+   "longitude": -103.22985,
+   "elevation_m": 1458,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5414031",
+   "name": "Black Canyon of the Gunnison National Park",
+   "kind": "park",
+   "region": "Colorado",
+   "country": "United States",
+   "latitude": 38.57778,
+   "longitude": -107.72426,
+   "elevation_m": 2106,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5535943",
+   "name": "Bryce Canyon National Park",
+   "kind": "park",
+   "region": "Utah",
+   "country": "United States",
+   "latitude": 37.5839,
+   "longitude": -112.18271,
+   "elevation_m": 2471,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5536441",
+   "name": "Canyonlands National Park",
+   "kind": "park",
+   "region": "Utah",
+   "country": "United States",
+   "latitude": 38.32687,
+   "longitude": -109.87826,
+   "elevation_m": 1548,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5536448",
+   "name": "Capitol Reef National Park",
+   "kind": "park",
+   "region": "Utah",
+   "country": "United States",
+   "latitude": 38.36697,
+   "longitude": -111.2615,
+   "elevation_m": 1988,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5184041",
+   "name": "Cherry Springs State Park",
+   "kind": "park",
+   "region": "Pennsylvania",
+   "country": "United States",
+   "latitude": 41.66284,
+   "longitude": -77.82305,
+   "elevation_m": 701,
+   "activities": [
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:4575434",
+   "name": "Congaree National Park",
+   "kind": "park",
+   "region": "South Carolina",
+   "country": "United States",
+   "latitude": 33.79187,
+   "longitude": -80.74867,
+   "elevation_m": 28,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "osm:relation/1274747",
+   "name": "Crater Lake National Park",
+   "kind": "park",
+   "region": "Oregon",
+   "country": "United States",
+   "latitude": 42.931692,
+   "longitude": -122.1278905,
+   "elevation_m": 1882,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5590125",
+   "name": "Craters of the Moon National Monument",
+   "kind": "park",
+   "region": "Idaho",
+   "country": "United States",
+   "latitude": 43.41657,
+   "longitude": -113.51751,
+   "elevation_m": 1738,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5151630",
+   "name": "Cuyahoga Valley National Park",
+   "kind": "park",
+   "region": "Ohio",
+   "country": "United States",
+   "latitude": 41.26085,
+   "longitude": -81.57116,
+   "elevation_m": 270,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5342048",
+   "name": "Death Valley National Park",
+   "kind": "park",
+   "region": "California",
+   "country": "United States",
+   "latitude": 36.49363,
+   "longitude": -117.09091,
+   "elevation_m": 1461,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5186697",
+   "name": "Delaware Water Gap National Recreation Area",
+   "kind": "park",
+   "region": "Pennsylvania",
+   "country": "United States",
+   "latitude": 41.12646,
+   "longitude": -74.94829,
+   "elevation_m": 100,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:9688796",
+   "name": "Denali National Park",
+   "kind": "park",
+   "region": "Alaska",
+   "country": "United States",
+   "latitude": 63.34111,
+   "longitude": -150.73415,
+   "elevation_m": 814,
+   "activities": [
+    "hiking",
+    "aurora",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:4154663",
+   "name": "Everglades National Park",
+   "kind": "park",
+   "region": "Florida",
+   "country": "United States",
+   "latitude": 25.37217,
+   "longitude": -80.88182,
+   "elevation_m": 1,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5861897",
+   "name": "Fairbanks",
+   "kind": "place",
+   "region": "Alaska",
+   "country": "United States",
+   "latitude": 64.83778,
+   "longitude": -147.71638,
+   "elevation_m": 136,
+   "activities": [
+    "aurora"
+   ]
+  },
+  {
+   "source_ref": "geonames:5654292",
+   "name": "Glacier National Park",
+   "kind": "park",
+   "region": "Montana",
+   "country": "United States",
+   "latitude": 48.68306,
+   "longitude": -113.80031,
+   "elevation_m": 1845,
+   "activities": [
+    "hiking",
+    "aurora",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "osm:relation/183377",
+   "name": "Grand Canyon National Park",
+   "kind": "park",
+   "region": "Arizona",
+   "country": "United States",
+   "latitude": 36.3078548,
+   "longitude": -112.292896,
+   "elevation_m": 1797,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5826327",
+   "name": "Grand Teton National Park",
+   "kind": "park",
+   "region": "Wyoming",
+   "country": "United States",
+   "latitude": 43.79044,
+   "longitude": -110.68176,
+   "elevation_m": 2123,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5505038",
+   "name": "Great Basin National Park",
+   "kind": "park",
+   "region": "Nevada",
+   "country": "United States",
+   "latitude": 38.9461,
+   "longitude": -114.25797,
+   "elevation_m": 3108,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5423782",
+   "name": "Great Sand Dunes National Park",
+   "kind": "park",
+   "region": "Colorado",
+   "country": "United States",
+   "latitude": 37.77654,
+   "longitude": -105.62886,
+   "elevation_m": 2347,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:4626068",
+   "name": "Great Smoky Mountains National Park",
+   "kind": "park",
+   "region": "Tennessee",
+   "country": "United States",
+   "latitude": 35.60065,
+   "longitude": -83.50877,
+   "elevation_m": 1100,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5522544",
+   "name": "Guadalupe Mountains National Park",
+   "kind": "park",
+   "region": "Texas",
+   "country": "United States",
+   "latitude": 31.92301,
+   "longitude": -104.88554,
+   "elevation_m": 2282,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5855369",
+   "name": "Haleakala National Park",
+   "kind": "park",
+   "region": "Hawaii",
+   "country": "United States",
+   "latitude": 20.7204,
+   "longitude": -156.15515,
+   "elevation_m": 2028,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5855796",
+   "name": "Hawai‘i Volcanoes National Park",
+   "kind": "park",
+   "region": "Hawaii",
+   "country": "United States",
+   "latitude": 19.41938,
+   "longitude": -155.2885,
+   "elevation_m": 1241,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:4115424",
+   "name": "Hot Springs National Park",
+   "kind": "park",
+   "region": "Arkansas",
+   "country": "United States",
+   "latitude": 34.51427,
+   "longitude": -93.05085,
+   "elevation_m": 239,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:4997339",
+   "name": "Isle Royale National Park",
+   "kind": "park",
+   "region": "Michigan",
+   "country": "United States",
+   "latitude": 48.01095,
+   "longitude": -88.82842,
+   "elevation_m": 245,
+   "activities": [
+    "hiking",
+    "aurora",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "osm:relation/6145614",
+   "name": "Joshua Tree National Park",
+   "kind": "park",
+   "region": "California",
+   "country": "United States",
+   "latitude": 33.8970672,
+   "longitude": -115.9511158,
+   "elevation_m": 832,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5866065",
+   "name": "Kenai Fjords National Park",
+   "kind": "park",
+   "region": "Alaska",
+   "country": "United States",
+   "latitude": 59.81571,
+   "longitude": -150.10857,
+   "elevation_m": 1094,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:4299731",
+   "name": "Mammoth Cave National Park",
+   "kind": "park",
+   "region": "Kentucky",
+   "country": "United States",
+   "latitude": 37.19758,
+   "longitude": -86.13089,
+   "elevation_m": 192,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5430864",
+   "name": "Mesa Verde National Park",
+   "kind": "park",
+   "region": "Colorado",
+   "country": "United States",
+   "latitude": 37.23905,
+   "longitude": -108.46241,
+   "elevation_m": 2225,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "osm:node/357310459",
+   "name": "Mount Hood",
+   "kind": "mountain",
+   "region": "Oregon",
+   "country": "United States",
+   "latitude": 45.3735129,
+   "longitude": -121.695878,
+   "elevation_m": 3414,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5125979",
+   "name": "Mount Marcy",
+   "kind": "mountain",
+   "region": "New York",
+   "country": "United States",
+   "latitude": 44.11273,
+   "longitude": -73.92378,
+   "elevation_m": 1625,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "osm:relation/1399219",
+   "name": "Mount Rainier National Park",
+   "kind": "park",
+   "region": "Washington",
+   "country": "United States",
+   "latitude": 46.854338,
+   "longitude": -121.7063343,
+   "elevation_m": 2814,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5094284",
+   "name": "Mount Washington",
+   "kind": "mountain",
+   "region": "New Hampshire",
+   "country": "United States",
+   "latitude": 44.27049,
+   "longitude": -71.30346,
+   "elevation_m": 1916,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5566560",
+   "name": "Mt. Lassen Volcanic National Park",
+   "kind": "park",
+   "region": "California",
+   "country": "United States",
+   "latitude": 40.49368,
+   "longitude": -121.40735,
+   "elevation_m": 2163,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "osm:relation/2421537",
+   "name": "North Cascades National Park",
+   "kind": "park",
+   "region": "Washington",
+   "country": "United States",
+   "latitude": 48.8083484,
+   "longitude": -121.406215,
+   "elevation_m": 1533,
+   "activities": [
+    "hiking",
+    "aurora",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "osm:relation/163769",
+   "name": "Olympic National Park",
+   "kind": "park",
+   "region": "Washington",
+   "country": "United States",
+   "latitude": 47.7865324,
+   "longitude": -123.5360503,
+   "elevation_m": 1062,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5006212",
+   "name": "Porcupine Mountains",
+   "kind": "mountain range",
+   "region": "Michigan",
+   "country": "United States",
+   "latitude": 46.76661,
+   "longitude": -89.75016,
+   "elevation_m": 472,
+   "activities": [
+    "hiking",
+    "aurora",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "osm:relation/215231",
+   "name": "Redwood National Park",
+   "kind": "park",
+   "region": "California",
+   "country": "United States",
+   "latitude": 41.7680746,
+   "longitude": -124.0505009,
+   "elevation_m": 478,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5581493",
+   "name": "Rocky Mountain National Park",
+   "kind": "park",
+   "region": "Colorado",
+   "country": "United States",
+   "latitude": 40.34281,
+   "longitude": -105.68364,
+   "elevation_m": 2917,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5312529",
+   "name": "Saguaro National Park",
+   "kind": "park",
+   "region": "Arizona",
+   "country": "United States",
+   "latitude": 32.17871,
+   "longitude": -110.6079,
+   "elevation_m": 1449,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "osm:relation/175060",
+   "name": "Sequoia National Park",
+   "kind": "park",
+   "region": "California",
+   "country": "United States",
+   "latitude": 36.4958407,
+   "longitude": -118.5599194,
+   "elevation_m": 3351,
+   "activities": [
+    "hiking",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:4785275",
+   "name": "Shenandoah National Park",
+   "kind": "park",
+   "region": "Virginia",
+   "country": "United States",
+   "latitude": 38.49177,
+   "longitude": -78.4691,
+   "elevation_m": 835,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5692544",
+   "name": "Theodore Roosevelt National Park",
+   "kind": "park",
+   "region": "North Dakota",
+   "country": "United States",
+   "latitude": 46.95359,
+   "longitude": -103.45922,
+   "elevation_m": 731,
+   "activities": [
+    "hiking",
+    "aurora",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5051518",
+   "name": "Voyageurs National Park",
+   "kind": "park",
+   "region": "Minnesota",
+   "country": "United States",
+   "latitude": 48.48355,
+   "longitude": -92.8381,
+   "elevation_m": 369,
+   "activities": [
+    "hiking",
+    "aurora",
+    "stargazing",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5843642",
+   "name": "Yellowstone National Park",
+   "kind": "park",
+   "region": "Wyoming",
+   "country": "United States",
+   "latitude": 44.42796,
+   "longitude": -110.58846,
+   "elevation_m": 2456,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "osm:relation/1643367",
+   "name": "Yosemite National Park",
+   "kind": "park",
+   "region": "California",
+   "country": "United States",
+   "latitude": 37.8393004,
+   "longitude": -119.5164635,
+   "elevation_m": 3023,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  },
+  {
+   "source_ref": "geonames:5550114",
+   "name": "Zion National Park",
+   "kind": "park",
+   "region": "Utah",
+   "country": "United States",
+   "latitude": 37.29824,
+   "longitude": -113.02644,
+   "elevation_m": 1783,
+   "activities": [
+    "hiking",
+    "exploration"
+   ]
+  }
+ ]
+}
