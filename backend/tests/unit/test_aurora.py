@@ -73,7 +73,20 @@ def test_activity_rises_with_kp_and_latitude() -> None:
     assert kp_needed_for_horizon(30) > 9
 
 
+def test_ovation_counts_poleward_cells_at_reduced_strength() -> None:
+    overhead = activity_from_ovation(grid((55, 10, 50)), 55, 10)
+    on_horizon = activity_from_ovation(grid((59, 10, 50)), 55, 10)
+    behind = activity_from_ovation(grid((51, 10, 50)), 55, 10)
+    assert overhead > on_horizon > behind == 0
 
 
+def test_ovation_is_used_only_near_its_valid_time() -> None:
+    later = sky(time=NOW + timedelta(hours=2))
+    series = kp(3)
+    result = assess_aurora(*FAIRBANKS, [sky(), later], series, grid(valid_at=NOW))
+    assert [h.activity_basis for h in result.hours] == ["ovation", "kp"]
 
 
+def test_without_any_geomagnetic_data_nothing_is_claimed() -> None:
+    result = assess_aurora(*FAIRBANKS, [sky()], [], None)
+    assert (result.level, result.index, result.best_time) == ("Unavailable", 0, None)
