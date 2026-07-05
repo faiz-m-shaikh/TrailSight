@@ -11,4 +11,16 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 
+# Node
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+test-results/
+playwright-report/
+
+# Copied from node_modules at build time
+frontend/public/vendor/
+frontend/public/licences.txt
+
 .DS_Store
