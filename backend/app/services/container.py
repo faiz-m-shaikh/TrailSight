@@ -14,6 +14,9 @@ from app.providers.geocoding import OpenMeteoGeocodingProvider, PhotonProvider
 from app.providers.open_meteo import OpenMeteoProvider
 from app.providers.overpass import OverpassProvider
 from app.providers.swpc import SwpcProvider
+from app.services.assistant.claude import ClaudeEngine
+from app.services.assistant.grounding import GroundingService
+from app.services.assistant.service import AssistantService
 from app.services.aurora import AuroraService
 from app.services.elevation import ElevationService
 from app.services.layers import LayerService
@@ -32,6 +35,8 @@ class Services:
     trails: TrailService
     layers: LayerService
     recommendations: RecommendationService
+    assistant: AssistantService
+    claude: ClaudeEngine | None
 
 
 def build_services(
@@ -50,6 +55,9 @@ def build_services(
     overpass = OverpassProvider(http, settings.overpass_url_list)
     trails = TrailService(overpass, elevation, weather, sessions, settings.hiking_weights)
     recommendations = RecommendationService(sessions, aurora, trails, settings.hiking_weights)
+    key = settings.anthropic_api_key
+    claude = ClaudeEngine(key.get_secret_value(), settings.anthropic_model) if key else None
+    grounding = GroundingService(weather, aurora, trails, locations, recommendations)
     return Services(
         weather=weather,
         aurora=aurora,
@@ -58,4 +66,6 @@ def build_services(
         trails=trails,
         layers=LayerService(http, cache, sessions),
         recommendations=recommendations,
+        assistant=AssistantService(grounding, claude),
+        claude=claude,
     )

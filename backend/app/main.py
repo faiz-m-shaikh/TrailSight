@@ -34,6 +34,8 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
     app.state.sessions = create_session_factory(engine)
     app.state.services = build_services(settings, http, app.state.redis, app.state.sessions)
     yield
+    if app.state.services.claude:
+        await app.state.services.claude.close()
     await http.aclose()
     await app.state.redis.aclose()
     await engine.dispose()
