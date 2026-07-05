@@ -12,6 +12,7 @@ from app.api import (
     health,
     locations,
     recommendations,
+    streams,
     trails,
     weather,
 )
@@ -66,6 +67,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         locations,
         recommendations,
         environmental,
+        streams,
     ):
         api.include_router(module.router)
     app.include_router(api)
