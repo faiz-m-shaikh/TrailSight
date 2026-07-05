@@ -116,5 +116,11 @@ async def test_without_a_key_the_rules_engine_is_named() -> None:
     assert events[0].engine == "rules"
 
 
+async def test_claude_failure_before_any_text_falls_back_to_rules() -> None:
+    events = await run_chat(FakeClaude([], fail=True))
+    assert [getattr(e, "engine", e.type) for e in events] == ["claude", "rules", "delta", "done"]
 
 
+async def test_claude_failure_mid_answer_is_reported() -> None:
+    events = await run_chat(FakeClaude(["Partly"], fail=True))
+    assert [e.type for e in events] == ["meta", "delta", "error"]
