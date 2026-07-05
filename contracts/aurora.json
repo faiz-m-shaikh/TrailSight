@@ -1,0 +1,602 @@
+[
+ {
+  "latitude": 73.19,
+  "longitude": 161.22,
+  "kp": 0.51,
+  "sun": -45.8,
+  "moon": 40.3,
+  "moonLit": 0.74,
+  "cloud": 67.0,
+  "index": 5
+ },
+ {
+  "latitude": -36.0,
+  "longitude": -103.6,
+  "kp": 0.32,
+  "sun": -15.9,
+  "moon": 60.0,
+  "moonLit": 0.64,
+  "cloud": 80.0,
+  "index": 0
+ },
+ {
+  "latitude": 9.35,
+  "longitude": -19.85,
+  "kp": 2.41,
+  "sun": -48.2,
+  "moon": -56.7,
+  "moonLit": 0.46,
+  "cloud": 32.0,
+  "index": 0
+ },
+ {
+  "latitude": -9.34,
+  "longitude": 138.26,
+  "kp": 1.48,
+  "sun": -41.1,
+  "moon": -32.3,
+  "moonLit": 0.18,
+  "cloud": 17.0,
+  "index": 0
+ },
+ {
+  "latitude": 79.8,
+  "longitude": 62.81,
+  "kp": 1.64,
+  "sun": -5.3,
+  "moon": 35.6,
+  "moonLit": 0.73,
+  "cloud": 91.0,
+  "index": 0
+ },
+ {
+  "latitude": 47.41,
+  "longitude": -52.64,
+  "kp": 8.83,
+  "sun": -1.9,
+  "moon": -40.7,
+  "moonLit": 0.75,
+  "cloud": 72.0,
+  "index": 0
+ },
+ {
+  "latitude": 26.51,
+  "longitude": -90.04,
+  "kp": 2.51,
+  "sun": -25.1,
+  "moon": 1.8,
+  "moonLit": 0.8,
+  "cloud": 66.0,
+  "index": 0
+ },
+ {
+  "latitude": 64.45,
+  "longitude": -14.04,
+  "kp": 5.11,
+  "sun": -4.0,
+  "moon": 26.9,
+  "moonLit": 0.49,
+  "cloud": 22.0,
+  "index": 3
+ },
+ {
+  "latitude": 51.28,
+  "longitude": 120.61,
+  "kp": 7.89,
+  "sun": -19.2,
+  "moon": 32.8,
+  "moonLit": 0.48,
+  "cloud": 30.0,
+  "index": 0
+ },
+ {
+  "latitude": -26.66,
+  "longitude": -105.19,
+  "kp": 4.61,
+  "sun": -3.3,
+  "moon": 14.8,
+  "moonLit": 0.08,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": 65.69,
+  "longitude": -111.1,
+  "kp": 6.7,
+  "sun": -47.1,
+  "moon": 18.3,
+  "moonLit": 0.27,
+  "cloud": null,
+  "index": 49
+ },
+ {
+  "latitude": 41.93,
+  "longitude": -130.86,
+  "kp": 2.39,
+  "sun": -8.8,
+  "moon": 53.2,
+  "moonLit": 0.06,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": -66.2,
+  "longitude": -50.32,
+  "kp": 2.25,
+  "sun": -48.8,
+  "moon": -46.2,
+  "moonLit": 0.07,
+  "cloud": null,
+  "index": 1
+ },
+ {
+  "latitude": -17.17,
+  "longitude": -134.0,
+  "kp": 8.42,
+  "sun": -13.3,
+  "moon": 2.8,
+  "moonLit": 0.0,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": -51.53,
+  "longitude": -166.94,
+  "kp": 3.1,
+  "sun": -19.2,
+  "moon": 29.1,
+  "moonLit": 0.11,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": -27.2,
+  "longitude": 18.54,
+  "kp": 5.45,
+  "sun": -47.7,
+  "moon": -28.3,
+  "moonLit": 0.4,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": -1.72,
+  "longitude": -98.81,
+  "kp": 5.95,
+  "sun": -34.2,
+  "moon": -47.8,
+  "moonLit": 0.45,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": 5.33,
+  "longitude": 101.18,
+  "kp": 4.38,
+  "sun": -33.6,
+  "moon": 44.9,
+  "moonLit": 0.34,
+  "cloud": 26.0,
+  "index": 0
+ },
+ {
+  "latitude": 26.26,
+  "longitude": 71.81,
+  "kp": 8.63,
+  "sun": -16.5,
+  "moon": -29.6,
+  "moonLit": 0.13,
+  "cloud": 17.0,
+  "index": 0
+ },
+ {
+  "latitude": 23.44,
+  "longitude": 2.97,
+  "kp": 8.85,
+  "sun": -3.3,
+  "moon": 59.3,
+  "moonLit": 0.23,
+  "cloud": 44.0,
+  "index": 0
+ },
+ {
+  "latitude": -62.53,
+  "longitude": -97.85,
+  "kp": 7.12,
+  "sun": -18.8,
+  "moon": -16.8,
+  "moonLit": 0.68,
+  "cloud": null,
+  "index": 31
+ },
+ {
+  "latitude": -51.58,
+  "longitude": -41.49,
+  "kp": 1.44,
+  "sun": -24.4,
+  "moon": -49.5,
+  "moonLit": 0.1,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": -58.69,
+  "longitude": -171.2,
+  "kp": 6.03,
+  "sun": -27.3,
+  "moon": 4.3,
+  "moonLit": 0.38,
+  "cloud": null,
+  "index": 42
+ },
+ {
+  "latitude": 37.98,
+  "longitude": -23.86,
+  "kp": 4.6,
+  "sun": -20.9,
+  "moon": -53.9,
+  "moonLit": 0.42,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": 67.7,
+  "longitude": 58.79,
+  "kp": 4.32,
+  "sun": -49.0,
+  "moon": 55.3,
+  "moonLit": 0.12,
+  "cloud": 37.0,
+  "index": 45
+ },
+ {
+  "latitude": -27.22,
+  "longitude": 134.76,
+  "kp": 3.71,
+  "sun": -44.7,
+  "moon": -36.2,
+  "moonLit": 0.78,
+  "cloud": 83.0,
+  "index": 0
+ },
+ {
+  "latitude": -65.7,
+  "longitude": 49.43,
+  "kp": 4.17,
+  "sun": -5.5,
+  "moon": 13.6,
+  "moonLit": 0.01,
+  "cloud": 2.0,
+  "index": 7
+ },
+ {
+  "latitude": 69.97,
+  "longitude": -152.44,
+  "kp": 6.79,
+  "sun": -40.4,
+  "moon": 8.6,
+  "moonLit": 0.39,
+  "cloud": 46.0,
+  "index": 58
+ },
+ {
+  "latitude": -13.77,
+  "longitude": -136.18,
+  "kp": 1.1,
+  "sun": -46.0,
+  "moon": 42.0,
+  "moonLit": 0.64,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": -71.18,
+  "longitude": 57.3,
+  "kp": 6.99,
+  "sun": -13.8,
+  "moon": -0.2,
+  "moonLit": 0.36,
+  "cloud": 46.0,
+  "index": 53
+ },
+ {
+  "latitude": -33.31,
+  "longitude": 9.47,
+  "kp": 4.3,
+  "sun": -2.3,
+  "moon": 36.5,
+  "moonLit": 0.93,
+  "cloud": 84.0,
+  "index": 0
+ },
+ {
+  "latitude": -13.83,
+  "longitude": -123.7,
+  "kp": 5.37,
+  "sun": -22.6,
+  "moon": 23.5,
+  "moonLit": 0.7,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": -63.97,
+  "longitude": -116.59,
+  "kp": 4.91,
+  "sun": -9.7,
+  "moon": 47.8,
+  "moonLit": 0.8,
+  "cloud": null,
+  "index": 10
+ },
+ {
+  "latitude": -55.08,
+  "longitude": -73.3,
+  "kp": 2.09,
+  "sun": -16.5,
+  "moon": 21.7,
+  "moonLit": 0.44,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": -50.82,
+  "longitude": 175.21,
+  "kp": 8.72,
+  "sun": -28.8,
+  "moon": -20.5,
+  "moonLit": 0.25,
+  "cloud": null,
+  "index": 42
+ },
+ {
+  "latitude": 63.71,
+  "longitude": -14.06,
+  "kp": 6.33,
+  "sun": -29.8,
+  "moon": 59.4,
+  "moonLit": 0.78,
+  "cloud": null,
+  "index": 43
+ },
+ {
+  "latitude": -2.67,
+  "longitude": 78.79,
+  "kp": 7.29,
+  "sun": -30.8,
+  "moon": 28.4,
+  "moonLit": 0.39,
+  "cloud": 5.0,
+  "index": 0
+ },
+ {
+  "latitude": -12.24,
+  "longitude": 75.77,
+  "kp": 8.43,
+  "sun": -14.7,
+  "moon": -3.3,
+  "moonLit": 0.96,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": 43.05,
+  "longitude": 126.75,
+  "kp": 2.02,
+  "sun": -18.9,
+  "moon": -11.7,
+  "moonLit": 0.67,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": -26.5,
+  "longitude": 8.49,
+  "kp": 8.16,
+  "sun": -26.7,
+  "moon": -38.7,
+  "moonLit": 0.09,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": 38.07,
+  "longitude": 38.32,
+  "kp": 8.15,
+  "sun": -5.8,
+  "moon": -47.9,
+  "moonLit": 0.82,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": -32.47,
+  "longitude": 151.7,
+  "kp": 5.22,
+  "sun": -25.5,
+  "moon": 13.4,
+  "moonLit": 0.01,
+  "cloud": 68.0,
+  "index": 0
+ },
+ {
+  "latitude": -35.68,
+  "longitude": 23.79,
+  "kp": 4.2,
+  "sun": -39.8,
+  "moon": 56.0,
+  "moonLit": 0.07,
+  "cloud": 0.0,
+  "index": 0
+ },
+ {
+  "latitude": 7.64,
+  "longitude": 60.87,
+  "kp": 0.59,
+  "sun": -20.4,
+  "moon": 51.0,
+  "moonLit": 0.92,
+  "cloud": 46.0,
+  "index": 0
+ },
+ {
+  "latitude": -70.73,
+  "longitude": -151.27,
+  "kp": 6.79,
+  "sun": -41.3,
+  "moon": 30.0,
+  "moonLit": 0.78,
+  "cloud": null,
+  "index": 46
+ },
+ {
+  "latitude": -66.62,
+  "longitude": -0.19,
+  "kp": 8.93,
+  "sun": -16.2,
+  "moon": -41.3,
+  "moonLit": 0.28,
+  "cloud": null,
+  "index": 48
+ },
+ {
+  "latitude": -18.2,
+  "longitude": 13.68,
+  "kp": 3.44,
+  "sun": -27.9,
+  "moon": 44.5,
+  "moonLit": 0.31,
+  "cloud": 65.0,
+  "index": 0
+ },
+ {
+  "latitude": 31.89,
+  "longitude": 76.0,
+  "kp": 2.72,
+  "sun": -37.1,
+  "moon": -22.4,
+  "moonLit": 0.33,
+  "cloud": 95.0,
+  "index": 0
+ },
+ {
+  "latitude": 26.28,
+  "longitude": -38.53,
+  "kp": 7.57,
+  "sun": -45.4,
+  "moon": 16.0,
+  "moonLit": 0.39,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": 48.67,
+  "longitude": 46.38,
+  "kp": 2.77,
+  "sun": -38.4,
+  "moon": -5.1,
+  "moonLit": 0.23,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": -57.65,
+  "longitude": 114.7,
+  "kp": 3.41,
+  "sun": -31.8,
+  "moon": -21.8,
+  "moonLit": 0.08,
+  "cloud": null,
+  "index": 37
+ },
+ {
+  "latitude": 2.13,
+  "longitude": 132.99,
+  "kp": 4.15,
+  "sun": -43.3,
+  "moon": 26.2,
+  "moonLit": 0.99,
+  "cloud": 22.0,
+  "index": 0
+ },
+ {
+  "latitude": -24.43,
+  "longitude": -144.16,
+  "kp": 2.14,
+  "sun": -40.5,
+  "moon": 21.4,
+  "moonLit": 0.37,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": -38.86,
+  "longitude": 111.07,
+  "kp": 5.7,
+  "sun": -30.0,
+  "moon": 38.8,
+  "moonLit": 0.34,
+  "cloud": 88.0,
+  "index": 0
+ },
+ {
+  "latitude": 40.1,
+  "longitude": 90.36,
+  "kp": 7.82,
+  "sun": -3.2,
+  "moon": 30.4,
+  "moonLit": 0.98,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": -18.05,
+  "longitude": -37.74,
+  "kp": 1.57,
+  "sun": -2.1,
+  "moon": -17.5,
+  "moonLit": 0.48,
+  "cloud": null,
+  "index": 0
+ },
+ {
+  "latitude": -26.19,
+  "longitude": -43.55,
+  "kp": 8.71,
+  "sun": -44.8,
+  "moon": -39.9,
+  "moonLit": 0.08,
+  "cloud": 88.0,
+  "index": 0
+ },
+ {
+  "latitude": -73.7,
+  "longitude": -64.66,
+  "kp": 7.43,
+  "sun": -20.3,
+  "moon": 4.9,
+  "moonLit": 0.47,
+  "cloud": 90.0,
+  "index": 9
+ },
+ {
+  "latitude": -25.97,
+  "longitude": 153.42,
+  "kp": 0.86,
+  "sun": -42.9,
+  "moon": -35.5,
+  "moonLit": 0.25,
+  "cloud": 42.0,
+  "index": 0
+ },
+ {
+  "latitude": -61.18,
+  "longitude": -112.49,
+  "kp": 6.37,
+  "sun": -13.6,
+  "moon": -54.4,
+  "moonLit": 0.94,
+  "cloud": null,
+  "index": 19
+ }
+]
