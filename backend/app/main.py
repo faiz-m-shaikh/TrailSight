@@ -7,8 +7,11 @@ from fastapi.middleware.gzip import GZipMiddleware
 from redis.asyncio import Redis
 
 from app.api import (
+    aurora,
+    environmental,
     health,
     locations,
+    recommendations,
     trails,
     weather,
 )
@@ -58,8 +61,11 @@ def create_app(settings: Settings | None = None) -> FastAPI:
     for module in (
         health,
         weather,
+        aurora,
         trails,
         locations,
+        recommendations,
+        environmental,
     ):
         api.include_router(module.router)
     app.include_router(api)

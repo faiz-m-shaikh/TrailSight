@@ -13,8 +13,12 @@ from app.providers.elevation import OpenMeteoElevationProvider, TerrariumElevati
 from app.providers.geocoding import OpenMeteoGeocodingProvider, PhotonProvider
 from app.providers.open_meteo import OpenMeteoProvider
 from app.providers.overpass import OverpassProvider
+from app.providers.swpc import SwpcProvider
+from app.services.aurora import AuroraService
 from app.services.elevation import ElevationService
+from app.services.layers import LayerService
 from app.services.locations import LocationService
+from app.services.recommendations import RecommendationService
 from app.services.trails import TrailService
 from app.services.weather import WeatherService
 
@@ -22,9 +26,12 @@ from app.services.weather import WeatherService
 @dataclass(frozen=True)
 class Services:
     weather: WeatherService
+    aurora: AuroraService
     elevation: ElevationService
     locations: LocationService
     trails: TrailService
+    layers: LayerService
+    recommendations: RecommendationService
 
 
 def build_services(
@@ -33,6 +40,7 @@ def build_services(
     cache = Cache(redis)
     budget = DailyBudget(redis, settings.open_meteo_daily_budget)
     weather = WeatherService(OpenMeteoProvider(http, budget), cache)
+    aurora = AuroraService(SwpcProvider(http), weather, cache, sessions)
     elevation = ElevationService(
         [TerrariumElevationProvider(http), OpenMeteoElevationProvider(http)]
     )
@@ -41,9 +49,13 @@ def build_services(
     )
     overpass = OverpassProvider(http, settings.overpass_url_list)
     trails = TrailService(overpass, elevation, weather, sessions, settings.hiking_weights)
+    recommendations = RecommendationService(sessions, aurora, trails, settings.hiking_weights)
     return Services(
         weather=weather,
+        aurora=aurora,
         elevation=elevation,
         locations=locations,
         trails=trails,
+        layers=LayerService(http, cache, sessions),
+        recommendations=recommendations,
     )
