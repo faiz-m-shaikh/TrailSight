@@ -1,0 +1,14 @@
+.next
+public/vendor
+src/types/api.gen.ts
+package-lock.json
+AGENTS.md
+test-results
+playwright-report
+out
+public/data/places.json
+public/data/fields
+.cache
+public/data/*.json
+public/data/parks
+public/data/hazards
