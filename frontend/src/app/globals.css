@@ -1,0 +1,311 @@
+@import "tailwindcss";
+
+/* The palette of the app icon: night navy, snow white and one glacier blue. */
+@theme {
+  --color-paper: #ffffff;
+  --color-wash: #f0f4f7;
+  --color-ink: #0b121b;
+  --color-soft: #566472;
+  --color-line: #dce4ea;
+  --color-accent: #38c6dc;
+  --color-accentink: #0b121b;
+  --color-link: #0a758a;
+  --color-good: #17855a;
+  --color-caution: #e08a12;
+  --color-stop: #cf3341;
+  --font-sans: var(--font-figtree), system-ui, sans-serif;
+  --shadow-float: 0 1px 2px rgb(11 18 27 / 0.08), 0 6px 20px rgb(11 18 27 / 0.12);
+  --shadow-panel: 0 2px 6px rgb(11 18 27 / 0.08), 0 18px 48px rgb(11 18 27 / 0.18);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
+[data-theme="dark"] {
+  --color-paper: #0f1823;
+  --color-wash: #1a2632;
+  --color-ink: #f3f6f9;
+  --color-soft: #9aabba;
+  --color-line: #293845;
+  --color-link: #6cd9ea;
+  --color-good: #43c08a;
+  --color-caution: #f2a83e;
+  --color-stop: #f2707b;
+  /* On a dark map a shadow alone would not separate the panels from it. */
+  --shadow-float: 0 0 0 1px rgb(255 255 255 / 0.09), 0 6px 20px rgb(0 0 0 / 0.45);
+  --shadow-panel: 0 0 0 1px rgb(255 255 255 / 0.08), 0 18px 48px rgb(0 0 0 / 0.55);
+  color-scheme: dark;
+}
+@layer base {
+  html,
+  body {
+    height: 100%;
+    overflow: hidden;
+    overscroll-behavior: none;
+    background: var(--color-wash);
+    color: var(--color-ink);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Every control answers a press the same way. */
+  button,
+  summary,
+  label:has(input[type="file"]) {
+    transition:
+      transform 0.35s var(--ease-out),
+      background-color 0.2s,
+      border-color 0.2s,
+      color 0.2s,
+      opacity 0.2s;
+  }
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+  button:active:not(:disabled),
+  label:has(input[type="file"]):active {
+    transform: scale(0.965);
+    transition-duration: 0.08s;
+  }
+  button svg {
+    transition: transform 0.3s var(--ease-out);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-link);
+    outline-offset: 2px;
+  }
+  details > summary ~ * {
+    animation: rise 0.35s var(--ease-out);
+  }
+}
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+/* Large touch areas for small marks. */
+@utility touch-large {
+  @media (pointer: coarse) {
+    min-height: 44px;
+  }
+}
+
+/* Off the screen while the map shows a trail. */
+.sheet {
+  transition: translate 0.5s var(--ease-out);
+}
+.sheet.is-away {
+  translate: 0 110%;
+}
+@media (width >= 48rem) {
+  .sheet.is-away {
+    translate: -110% 0;
+  }
+}
+
+/* The panel on phones. Its height is dragged, or eases to the nearest stop. */
+@media (width < 48rem) {
+  .sheet {
+    height: var(--sheet);
+    transition:
+      height 0.45s var(--ease-out),
+      translate 0.5s var(--ease-out);
+    touch-action: none;
+  }
+  .over-sheet {
+    bottom: min(var(--sheet), 56dvh);
+    transition: bottom 0.45s var(--ease-out);
+  }
+  /* The logo stands beside the search box, but the results use the full width. */
+  .sheet > header .results {
+    margin-left: -48px;
+  }
+  .is-dragging .sheet,
+  .is-dragging .over-sheet {
+    transition: none;
+  }
+}
+
+.timeline {
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+  touch-action: none;
+}
+.timeline::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  border: 3px solid var(--color-paper);
+  box-shadow: 0 1px 6px rgb(11 18 27 / 0.45);
+  transition: transform 0.25s var(--ease-out);
+}
+.timeline:hover::-webkit-slider-thumb {
+  transform: scale(1.12);
+}
+.timeline:active::-webkit-slider-thumb {
+  transform: scale(1.3);
+}
+.timeline::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--color-accent);
+  border: 3px solid var(--color-paper);
+  box-shadow: 0 1px 6px rgb(11 18 27 / 0.45);
+}
+
+.fade-in {
+  animation: fade-in 0.5s ease-out;
+}
+.rise {
+  animation: rise 0.5s var(--ease-out);
+}
+.pop {
+  animation: pop 0.35s var(--ease-out);
+}
+/* Children arrive one after another. */
+.stagger > * {
+  animation: rise 0.5s var(--ease-out) backwards;
+}
+.stagger > :nth-child(2) {
+  animation-delay: 0.04s;
+}
+.stagger > :nth-child(3) {
+  animation-delay: 0.08s;
+}
+.stagger > :nth-child(4) {
+  animation-delay: 0.12s;
+}
+.stagger > :nth-child(5) {
+  animation-delay: 0.16s;
+}
+.stagger > :nth-child(n + 6) {
+  animation-delay: 0.2s;
+}
+/* A line that draws itself. Needs pathLength="1". */
+.draw {
+  stroke-dasharray: 1;
+  animation: draw 1.1s var(--ease-out);
+}
+.shimmer {
+  background: linear-gradient(
+      100deg,
+      transparent 30%,
+      color-mix(in srgb, var(--color-paper) 65%, transparent) 50%,
+      transparent 70%
+    )
+    var(--color-wash);
+  background-size: 220% 100%;
+  animation: shimmer 1.4s linear infinite;
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+}
+@keyframes draw {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes shimmer {
+  from {
+    background-position: 160% 0;
+  }
+  to {
+    background-position: -60% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* As long as COVER_MS in state/tour.ts. */
+.tour-cover {
+  position: absolute;
+  inset: 0;
+  background: var(--color-wash);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.38s ease-in-out;
+}
+.tour-cover[data-covered="true"] {
+  opacity: 1;
+}
+.route-pin {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  cursor: grab;
+}
+.route-pin span {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border: 2.5px solid #0b121b;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #0b121b;
+  font: 700 12px/1 var(--font-sans);
+  box-shadow: 0 2px 8px rgb(11 18 27 / 0.35);
+  animation: pop 0.35s var(--ease-out);
+  transition: transform 0.2s var(--ease-out);
+}
+.route-pin em {
+  position: absolute;
+  top: 38px;
+  max-width: 140px;
+  overflow: hidden;
+  color: #0b121b;
+  font: 700 12px/1.2 var(--font-sans);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-shadow:
+    0 0 3px #ffffff,
+    0 0 3px #ffffff,
+    0 0 5px #ffffff;
+}
+.route-pin[data-end="start"] span,
+.route-pin[data-end="finish"] span {
+  background: #38c6dc;
+}
+/* Still looking for the trail it belongs to. */
+.route-pin[data-settling="true"] span {
+  animation: settle 0.7s ease-in-out infinite alternate;
+}
+@keyframes settle {
+  to {
+    transform: scale(0.78);
+    opacity: 0.55;
+  }
+}
+.route-pin:hover span {
+  transform: scale(1.12);
+}
+.route-pin:active {
+  cursor: grabbing;
+}
+.route-pin:active span {
+  transform: scale(1.3);
+}
