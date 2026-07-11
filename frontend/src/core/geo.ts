@@ -32,6 +32,15 @@ export function distance(a: Position, b: Position): number {
   return 2 * EARTH_RADIUS_M * Math.asin(Math.sqrt(h));
 }
 
+/** Direction from one position to another, in degrees clockwise from north. */
+export function bearing(from: Position, to: Position): number {
+  const [lat1, lat2] = [from[1] * RADIANS, to[1] * RADIANS];
+  const turn = (to[0] - from[0]) * RADIANS;
+  const east = Math.sin(turn) * Math.cos(lat2);
+  const north = Math.cos(lat1) * Math.sin(lat2) - Math.sin(lat1) * Math.cos(lat2) * Math.cos(turn);
+  return (Math.atan2(east, north) / RADIANS + 360) % 360;
+}
+
 /** The shortest turn from one direction to another: negative is left, positive is right. */
 export const turnBetween = (from: number, to: number): number => ((to - from + 540) % 360) - 180;
 
