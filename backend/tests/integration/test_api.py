@@ -146,7 +146,49 @@ async def test_aurora_falls_back_to_noaa_when_the_pipeline_is_idle(
     assert route.called
 
 
+async def test_layers_fail_independently(
+    client: httpx.AsyncClient, upstream: respx.MockRouter
+) -> None:
+    upstream.get("https://api.rainviewer.com/public/weather-maps.json").respond(
+        json=load_fixture("rainviewer_index.json")
+    )
+    upstream.route().respond(404)
+    layers = {
+        layer["id"]: layer
+        for layer in (await client.get("/api/environmental/layers")).json()["layers"]
+    }
+    assert layers["radar"]["available"] and layers["radar"]["frames"]
+    assert layers["temperature"]["available"]
+    assert not layers["lightning"]["available"]
+    assert "nowCOAST" in layers["lightning"]["unavailable_reason"]
 
 
+async def test_assistant_streams_a_grounded_answer(
+    client: httpx.AsyncClient, upstream: respx.MockRouter
+) -> None:
+    upstream.get(FORECAST_URL).respond(json=load_fixture("open_meteo_forecast.json"))
+    body = {
+        "message": "What does this layer show?",
+        "context": {
+            "place": {"name": "Rainier", "latitude": 46.85, "longitude": -121.76},
+            "active_layers": ["radar"],
+        },
+    }
+    response = await client.post("/api/assistant/chat", json=body)
+    assert response.headers["content-type"].startswith("text/event-stream")
+    events = [json.loads(line[6:]) for line in response.text.splitlines() if line]
+    assert [e["type"] for e in events] == ["meta", "delta", "done"]
+    assert events[0]["engine"] == "rules"
+    assert "Rain radar" in events[1]["text"]
 
 
+async def test_rate_limit(settings: Settings, sessions: SessionFactory, real_redis: Redis) -> None:
+    app = create_app(settings.model_copy(update={"rate_limit_per_minute": 2}))
+    transport = httpx.ASGITransport(app=app)
+    async with (
+        app.router.lifespan_context(app),
+        httpx.AsyncClient(transport=transport, base_url="http://api") as client,
+    ):
+        statuses = [(await client.get("/api/environmental/status")).status_code for _ in range(4)]
+        assert statuses.count(200) >= 2 and statuses[-1] == 429
+        assert (await client.get("/api/health")).status_code == 200
