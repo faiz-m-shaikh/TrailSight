@@ -34,6 +34,42 @@ const escapeXml = (text: string) => text.replace(/[&<>"']/g, (character) => ESCA
 const coordinates = ([longitude, latitude]: Position) =>
   `lat="${latitude.toFixed(6)}" lon="${longitude.toFixed(6)}"`;
 
+export function toGpx({ name, description, segments, waypoints }: GpxDocument): string {
+  const points = waypoints.map(
+    (point) =>
+      `  <wpt ${coordinates(point.position)}>` +
+      (point.elevation == null ? "" : `<ele>${point.elevation.toFixed(1)}</ele>`) +
+      `<name>${escapeXml(point.name)}</name>` +
+      `<sym>${escapeXml(point.symbol)}</sym></wpt>`,
+  );
+  const tracks = segments.map((segment) =>
+    [
+      "    <trkseg>",
+      ...segment.map(({ position, elevation, time }) => {
+        const height = elevation === null ? "" : `<ele>${elevation.toFixed(1)}</ele>`;
+        const stamp = time ? `<time>${new Date(time).toISOString()}</time>` : "";
+        return `      <trkpt ${coordinates(position)}>${height}${stamp}</trkpt>`;
+      }),
+      "    </trkseg>",
+    ].join("\n"),
+  );
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<gpx version="1.1" creator="TrailSight" xmlns="http://www.topografix.com/GPX/1/1">
+  <metadata>
+    <name>${escapeXml(name)}</name>
+    <desc>${escapeXml(`${description} ${CAUTION}`.trim())}</desc>
+    <copyright author="OpenStreetMap contributors">
+      <license>https://www.openstreetmap.org/copyright</license>
+    </copyright>
+  </metadata>
+${points.length > 0 ? `${points.join("\n")}\n` : ""}  <trk>
+    <name>${escapeXml(name)}</name>
+${tracks.join("\n")}
+  </trk>
+</gpx>
+`;
+}
+
 export function gpxFileName(name: string): string {
   const plain = name.normalize("NFKD").replace(/[^\w\s-]/g, "");
   return `${plain.trim().replace(/\s+/g, "-").toLowerCase() || "trail"}.gpx`;
