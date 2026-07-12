@@ -24,3 +24,14 @@ frontend/public/vendor/
 frontend/public/licences.txt
 
 .DS_Store
+
+# Pipeline
+pipeline/.cache/
+frontend/.cache/
+# Rebuilt from the latest model run on every deployment
+frontend/public/data/fields/
+frontend/public/data/fields.new/
+frontend/public/data/parks/
+frontend/public/data/parks.new/
+frontend/public/data/hazards/
+frontend/out/
