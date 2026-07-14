@@ -32,7 +32,7 @@ interface Link {
   kind: PathKind;
 }
 
-const JOIN_M = 5;
+const JOIN_M = 1.6;
 const CELL_M = 40;
 /** Wider gaps between paths are no longer a missing piece but open country. */
 const LONGEST_GAP_M = 350;
