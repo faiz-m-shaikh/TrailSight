@@ -42,6 +42,12 @@ export const PACE_LIMITS = {
   stop: { min: 0, max: 120, step: 10 },
 } satisfies Record<keyof Pace, { min: number; max: number; step: number }>;
 
+/** The preset that someone walks at, whatever time they spend at the top. */
+export const paceName = ({ speed, rest }: Pace): PaceName | null =>
+  (Object.keys(PACES) as PaceName[]).find(
+    (name) => PACES[name].speed === speed && PACES[name].rest === rest,
+  ) ?? null;
+
 const SAMPLE_SPACING_M = 80;
 const MAX_SAMPLES = 300;
 /** Smaller changes between samples are mostly noise in the terrain data. */
