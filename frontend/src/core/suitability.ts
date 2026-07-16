@@ -40,7 +40,7 @@ const WEIGHTS: Record<FactorId, number> = {
   cloud_cover: 0.08,
 };
 const SEVERE_CAP = 25;
-const CAUTION_CAP = 70;
+const CAUTION_CAP = 60;
 const GOOD_SCORE = 65;
 /** Gusts are brief, so they count for less than steady wind of the same speed. */
 const GUST_EQUIVALENCE = 0.65;
