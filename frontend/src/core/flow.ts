@@ -11,3 +11,24 @@ export interface Flow {
 }
 
 const [LOW, HIGH, EXTREME] = [25, 75, 95];
+
+export function compareFlow(
+  value: number,
+  percentiles: number[],
+  values: number[],
+): Omit<Flow, "years"> {
+  const at = (percentile: number) => values[percentiles.indexOf(percentile)] as number | undefined;
+  const [low, middle, high, extreme] = [at(LOW), at(50), at(HIGH), at(EXTREME)];
+  if (low === undefined || middle === undefined || high === undefined) {
+    return { level: null, timesUsual: null };
+  }
+  const level =
+    extreme !== undefined && value > extreme
+      ? "extreme"
+      : value > high
+        ? "high"
+        : value < low
+          ? "low"
+          : "usual";
+  return { level, timesUsual: middle > 0 ? value / middle : null };
+}
