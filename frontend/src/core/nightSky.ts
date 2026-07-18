@@ -56,6 +56,19 @@ const BORTLE_STEPS = [
 /** The class with everything in between, so that a map can change gradually. */
 export const bortleScale = (brightness: number): number => interpolate(brightness, BORTLE_STEPS);
 
+/** The nine classes after John Bortle, and what each looks like. */
+export const SKIES: Record<number, { name: string; sight: string }> = {
+  1: { name: "Excellent dark sky", sight: "The Milky Way is bright enough to cast faint shadows." },
+  2: { name: "Truly dark sky", sight: "The Milky Way shows its fine structure." },
+  3: { name: "Rural sky", sight: "The Milky Way is clear, with a glow low on the horizon." },
+  4: { name: "Between country and suburb", sight: "The Milky Way is clear only high up." },
+  5: { name: "Suburban sky", sight: "The Milky Way is faint, and only overhead." },
+  6: { name: "Bright suburb", sight: "At best a hint of the Milky Way." },
+  7: { name: "Edge of a city", sight: "The Milky Way is gone and the sky is grey." },
+  8: { name: "City sky", sight: "Only the brighter constellations are left." },
+  9: { name: "Inner city", sight: "The Moon, planets and a few bright stars." },
+};
+
 export interface NightHour {
   time: number;
   sun: number;
