@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "trainedOn": {
+    "from": "2025-12-15",
+    "to": "2026-12-14",
+    "stations": 30
+  },
+  "blockHours": 3,
+  "maxLeadDays": 6,
+  "rain": {
+    "intercept": -9.602906,
+    "coefficients": [
+      0.319457, 0.616254, 0.44804, 1.091874, 8.637969, -3.442106, 2.599531, 0.423723, -0.686242,
+      -0.274802, 0.241997, -0.383783, -4.521802, 1.525137, -1.965518, -0.379908, 4.508543
+    ]
+  },
+  "temperature": [
+    {
+      "leadDays": 0,
+      "low": -1.56,
+      "high": 1.09
+    },
+    {
+      "leadDays": 1,
+      "low": -3.97,
+      "high": 1.96
+    },
+    {
+      "leadDays": 2,
+      "low": -4.72,
+      "high": 2.9
+    },
+    {
+      "leadDays": 4,
+      "low": -5.1,
+      "high": 3.4
+    },
+    {
+      "leadDays": 6,
+      "low": -5.81,
+      "high": 4.25
+    }
+  ],
+  "reliability": [
+    {
+      "predicted": 0.017,
+      "observed": 0.018,
+      "count": 77450
+    },
+    {
+      "predicted": 0.073,
+      "observed": 0.076,
+      "count": 26790
+    },
+    {
+      "predicted": 0.139,
+      "observed": 0.15,
+      "count": 16440
+    },
+    {
+      "predicted": 0.244,
+      "observed": 0.272,
+      "count": 6134
+    },
+    {
+      "predicted": 0.387,
+      "observed": 0.412,
+      "count": 5997
+    },
+    {
+      "predicted": 0.589,
+      "observed": 0.597,
+      "count": 3245
+    },
+    {
+      "predicted": 0.807,
+      "observed": 0.778,
+      "count": 1809
+    }
+  ],
+  "brier": {
+    "seasonal average": 0.0939,
+    "forecast taken as certain": 0.1293,
+    "boosted trees": 0.0729,
+    "shipped model": 0.0736
+  }
+}
