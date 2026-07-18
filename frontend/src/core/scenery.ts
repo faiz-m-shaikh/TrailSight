@@ -33,3 +33,28 @@ const GENERIC = new Set(["trail", "the", "of", "path", "track", "loop"]);
 
 /** Plants and animals are filed under their Latin names, like "Robinia neomexicana (3)". */
 const SPECIES = /^[A-Z][a-z]{3,} [a-z]{5,}(us|a|um|is|ii|ensis|oides|ata|atum)\b/;
+
+/**
+ * `place` is what the picture was looked up for. Its words are left out of the first test, or the
+ * Old Man of Storr would count as a man.
+ */
+export function isScenery(
+  title: string,
+  categories: string,
+  description: string,
+  place = "",
+): boolean {
+  if (SPECIES.test(title)) return false;
+  const named = new Set(words(place));
+  const without = (text: string) =>
+    words(text.replace(/[|_]/g, " . "))
+      .filter((word) => !named.has(word))
+      .join(" ");
+  if ([title, categories, description].some((text) => NOT_SCENERY.test(without(text))))
+    return false;
+  // A picture that carries the whole name of the place needs no other sign.
+  const said = new Set(words(title));
+  if (named.size > 0 && [...named].every((word) => said.has(word) || GENERIC.has(word)))
+    return true;
+  return OUTDOORS.test(`${title} ${categories}`.replace(/[|_]/g, " "));
+}
