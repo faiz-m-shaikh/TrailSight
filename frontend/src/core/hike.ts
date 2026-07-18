@@ -48,7 +48,7 @@ export const paceName = ({ speed, rest }: Pace): PaceName | null =>
     (name) => PACES[name].speed === speed && PACES[name].rest === rest,
   ) ?? null;
 
-const SAMPLE_SPACING_M = 80;
+const SAMPLE_SPACING_M = 40;
 const MAX_SAMPLES = 300;
 /** Smaller changes between samples are mostly noise in the terrain data. */
 const CLIMB_THRESHOLD_M = 2;
