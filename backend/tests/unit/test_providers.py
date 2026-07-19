@@ -160,6 +160,16 @@ def test_terrarium_decoding() -> None:
     assert decode_terrarium((127, 156, 0)) == -100
 
 
+def test_imagery_time_formats() -> None:
+    domain = "<D><Domain>2026-12-01/2026-12-03/P1D,2026-12-05/2026-12-05/P1D</Domain></D>"
+    days = [t.day for t in parse_time_domain(domain, timedelta(days=1))]
+    assert days == [1, 2, 3, 5]
+    steps = "2026-12-27T14:30:00.000Z,2026-12-27T14:15:00.000Z"
+    wms = f'<Dimension name="time" units="ISO8601">{steps}</Dimension>'
+    assert [t.minute for t in parse_wms_times(wms)] == [15, 30]
+    frames = parse_radar_frames(load_fixture("rainviewer_index.json"))
+    assert frames[0].time < frames[-1].time
+    assert "{z}/{x}/{y}" in frames[0].urls[0]
 
 
 def way(id: int, points: list[tuple[float, float]], name: str = "Ridge Trail", **tags: str) -> dict:
@@ -168,9 +178,44 @@ def way(id: int, points: list[tuple[float, float]], name: str = "Ridge Trail", *
     return {"type": "way", "id": id, "tags": tags, "geometry": geometry}
 
 
+def test_overpass_joins_touching_ways_and_separates_others() -> None:
+    area = parse_area([
+        way(1, [(0, 0), (0, 1)], sac_scale="hiking"),
+        way(3, [(9, 9), (9, 8)]),
+        way(2, [(0, 1), (0, 2)], sac_scale="mountain_hiking"),
+        way(4, [(0, 2), (1, 2)], name="Other Trail"),
+    ])  # fmt: skip
+    refs = sorted((t.name, t.osm_refs) for t in area.trails)
+    assert refs == [
+        ("Other Trail", ["way/4"]),
+        ("Ridge Trail", ["way/1", "way/2"]),
+        ("Ridge Trail", ["way/3"]),
+    ]
+    joined = next(t for t in area.trails if len(t.osm_refs) == 2)
+    assert joined.difficulty is Difficulty.MODERATE
 
 
+def test_overpass_never_guesses_missing_attributes() -> None:
+    peak = {"type": "node", "id": 9, "lat": 1, "lon": 2,
+            "tags": {"natural": "peak", "name": "Peak", "ele": "about 900"}}  # fmt: skip
+    area = parse_area([way(1, [(0, 0), (0, 1)]), peak])
+    assert area.trails[0].difficulty is None
+    assert area.features[0].elevation_m is None
 
 
+@respx.mock
+async def test_overpass_moves_to_the_next_server(http: httpx.AsyncClient) -> None:
+    respx.post("https://a.test/").respond(504)
+    respx.post("https://b.test/").respond(json={"elements": [way(1, [(0, 0), (0, 1)])]})
+    provider = OverpassProvider(http, ["https://a.test/", "https://b.test/"])
+    area = await provider.fetch_area(BoundingBox(0, 0, 1, 1))
+    assert len(area.trails) == 1
 
 
+@respx.mock
+async def test_overpass_timeout_remark_is_an_error(http: httpx.AsyncClient) -> None:
+    respx.post("https://a.test/").respond(
+        json={"elements": [], "remark": "runtime error: Query timed out"}
+    )
+    with pytest.raises(ProviderError):
+        await OverpassProvider(http, ["https://a.test/"]).fetch_area(BoundingBox(0, 0, 1, 1))
