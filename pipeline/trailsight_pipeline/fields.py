@@ -40,7 +40,7 @@ SNOW_DEPTH = Variable("SNOD", "surface")
 STEERING_U = Variable("UGRD", "700 mb")
 STEERING_V = Variable("VGRD", "700 mb")
 
-LAST_HOUR = 48
+LAST_HOUR = 72
 HOURLY_UNTIL = 36
 EVERY_3_HOURS = tuple(range(0, LAST_HOUR + 1, 3))
 # Showers come and go quickly, so three-hourly steps would miss some.
