@@ -104,6 +104,28 @@ const todaySchema = z.object({
   daily: z.object({ weather_code: column, temperature_2m_max: column }),
 });
 
+/** Only the sky and the high of today, for many places at once. */
+export async function fetchToday(
+  points: Coordinates[],
+  signal?: AbortSignal,
+): Promise<{ code: number | null; high: number | null }[]> {
+  const query = new URLSearchParams({
+    latitude: points.map((p) => p.latitude.toFixed(2)).join(),
+    longitude: points.map((p) => p.longitude.toFixed(2)).join(),
+    daily: "weather_code,temperature_2m_max",
+    timezone: "auto",
+    forecast_days: "1",
+  });
+  const schema = z.union([z.array(todaySchema), todaySchema.transform((one) => [one])]);
+  const places = await getJson(`${FORECAST_URL}?${query}`, schema, {
+    source: SOURCE, signal, keepMs: 30 * 60_000,
+  }); // prettier-ignore
+  return places.map(({ daily }) => ({
+    code: daily.weather_code[0] ?? null,
+    high: daily.temperature_2m_max[0] ?? null,
+  }));
+}
+
 function toForecast(location: z.infer<typeof locationSchema>, height: number | null): Forecast {
   const { hourly, daily, utc_offset_seconds: offset } = location;
   const pick = <T>(names: T, source: Record<string, (number | null)[]>, index: number) =>
