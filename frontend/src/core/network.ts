@@ -35,7 +35,7 @@ interface Link {
 const JOIN_M = 1.6;
 const CELL_M = 40;
 /** Wider gaps between paths are no longer a missing piece but open country. */
-const LONGEST_GAP_M = 350;
+const LONGEST_GAP_M = 700;
 const GAP_COST = 8;
 /** Walking a road is fine, but a trail that is a little longer is nicer. */
 const COST: Record<PathKind, number> = { trail: 1, road: 1.35 };
