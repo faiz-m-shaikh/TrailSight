@@ -152,6 +152,26 @@ export async function fetchTrailArea(at: Coordinates, signal?: AbortSignal): Pro
   return parseArea(elements);
 }
 
+/**
+ * Paths around a place that need climbing skills: alpine grades of the Swiss scale, via ferratas,
+ * and routes over glaciers. They look like any other path on the map tiles.
+ */
+export async function fetchClimbingPaths(at: Coordinates, signal?: AbortSignal): Promise<Line[]> {
+  const elements = await query(
+    `[bbox:${box(boundsAround(at, TRAIL_RADIUS_M + 1000))}];
+    (
+      way["highway"]["sac_scale"~"alpine_hiking$"];
+      way["highway"="via_ferrata"];
+      way["highway"]["glacier"="yes"];
+      way["highway"]["climbing"];
+      way["highway"~"^(path|footway)$"]["trail_visibility"~"^(horrible|no)$"];
+    );
+    out tags geom;`,
+    { signal, patienceMs: DETAILS_PATIENCE_MS },
+  );
+  return elements.map(({ geometry }) => toLine(geometry));
+}
+
 const ROAD_REACH_M = 14_000;
 
 /** Named roads around a place, each with all of its parts. */
