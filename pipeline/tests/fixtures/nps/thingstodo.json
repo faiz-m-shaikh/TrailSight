@@ -1,0 +1,142 @@
+{
+ "total": "2",
+ "limit": "50",
+ "start": "0",
+ "data": [
+  {
+   "id": "6AD66A92-B0EB-4064-A52A-2DDB02CF9143",
+   "url": "https://www.nps.gov/thingstodo/la-verkin-creek-trail-to-kolob-arch.htm",
+   "title": "La Verkin Creek Trail to Kolob Arch",
+   "shortDescription": "The La Verkin Creek Trail to the Kolob Arch allows hikers outstanding opportunities for solitude in a primitive area of Zion Wilderness. The trail begins at Lee Pass with stunning views of the Kolob Canyons as it crosses Timber Creek and continues to descend toward La Verkin Creek. After seven miles a spur trail leads hikers to a viewpoint where they can see the Kolob Arch.",
+   "relatedParks": [
+    {
+     "states": "UT",
+     "parkCode": "zion",
+     "designation": "National Park",
+     "fullName": "Zion National Park",
+     "url": "https://www.nps.gov/zion/index.htm",
+     "name": "Zion"
+    }
+   ],
+   "tags": [
+    "Arch",
+    "Kolob",
+    "Kolob Canyons",
+    "Zion National Park",
+    "out and back",
+    "la verkin creek",
+    "lee pass",
+    "wilderness",
+    "difficult",
+    "hiking"
+   ],
+   "latitude": "37.4522213091",
+   "longitude": "-113.19139762",
+   "geometryPoiId": "19fee113-5a0f-4946-b9a6-c2db01162ccf",
+   "location": "Lee Pass Trailhead",
+   "seasonDescription": "",
+   "accessibilityInformation": "Strenuous trail with 1037ft / 316m of elevation change over 14mi / 22.5km. Rocky, sandy, uneven terrain with water crossings. ",
+   "isReservationRequired": "false",
+   "ageDescription": "",
+   "petsDescription": "Pets are not permitted on any trails within Kolob Canyons. ",
+   "timeOfDayDescription": "Overnight trips require a <a href=\"https://www.nps.gov/zion/planyourvisit/wilderness.htm\">Wilderness Permit</a>.",
+   "feeDescription": "Park entrance fees apply.",
+   "age": "",
+   "arePetsPermittedWithRestrictions": "false",
+   "activities": [
+    {
+     "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+     "name": "Hiking"
+    }
+   ],
+   "activityDescription": "<h3>Wilderness Rules & Regulations apply:</h3> <h4>Group Size Limits</h4> <p>Large groups result in larger impacts. Trails in the Zion Wilderness have a group size limit in order to help protect the wilderness character of the area. Group size limits are strictly enforced. Groups are limited to a maximum of 12 people that share the same affiliation (e.g., school, club, scout group, colleagues, family, friends, or a combination thereof).<br /> Groups that exceed these limits may not split up and visit the same drainage or wilderness trail on the same day, but may split up and visit different areas.</p> <h4>Restrooms</h4> <p>Fill your water bottle at the Kolob Canyons Visitor Center. Restroom facilities are located at the Kolob Canyons Visitor Center and pit toilets are located at the Taylor Creek Trailhead, South Fork parking lot, and at the Kolob Canyons Viewpoint. Always use the restroom before hiking. If you are on the trail, be prepared to pack out human waste, toilet paper, diapers, and hygiene products. Human waste disposal bags are highly recommended to transport solid waste. Please follow <a href=\"https://www.nps.gov/zion/getinvolved/supportyourpark/leavenotrace.htm\">Leave No Trace</a> principles while in the park.</p> <h4>Pets</h4> <p><a href=\"https://www.nps.gov/zion/planyourvisit/pets.htm\">Pets are not permitted</a> on these trails. The only trail for pets in Zion National Park is the <a href=\"https://www.nps.gov/zion/planyourvisit/zion-canyon-trail-descriptions.htm\">Pa'rus Trail.</a></p>",
+   "locationDescription": "Lee Pass Trailhead is the second to last trailhead along the Kolob Canyons Road. Parking is limited. No water or restrooms available here.",
+   "doFeesApply": "false",
+   "longDescription": "The La Verkin Creek Trail to Kolob Arch allows hikers outstanding opportunities for solitude in a primitive area of Zion Wilderness. The trail begins at Lee Pass with stunning views of the Kolob Canyons as it crosses Timber Creek and continues to descend toward La Verkin Creek. After seven miles, a spur trail leads hikers to a viewpoint where they can see Kolob Arch. With a span of 287 feet and a thickness of 75 feet, Kolob Arch is one of the world's largest natural arches.",
+   "reservationDescription": "",
+   "season": [
+    "Winter",
+    "Spring",
+    "Summer",
+    "Fall"
+   ],
+   "durationDescription": "",
+   "arePetsPermitted": "false",
+   "timeOfDay": [
+    "Day",
+    "Night",
+    "Dawn",
+    "Dusk"
+   ],
+   "duration": "7-9 Hours",
+   "credit": "",
+   "relevanceScore": 1.0
+  },
+  {
+   "id": "FD003EF3-8DA2-4FCB-9B49-7BFFB097CB76",
+   "url": "https://www.nps.gov/thingstodo/hike-upper-emerald-pools.htm",
+   "title": "Upper Emerald Pools Trail",
+   "shortDescription": "Upper Emerald Pools Trail is a moderate, 1 mile (1.6 km) trail that can be accessed via the Kayenta Trail, Lower Emerald Pools Trail, or Middle Emerald Pools Trail. Climb up stone steps to a sandy path that leads through pinyon-juniper woodlands to the base of towering canyon walls which boast majestic, seasonal waterfalls. The trail ends at the sandy shore of Upper Emerald Pool. No swimming.",
+   "relatedParks": [
+    {
+     "states": "UT",
+     "parkCode": "zion",
+     "designation": "National Park",
+     "fullName": "Zion National Park",
+     "url": "https://www.nps.gov/zion/index.htm",
+     "name": "Zion"
+    }
+   ],
+   "tags": [
+    "upper emerald pool",
+    "emerald pools",
+    "Zion Canyon",
+    "Zion",
+    "loop trail",
+    "out and back",
+    "moderate hike"
+   ],
+   "latitude": "37.2510388047",
+   "longitude": "-112.958668734",
+   "geometryPoiId": "b744d53b-74a6-4f82-bdb7-ec7f4a2c958e",
+   "location": "Emerald Pools Trailhead",
+   "seasonDescription": "",
+   "accessibilityInformation": "<ul> <li><strong>Length (one way)  |  </strong>0.3 mi (0.4 km)</li> <li><strong>Elevation  |  </strong>Gain: 75.8 ft (23.11 m)<strong> | </strong>Loss: 28.9 ft (8.81 m)</li> <li><strong>Grade  |  </strong>Typical: 7.5%<strong>  |  </strong>Maximum: 37%<strong>  | </strong>25.6% of the trail is at a 10% or higher grade.</li> <li><strong>Cross Slope  |  </strong>Typical: 5.2%<strong>  |  </strong>Maximum: 20.6%</li> <li><strong>Tread Width  |  </strong>Typical: 59 in (149.0 cm)<strong> |  </strong>Minimum: 12 in (30.5 cm)</li> <li><strong>Surface  |  </strong>45.1% of trail is hard rock, 35.8% is soft sand, and 19.1% is firm soil.</li> <li><strong>Obstructions  |  </strong>Overhanging rock 11.3 ft (3.4 m) long with 30 in (76.2 cm) of remaining tread outside of rock zone.<strong> |  </strong>Staircases with steps up to 30 in (76.2 cm) tall.</li> </ul> <p><i>Last assessed on March 20, 2025. Obstructions less than 12 in (30.5 cm) tall, or outside the tread area of 12 in (30.5 cm) wide by 96 in (243.8 cm) high, were not reported.</i></p>",
+   "isReservationRequired": "false",
+   "ageDescription": "",
+   "petsDescription": "",
+   "timeOfDayDescription": "",
+   "feeDescription": "Park entrance fees apply.",
+   "age": "",
+   "arePetsPermittedWithRestrictions": "false",
+   "activities": [
+    {
+     "id": "BFF8C027-7C8F-480B-A5F8-CD8CE490BFBA",
+     "name": "Hiking"
+    }
+   ],
+   "activityDescription": "",
+   "locationDescription": "Upper Emerald Pools Trail can be accessed from the Emerald Pools Trailhead at Zion Lodge (shuttle stop #5) or from The Grotto (shuttle stop #6). <br /> <br /> Zion Lodge<br /> Follow the sidewalk past the lodge lawn to the crosswalk. Cross the road then continue over the bridge to begin. From that point, hikers can either take the easier Lower Emerald Pool Trail on the right, or take the moderate Middle Emerald Pools Trail on the left.<br /> <br /> The Grotto<br /> To get to Upper Emerald Pools Trail from The Grotto, hike the moderate 2 mi (3.2 km) Kayenta Trail until it merges with the Emerald Pools Trails. ",
+   "doFeesApply": "false",
+   "longDescription": "Upper Emerald Pools Trail is a moderate trail that can be accessed via the Kayenta Trail, Lower Emerald Pools Trail, or Middle Emerald Pools Trail. Climb up stone steps to a sandy path that leads through pinyon-juniper woodlands to the base of towering canyon walls which boast majestic, seasonal waterfalls. Enjoy views of canyon landmarks such as Lady Mountain and The Great White Throne along the way. The trail ends at the sandy shore of Upper Emerald Pool. The pool is fragile and an essential water source for wildlife. Do not go into the water. <p paraeid=\"{92e3109f-98a1-4d6a-b251-2442efca65a4}{240}\" paraid=\"1866055056\">Connects to the other Emerald Pools trails and the Kayenta Trail.<br /> <br /> Restrooms and water filling stations are available at Zion Lodge and The Grotto.</p>",
+   "reservationDescription": "",
+   "season": [
+    "Winter",
+    "Spring",
+    "Summer",
+    "Fall"
+   ],
+   "durationDescription": "",
+   "arePetsPermitted": "false",
+   "timeOfDay": [
+    "Day",
+    "Night",
+    "Dawn",
+    "Dusk"
+   ],
+   "duration": "1-2 Hours",
+   "credit": "",
+   "relevanceScore": 1.0
+  }
+ ]
+}

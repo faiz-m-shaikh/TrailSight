@@ -1,0 +1,34 @@
+{
+ "total": "2",
+ "limit": "5",
+ "start": "0",
+ "data": [
+  {
+   "id": "E30861E4-4253-42EB-BA0C-118EE9D19D48",
+   "url": "",
+   "title": "Road to Lava Point and West Rim Trailhead closed",
+   "parkCode": "zion",
+   "description": "This is a regular, seasonal closure, and we will remove this alert when snow melts. Lava Point Overlook is also closed.",
+   "category": "Park Closure",
+   "relatedRoadEvents": [
+    {
+     "title": "Road to Lava Point and West Rim Trailhead closed",
+     "id": "E30861E4-4253-42EB-BA0C-118EE9D19D48",
+     "type": "roadevent",
+     "url": "https://www.nps.gov/zion/planyourvisit/conditions.htm"
+    }
+   ],
+   "lastIndexedDate": "2026-11-21 00:00:00.0"
+  },
+  {
+   "id": "F093B239-D138-4B04-BDFE-745A41F17B04",
+   "url": "https://www.nps.gov/zion/planyourvisit/angels-landing-hiking-permits.htm",
+   "title": "Angels Landing Pilot Permit Program",
+   "parkCode": "zion",
+   "description": "All hikers need a permit to hike Angels Landing. Learn why you need a permit and how to get one using the link below.",
+   "category": "Information",
+   "relatedRoadEvents": [],
+   "lastIndexedDate": "2026-09-16 00:00:00.0"
+  }
+ ]
+}

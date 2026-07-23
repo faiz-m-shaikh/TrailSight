@@ -1,0 +1,72 @@
+{
+ "total": "2",
+ "limit": "1",
+ "start": "0",
+ "data": [
+  {
+   "id": "37A0CF98-3ED7-4AB9-B41C-FE98EAEFF646",
+   "name": "Zion Canyon Scenic Drive Parking",
+   "altName": "Zion Canyon Scenic Drive",
+   "description": "There are about 300 parking spaces in Zion Canyon. When parking is full, the National Park Service actively manages access to Zion Canyon Scenic Drive until spaces are available.",
+   "relatedParks": [
+    {
+     "states": "UT",
+     "parkCode": "zion",
+     "designation": "National Park",
+     "fullName": "Zion National Park",
+     "url": "https://www.nps.gov/zion/index.htm",
+     "name": "Zion"
+    }
+   ],
+   "latitude": 37.21775719005274,
+   "longitude": -112.9740153269916,
+   "geometryPoiId": "",
+   "managedByOrganization": "Zion National Park",
+   "timeZone": "MT",
+   "webcamUrl": "",
+   "contacts": {
+    "phoneNumbers": [],
+    "emailAddresses": [
+     {
+      "description": "Use this email address to contact a ranger in Zion National Park.",
+      "emailAddress": "zion_park_information@nps.gov"
+     }
+    ]
+   },
+   "fees": [],
+   "operatingHours": [
+    {
+     "exceptions": [],
+     "description": "",
+     "standardHours": {
+      "wednesday": "4:00PM - 9:00AM",
+      "monday": "4:00PM - 9:00AM",
+      "thursday": "4:00PM - 9:00AM",
+      "sunday": "4:00PM - 9:00AM",
+      "tuesday": "4:00PM - 9:00AM",
+      "friday": "4:00PM - 9:00AM",
+      "saturday": "4:00PM - 9:00AM"
+     },
+     "name": "Zion Canyon Scenic Drive Parking"
+    }
+   ],
+   "images": [],
+   "accessibility": {
+    "isLotAccessibleToDisabled": false,
+    "totalSpaces": 0,
+    "numberofAdaSpaces": 0,
+    "numberofAdaVanAccessbileSpaces": 0,
+    "numberofAdaStepFreeSpaces": 0,
+    "numberOfOversizeVehicleSpaces": 0,
+    "adaFacilitiesDescription": ""
+   },
+   "liveStatus": {
+    "isActive": true,
+    "occupancy": "",
+    "estimatedWaitTimeInMinutes": null,
+    "description": "",
+    "expirationDate": ""
+   }
+  }
+ ]
+}

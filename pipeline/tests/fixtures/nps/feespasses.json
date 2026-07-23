@@ -1,0 +1,131 @@
+{
+ "total": "1",
+ "limit": "1",
+ "start": "0",
+ "data": [
+  {
+   "parkCode": "zion",
+   "isFeeFreePark": false,
+   "isInteragencyPassAccepted": true,
+   "cashless": "Depends on Location",
+   "feesAtWorkUrl": "https://www.nps.gov/arch/learn/management/yourdollarsatwork.htm",
+   "entranceFeeDescription": "",
+   "entrancePassDescription": "",
+   "isParkingFeePossible": false,
+   "parkingDetailsUrl": "",
+   "timedEntryHeading": "Timed entry reservations may be needed to visit Arches in 2026.",
+   "timedEntryDescription": "",
+   "isParkingOrTransportationFeePossible": false,
+   "paidParkingHeading": "",
+   "paidParkingDescription": "",
+   "customFeeHeading": "",
+   "customFeeDescription": "",
+   "customFeeLinkUrl": "",
+   "customFeeLinkText": "",
+   "contentOrderOrdinals": {
+    "entranceFee": 2,
+    "timedEntry": 1,
+    "paidParking": 3,
+    "customFee": 4
+   },
+   "relatedMultiSitePasses": [],
+   "fees": [
+    {
+     "entranceFeeType": "Entrance - Private Vehicle",
+     "startDate": {
+      "month": 1,
+      "holiday": null,
+      "day": 1
+     },
+     "paymentDescription": "Pay the park entrance fee at the entrance booth upon arrival, or ahead of time through Recreation.gov",
+     "recGovPurchaseUrl": "https://www.recreation.gov/sitepass/74330",
+     "timedEntryLocation": "",
+     "endDate": {
+      "month": 12,
+      "holiday": null,
+      "day": 31
+     },
+     "exceptions": "",
+     "payGovPurchaseUrl": "",
+     "cost": "30.00",
+     "timedEntryShortDescription": "",
+     "description": "Admits one private, non-commercial vehicle (15 passenger capacity or less) and all its occupants.",
+     "informationUrl": "",
+     "id": "2FF411BD-89C9-45D8-8D22-742296A725F4",
+     "npsGovPurchaseUrl": ""
+    },
+    {
+     "entranceFeeType": "Entrance - Motorcycle",
+     "startDate": {
+      "month": 1,
+      "holiday": null,
+      "day": 1
+     },
+     "paymentDescription": "Pay the park entrance fee at the entrance booth upon arrival or ahead of time at Recreation.gov",
+     "recGovPurchaseUrl": "https://www.recreation.gov/sitepass/74330",
+     "timedEntryLocation": "",
+     "endDate": {
+      "month": 12,
+      "holiday": null,
+      "day": 31
+     },
+     "exceptions": "",
+     "payGovPurchaseUrl": "",
+     "cost": "25.00",
+     "timedEntryShortDescription": "",
+     "description": "Valid for 7 days. Admits up to 2 private, non-commercial motorcycles with up to 4 total passengers.",
+     "informationUrl": "",
+     "id": "A497A680-D336-429B-B722-543E78A74CDF",
+     "npsGovPurchaseUrl": ""
+    },
+    {
+     "entranceFeeType": "Entrance - Per Person",
+     "startDate": {
+      "month": 1,
+      "holiday": null,
+      "day": 1
+     },
+     "paymentDescription": "Pay the park entrance fee at the entrance booth upon arrival or ahead of time at Recreation.gov.",
+     "recGovPurchaseUrl": "https://www.recreation.gov/sitepass/74330",
+     "timedEntryLocation": "",
+     "endDate": {
+      "month": 12,
+      "holiday": null,
+      "day": 31
+     },
+     "exceptions": "",
+     "payGovPurchaseUrl": "",
+     "cost": "15.00",
+     "timedEntryShortDescription": "",
+     "description": "Admits one individual with no car. Typically used for bicyclists, hikers, and pedestrians. Youth 15 and under are admitted free.",
+     "informationUrl": "",
+     "id": "C2E9F733-7E7A-4C39-959C-A168FF921E7D",
+     "npsGovPurchaseUrl": ""
+    }
+   ],
+   "passes": [
+    {
+     "exceptions": "",
+     "payGovPurchaseUrl": "",
+     "cost": "55.00",
+     "image": [
+      {
+       "credit": "NPS Photo",
+       "title": "Southeast Utah Group Parks Annual Pass",
+       "altText": "park pass with image of a lizard perched on a rock, NPS black bar and logo",
+       "caption": "Southeast Utah Group Parks 2024 Annual Pass",
+       "url": "https://www.nps.gov/common/uploads/entrance_pass/3FD72B16-A0A5-CDD1-FE578697D279D943.jpg"
+      }
+     ],
+     "description": "Valid for one year through the month of purchase. Admits one (1) private, non-commercial vehicle or its pass holder to Arches and Canyonlands national parks, and Natural Bridges and Hovenweep national monuments. U.S. residents only.",
+     "paymentDescription": "",
+     "category": "Annual Entrance - Park",
+     "informationUrl": "",
+     "recGovPurchaseUrl": "https://www.recreation.gov/sitepass/74330",
+     "id": "B94F7638-0C3A-4CD8-90AD-BFA1C0F814B1",
+     "npsGovPurchaseUrl": ""
+    }
+   ]
+  }
+ ]
+}

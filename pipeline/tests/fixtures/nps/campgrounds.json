@@ -1,0 +1,320 @@
+{
+ "total": "2",
+ "limit": "5",
+ "start": "0",
+ "data": [
+  {
+   "id": "2DEDB733-BCA8-41FF-8E0C-3E676DE620DF",
+   "url": "https://www.nps.gov/zion/planyourvisit/watchman-campground.htm",
+   "name": "Watchman Campground",
+   "parkCode": "zion",
+   "description": "Watchman Campground is located next to the Zion Canyon Visitor Center, ¼ mile away from the South Entrance in Springdale, Utah. Tent, RV, and group campsites are typically available year-round. All sites include a parking space, a picnic table, a fire ring, and space for a tent or RV/camper. All campsites in Watchman Campground require reservations. Reservations can be made up to 6 months in advance for standard sites or 12 months for group sites. First-come, first-served sites are not available.",
+   "latitude": "37.19758522446287",
+   "longitude": "-112.98730689540673",
+   "latLong": "{lat:37.19758522446287, lng:-112.98730689540673}",
+   "audioDescription": "Watchman Campground is located ¼ mile from the South Entrance. Watchman Campground has seven standard accessible sites and two accessible group sites, all of which have accessible restrooms nearby. The road access route to the Visitor Center and Shuttle Stop has grades of up to 5% for 30-foot stretches. An alternate concrete and asphalt-paved pathway adjacent to the amphitheater through the river entrance plaza has slopes of up to 18% for 5’ stretches and slopes up to 8% for 39 foot stretches with some uneven surfaces. A beach access route near site B56 allows visitors using mobility devices to get close to the Virgin River, however flooding has created a step at the end of the concrete pathway. The amphitheater has accessible seating located on the top row.",
+   "isPassportStampLocation": "0",
+   "passportStampLocationDescription": "",
+   "geometryPoiId": "CE2E619D-B574-4E3D-B648-973ABE166C09",
+   "reservationInfo": "Reservations for campsites at Watchman Campground can be made up to six months before your arrival date. Reserve sites online at www.recreation.gov or by calling 877-444-6777. The campground is full nearly every night during the peak season; early reservations are strongly encouraged.",
+   "reservationUrl": "https://www.recreation.gov/camping/campgrounds/232445",
+   "regulationsurl": "https://www.nps.gov/zion/planyourvisit/camping-regulations.htm",
+   "regulationsOverview": "Some key regulations are listed below. For a more complete list of regulations, visit the park's campground regulations page. - Check-out time is 11:00 am. Check-in is available any time after 12:00 pm. - Quiet hours are from 10:00 pm to 8:00 am. - Generators are not permitted at any time. - Hammocks, slacklines, or any other items may not be attached to trees or park structures. - Do not move picnic tables. - All food and waste must be properly stored or disposed of. - Tents and vehicles must not be on vegetation. - No fires are permitted when fire restrictions are in place. - Owners must take care of and clean up after their pets.",
+   "amenities": {
+    "trashRecyclingCollection": "Yes - year round",
+    "toilets": [
+     "Flush Toilets - year round"
+    ],
+    "internetConnectivity": "No",
+    "showers": [
+     "None"
+    ],
+    "cellPhoneReception": "Yes - year round",
+    "laundry": "No",
+    "amphitheater": "Yes - seasonal",
+    "dumpStation": "Yes - year round",
+    "campStore": "No",
+    "staffOrVolunteerHostOnsite": "Yes - year round",
+    "potableWater": [
+     "Yes - year round"
+    ],
+    "iceAvailableForSale": "No",
+    "firewoodForSale": "No",
+    "foodStorageLockers": "No"
+   },
+   "contacts": {
+    "phoneNumbers": [
+     {
+      "phoneNumber": "4357723256",
+      "description": "",
+      "extension": "",
+      "type": "Voice"
+     }
+    ],
+    "emailAddresses": [
+     {
+      "description": "General park questions may be emailed to zion_park_information@nps.gov.",
+      "emailAddress": "zion_watchman_campground@nps.gov"
+     }
+    ]
+   },
+   "fees": [
+    {
+     "cost": "35.00",
+     "description": "There are 69 campsites that are for tents only with combined vehicle length less than 19' (5.8 m).\n\nThere are 18 Tent Only, Walk-in campsites. These sites are a short walking distance from parking.",
+     "title": "Non-electric Campsites"
+    },
+    {
+     "cost": "45.00",
+     "description": "Generators are not permitted, but these campsites have electrical hookups. Reserve an electric campsite if you need power.",
+     "title": "Electric Campsites"
+    },
+    {
+     "cost": "50.00",
+     "description": "Group campsites are non-electric and only allow tents. Maximum occupancy varies depending on the site. Check the Superintendent's Compendium for exact limits: https://www.nps.gov/zion/learn/management/superintendents-compendium.htm#watchman-group-sites",
+     "title": "Group Campsites (Small)"
+    },
+    {
+     "cost": "90.00",
+     "description": "Group campsites are non-electric and only allow tents. Maximum occupancy varies depending on the site. Check the Superintendent's Compendium for exact limits: https://www.nps.gov/zion/learn/management/superintendents-compendium.htm#watchman-group-sites",
+     "title": "Group Campsites (Medium)"
+    },
+    {
+     "cost": "130.00",
+     "description": "Group campsites are non-electric and only allow tents. Maximum occupancy varies depending on the site. Check the Superintendent's Compendium for exact limits: https://www.nps.gov/zion/learn/management/superintendents-compendium.htm#watchman-group-sites",
+     "title": "Group Campsites (Large)"
+    }
+   ],
+   "directionsOverview": "Watchman Campground is located next to the Zion Canyon Visitor Center, ¼ mile away from the South Entrance in Springdale, Utah. After entering the park, follow the signs to reach the campground.",
+   "directionsUrl": "http://www.nps.gov/zion/planyourvisit/directions.htm",
+   "operatingHours": [
+    {
+     "exceptions": [],
+     "description": "Watchman Campground is typically open year-round. The D, E, and F Loops may experience seasonal closures due to weather or maintenance needs. Check recreation.gov for current availability. All sites in Watchman Campground require reservations.",
+     "standardHours": {
+      "wednesday": "All Day",
+      "monday": "All Day",
+      "thursday": "All Day",
+      "sunday": "All Day",
+      "tuesday": "All Day",
+      "friday": "All Day",
+      "saturday": "All Day"
+     },
+     "name": "Watchman Campground"
+    }
+   ],
+   "addresses": [
+    {
+     "postalCode": "84767",
+     "city": "Springdale",
+     "stateCode": "UT",
+     "countryCode": "US",
+     "provinceTerritoryCode": "",
+     "line1": "UT-9",
+     "type": "Physical",
+     "line3": "",
+     "line2": ""
+    },
+    {
+     "postalCode": "84767",
+     "city": "Springdale",
+     "stateCode": "UT",
+     "countryCode": "US",
+     "provinceTerritoryCode": "",
+     "line1": "1 Zion Park Blvd",
+     "type": "Mailing",
+     "line3": "",
+     "line2": ""
+    }
+   ],
+   "weatherOverview": "Zion is known for a wide range of weather conditions. Temperatures vary with changes in elevation and day/night temperatures may differ by over 30°F. More details are on our weather webpage: https://www.nps.gov/zion/planyourvisit/weather-and-climate.htm",
+   "numberOfSitesReservable": "176",
+   "numberOfSitesFirstComeFirstServe": "0",
+   "campsites": {
+    "totalSites": "184",
+    "group": "6",
+    "horse": "0",
+    "tentOnly": "18",
+    "electricalHookups": "92",
+    "rvOnly": "6",
+    "walkBoatTo": "18",
+    "other": "0"
+   },
+   "accessibility": {
+    "wheelchairAccess": "Fire grills are elevated, and picnic tables are extended. An asphalt trail leads to the Watchman Amphitheater. Bathrooms are wheelchair accessible. Some restrooms have gravel pathways. Pavement in some sites is broken and can make wheelchair use difficult.",
+    "internetInfo": "The park does not offer public internet service. Nearby businesses may have public wifi.",
+    "cellPhoneInfo": "Cell service is generally reliable within the campground. Signal can be spotty depending on your carrier and how busy the park is.",
+    "fireStovePolicy": "Seasonal fire restrictions are common - check with a ranger or camp host for current fire restrictions. Fires are only permitted in the furnished grates at each site. Only common fuel sources (such as firewood or charcoal) may be used. No burning of trash or manufactured/synthetic materials is allowed. Fires should never be left unattended and must be fully extinguished before leaving. Wood gathering is prohibited within the park. Purchase wood in nearby communities. Gas or liquid-fueled stoves and lanterns are allowed, but they should only be lit on bare ground away from vegetation. Lanterns may not be hung from trees. For additional regulations details, visit https://www.nps.gov/zion/planyourvisit/camping-regulations.htm",
+    "rvAllowed": "1",
+    "rvInfo": "Sites and their parking areas are a variety of sizes. Length limits for each site are provided in the site details on recreation.gov.",
+    "rvMaxLength": "40",
+    "additionalInfo": "All services are available in Springdale, Utah, one half-mile away. There are no full-hookup campsites; a dump station is available for campers. Sites with trees/shade can only accommodate vehicles with maximum height of 12' 6\" (3.81 m). Electric campsites are available in Loops A and B. Nonelectric campsites are in Loops C, D, E, and F. There are 18 Tent Only, Walk-in campsites. These sites are a short walking distance from vehicle parking and are ideal for bicyclists and backpackers. Additional regulations can be found on the park's camping regulations page at https://www.nps.gov/zion/planyourvisit/camping-regulations.htm",
+    "trailerMaxLength": "40",
+    "adaInfo": "Watchman Campground has several accessible sites and multiple other flat sites with easy access to six accessible restrooms. The amphitheater has accessible seating located on the top row. The road access route to the Visitor Center and Shuttle Stop has grades of up to 5% for 30-foot stretches, but has trench drain covers across sections of road with openings wider than 1 inch in certain locations. An alternate concrete and asphalt-paved pathway adjacent to the amphitheater through the river entrance plaza has slopes of up to 18% for 5-foot stretches and slopes up to 8% for 39-foot stretches.",
+    "trailerAllowed": "1",
+    "accessRoads": [
+     "Paved Roads - All vehicles OK"
+    ],
+    "classifications": [
+     "Developed Campground"
+    ]
+   },
+   "relevanceScore": 1.0,
+   "lastIndexedDate": ""
+  },
+  {
+   "id": "BC2D51FF-DE4E-407C-86B3-3470BE11BBAF",
+   "url": "https://www.nps.gov/zion/planyourvisit/south-campground.htm",
+   "name": "South Campground",
+   "parkCode": "zion",
+   "description": "South Campground is located between the Zion Canyon Visitor Center and Zion Nature Center, ½ mile from the South Entrance in Springdale, Utah. Campsites are typically available from mid-March through October 31. All sites include a parking space, a picnic table, a fire ring, a food storage box, and space for a tent or RV/camper. All campsites in South Campground require reservations. Reservations can be made up to 2 weeks in advance. First-come, first-served sites are not available.",
+   "latitude": "37.20374259940827",
+   "longitude": "-112.98419155776429",
+   "latLong": "{lat:37.20374259940827, lng:-112.98419155776429}",
+   "audioDescription": "South Campground is located between the Zion Canyon Visitor Center and Zion Nature Center, ½ mile from the South Entrance at Springdale, Utah. All sites include a parking space, a picnic table, a fire ring, a food storage box, and space for a tent or RV/camper. All campsites in South Campground require reservations. Reservations can be made up to two weeks in advance. First-come, first-served sites are not available. Campsites are typically available from mid-March through October 31. South Campground has nine ADA accessible sites, with accessible restrooms nearby.",
+   "isPassportStampLocation": "0",
+   "passportStampLocationDescription": "",
+   "geometryPoiId": "3880B9FC-1578-4D6A-9E35-2BD270321973",
+   "reservationInfo": "Reservations for campsites at South Campground can be made online at www.recreation.gov or by calling 877-444-6777. Reservations are available up to 14 days in advance. Park campgrounds are full nearly every night during the peak season; early reservations are strongly encouraged.",
+   "reservationUrl": "https://www.recreation.gov/camping/campgrounds/272266",
+   "regulationsurl": "https://www.nps.gov/zion/planyourvisit/camping-regulations.htm",
+   "regulationsOverview": "Some key regulations are listed below. For a more complete list of regulations, visit the park's campground regulations page. - Check-out time is 11:00 am. Check-in is typically available any time after 12:00 pm. - Quiet hours are from 10:00 pm to 8:00 am. - Generators may only run between the hours of 8 am - 10 am and 6 pm - 8 pm. - Hammocks, slacklines, or any other items may not be attached to trees or park structures. - Do not move picnic tables. - All food and waste must be properly stored or disposed of. - Tents and vehicles must not be on vegetation. - No fires are permitted when fire restrictions are in place. - Owners must take care of and clean up after their pets.",
+   "amenities": {
+    "trashRecyclingCollection": "Yes - year round",
+    "toilets": [
+     "Flush Toilets - year round"
+    ],
+    "internetConnectivity": "No",
+    "showers": [
+     "None"
+    ],
+    "cellPhoneReception": "Yes - year round",
+    "laundry": "No",
+    "amphitheater": "Yes - seasonal",
+    "dumpStation": "Yes - seasonal",
+    "campStore": "No",
+    "staffOrVolunteerHostOnsite": "Yes - seasonal",
+    "potableWater": [
+     "Yes - seasonal"
+    ],
+    "iceAvailableForSale": "No",
+    "firewoodForSale": "No",
+    "foodStorageLockers": "Yes - year round"
+   },
+   "contacts": {
+    "phoneNumbers": [
+     {
+      "phoneNumber": "4357723256",
+      "description": "",
+      "extension": "",
+      "type": "Voice"
+     }
+    ],
+    "emailAddresses": [
+     {
+      "description": "General park questions may be emailed to zion_park_information@nps.gov.",
+      "emailAddress": "zion_south_campground@nps.gov"
+     }
+    ]
+   },
+   "fees": [
+    {
+     "cost": "35.00",
+     "description": "Standard sites are equipped with a picnic table, a fire ring, a food storage box, and space for a tent or RV/camper.",
+     "title": "Standard Campsites"
+    }
+   ],
+   "directionsOverview": "South Campground is located next to the Zion Nature Center, ½ mile away from the South Entrance at Springdale, Utah. After entering the park, head straight on the Zion-Mt. Carmel Highway. After roughly ¼ mile, there will be a sign for the South Campground. The campground is located just off the highway.",
+   "directionsUrl": "https://www.nps.gov/zion/planyourvisit/directions.htm",
+   "operatingHours": [
+    {
+     "exceptions": [
+      {
+       "exceptionHours": {
+        "wednesday": "Closed",
+        "monday": "Closed",
+        "thursday": "Closed",
+        "sunday": "Closed",
+        "tuesday": "Closed",
+        "friday": "Closed",
+        "saturday": "Closed"
+       },
+       "startDate": "2026-10-23",
+       "name": "Winter Closure",
+       "endDate": "2027-03-14"
+      }
+     ],
+     "description": "South Campground is open seasonally during spring, summer, and fall, typically from mid-March through October 31. The campground closes temporarily in winter.",
+     "standardHours": {
+      "wednesday": "All Day",
+      "monday": "All Day",
+      "thursday": "All Day",
+      "sunday": "All Day",
+      "tuesday": "All Day",
+      "friday": "All Day",
+      "saturday": "All Day"
+     },
+     "name": "South Campground"
+    }
+   ],
+   "addresses": [
+    {
+     "postalCode": "84767",
+     "city": "Springdale",
+     "stateCode": "UT",
+     "countryCode": "US",
+     "provinceTerritoryCode": "",
+     "line1": "Zion-Mt. Carmel Highway",
+     "type": "Physical",
+     "line3": "",
+     "line2": ""
+    },
+    {
+     "postalCode": "84767",
+     "city": "Springdale",
+     "stateCode": "UT",
+     "countryCode": "US",
+     "provinceTerritoryCode": "",
+     "line1": "1 Zion Park Blvd",
+     "type": "Mailing",
+     "line3": "",
+     "line2": ""
+    }
+   ],
+   "weatherOverview": "Zion is known for a wide range of weather conditions. Temperatures vary with changes in elevation and day/night temperatures may differ by over 30°F. More details are on our weather webpage: https://www.nps.gov/zion/planyourvisit/weather-and-climate.htm",
+   "numberOfSitesReservable": "124",
+   "numberOfSitesFirstComeFirstServe": "0",
+   "campsites": {
+    "totalSites": "124",
+    "group": "0",
+    "horse": "0",
+    "tentOnly": "18",
+    "electricalHookups": "0",
+    "rvOnly": "0",
+    "walkBoatTo": "18",
+    "other": "0"
+   },
+   "accessibility": {
+    "wheelchairAccess": "There are nine ADA accessible campsites with paved connections to accessible restrooms. Fire grills are elevated, and picnic tables are extended. The Pa'rus Trail, a paved trail which connects to the campground, can be traversed by wheelchairs with assistance. This trail follows the Virgin River and connects to the Zion Canyon Visitor Center.",
+    "internetInfo": "The park does not offer public internet service. Nearby businesses may have public wifi.",
+    "cellPhoneInfo": "Cell service is generally reliable within the campground. Signal can be spotty depending on your carrier and how busy the park is.",
+    "fireStovePolicy": "Seasonal fire restrictions are common - check with a ranger or camp host for current fire restrictions. Fires are only permitted in the furnished grates at each site. Only common fuel sources (such as firewood or charcoal) may be used. No burning of trash or manufactured/synthetic materials is allowed. Fires should never be left unattended and must be fully extinguished before leaving. Wood gathering is prohibited within the park. Purchase wood in nearby communities. Gas or liquid-fueled stoves and lanterns are allowed, but they should only be lit on bare ground away from vegetation. Lanterns may not be hung from trees. For additional regulations details, visit https://www.nps.gov/zion/planyourvisit/camping-regulations.htm",
+    "rvAllowed": "1",
+    "rvInfo": "Campsites and their parking areas are a variety of sizes. Vehicle length limits for each site are provided in the site details on recreation.gov.",
+    "rvMaxLength": "40",
+    "additionalInfo": "All services are available in Springdale, Utah, one half-mile away. Additional regulations can be found on the park's camping regulations page at https://www.nps.gov/zion/planyourvisit/camping-regulations.htm",
+    "trailerMaxLength": "40",
+    "adaInfo": "South Campground has nine ADA accessible sites and multiple other flat sites with paved paths to accessible restrooms.",
+    "trailerAllowed": "1",
+    "accessRoads": [
+     "Paved Roads - All vehicles OK"
+    ],
+    "classifications": [
+     "Developed Campground"
+    ]
+   },
+   "relevanceScore": 1.0,
+   "lastIndexedDate": ""
+  }
+ ]
+}
