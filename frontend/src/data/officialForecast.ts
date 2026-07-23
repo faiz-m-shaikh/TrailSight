@@ -71,6 +71,36 @@ export function byHour({ values }: z.infer<typeof seriesSchema>): Map<number, nu
 const highest = (a: number | null, b: number | undefined) =>
   a === null ? (b ?? null) : Math.max(a, b ?? a);
 
+/**
+ * Raises the wind to the official forecast wherever that is stronger. World models smooth out
+ * mountains: on Mount Washington they gave less than half of the official gusts.
+ */
+export async function withOfficialWind(
+  forecast: Forecast,
+  at: Coordinates,
+  signal?: AbortSignal,
+): Promise<Forecast> {
+  if (!inUnitedStates(at)) return forecast;
+  try {
+    const { properties } = await findPoint(at, signal);
+    const grid = await getJson(properties.forecastGridData, gridSchema, {
+      source: SOURCE, signal, timeoutMs: 8_000, keepMs: 30 * 60_000,
+    }); // prettier-ignore
+    const [winds, gusts] = [byHour(grid.properties.windSpeed), byHour(grid.properties.windGust)];
+    return {
+      ...forecast,
+      hours: forecast.hours.map((hour) => ({
+        ...hour,
+        wind: highest(hour.wind, winds.get(hour.time)),
+        gust: highest(hour.gust, gusts.get(hour.time)),
+      })),
+    };
+  } catch {
+    // The page shows on its own when the National Weather Service does not answer.
+    return forecast;
+  }
+}
+
 export async function fetchOfficialForecast(
   at: Coordinates,
   signal?: AbortSignal,
