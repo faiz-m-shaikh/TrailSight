@@ -91,6 +91,12 @@ export function geomagneticLatitude({ latitude, longitude }: Coordinates): numbe
   return Math.asin(Math.min(Math.max(sine, -1), 1)) / RADIANS;
 }
 
+/** Kp at which aurora may show low on the horizon. Above 9 means practically never. */
+export function kpNeeded(geomagnetic: number): number {
+  const reach = OVAL_EDGE_AT_KP0 - HORIZON_REACH_DEGREES;
+  return Math.max(0, (reach - Math.abs(geomagnetic)) / OVAL_DEGREES_PER_KP);
+}
+
 export function activityFromKp(kp: number, geomagnetic: number): number {
   const edge = OVAL_EDGE_AT_KP0 - OVAL_DEGREES_PER_KP * kp;
   const margin = interpolate(Math.abs(geomagnetic) - edge, CURVES.margin);
