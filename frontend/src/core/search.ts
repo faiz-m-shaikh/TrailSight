@@ -158,7 +158,7 @@ function answers(query: string[], place: Prepared): number {
 
 /** Someone looking at a region most likely means the place there, unless another is far better known. */
 const NEARBY_BONUS = 0.4;
-const NEARBY_KM = 150;
+const NEARBY_KM = 70;
 export const nearness = (kilometres: number) =>
   1 + NEARBY_BONUS * Math.exp(-((kilometres / NEARBY_KM) ** 2));
 
