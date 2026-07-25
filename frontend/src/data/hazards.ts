@@ -107,3 +107,16 @@ export interface HeatNearby {
   count: number;
   nearest: number;
 }
+
+/** Heat that satellites saw around a place in the past day. */
+export async function fetchHeat(at: Coordinates, reach: number): Promise<HeatNearby> {
+  const { updated, spots } = await loadFires();
+  if (Date.now() - updated > 2 * STALE_MS)
+    throw new Error("The satellite fire map is out of date.");
+  const here = toPosition(at);
+  const gaps = spots
+    .filter(([x, y]) => Math.abs(y - at.latitude) < 0.5 && Math.abs(x - at.longitude) < 1)
+    .map(([x, y]) => distance([x, y], here))
+    .filter((gap) => gap < reach);
+  return { updated, count: gaps.length, nearest: Math.min(...gaps) };
+}
