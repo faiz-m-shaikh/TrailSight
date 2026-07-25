@@ -130,6 +130,16 @@ const distinct = (text: string) => words(text).filter((word) => !GENERIC.has(wor
 
 const URGENCY = ["Danger", "Park Closure", "Caution", "Information"];
 const rankOf = ({ category }: ParkAlert) => (URGENCY.indexOf(category) + 9) % 9;
+/** The most serious first, and before those the ones that name what someone is looking at. */
+export function byUrgency(alerts: ParkAlert[], name = ""): ParkAlert[] {
+  const named = new Set(alerts.filter((alert) => mentions(alert, name)));
+  return alerts.toSorted(
+    (a, b) =>
+      Number(named.has(b)) - Number(named.has(a)) ||
+      rankOf(a) - rankOf(b) ||
+      b.updated.localeCompare(a.updated),
+  );
+}
 
 /** Whether a notice is about one trail rather than something elsewhere in the park. */
 export function mentions({ title, text }: ParkAlert, name: string): boolean {
