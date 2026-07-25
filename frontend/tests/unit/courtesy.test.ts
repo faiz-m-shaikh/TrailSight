@@ -57,4 +57,30 @@ describe("courtesy to shared services", () => {
     await expect(takeTurn(url, undefined, request)).rejects.toBeInstanceOf(PausedError);
     expect(request).toHaveBeenCalledTimes(1);
   });
+
+  it("waits for a busy service as long as it is told to", async () => {
+    vi.useFakeTimers();
+    const asked: number[] = [];
+    vi.stubGlobal("fetch", async () => {
+      asked.push(Date.now());
+      return new Response("done", { status: asked.length < 3 ? 504 : 200 });
+    });
+    const answer = getText(url, { source: "Trails", patienceMs: 45_000 });
+    await vi.runAllTimersAsync();
+    expect(await answer).toBe("done");
+    expect(asked[1] - asked[0]).toBeGreaterThanOrEqual(10_000);
+    expect(asked[2] - asked[1]).toBeGreaterThanOrEqual(10_000);
+  });
+
+  it("gives up in the end", async () => {
+    vi.useFakeTimers();
+    const request = vi.fn(async () => new Response("", { status: 504 }));
+    vi.stubGlobal("fetch", request);
+    const answer = expect(getText(url, { source: "Trails", patienceMs: 45_000 })).rejects.toThrow(
+      "Trails is busy",
+    );
+    await vi.runAllTimersAsync();
+    await answer;
+    expect(request.mock.calls.length).toBeLessThan(7);
+  });
 });
