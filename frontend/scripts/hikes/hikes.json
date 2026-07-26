@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "half-dome",
+    "name": "Half Dome",
+    "area": "Yosemite, California",
+    "shape": "return",
+    "photo": "Half Dome cables Yosemite",
+    "points": [
+      [37.7325, -119.558],
+      [37.7275, -119.5432],
+      [37.7252, -119.5337],
+      [37.7459, -119.5332]
+    ],
+    "miles": 15,
+    "source": "https://www.nps.gov/yose/planyourvisit/halfdome.htm",
+    "picture": {
+      "title": "File:Half Dome with Eastern Yosemite Valley (Zuschnitt).jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Half_Dome_with_Eastern_Yosemite_Valley_%28Zuschnitt%29.jpg/500px-Half_Dome_with_Eastern_Yosemite_Valley_%28Zuschnitt%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Half_Dome_with_Eastern_Yosemite_Valley_(Zuschnitt).jpg",
+      "author": "Thomas Wolf, www.foto-tw.de",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "region": "United States",
+    "permit": {
+      "title": "Permit needed past the subdome",
+      "text": "Whenever the cables are up, roughly late May to mid October, everyone going past the base of the subdome needs a permit. There is a lottery in March, and a daily one two days ahead during the season, both on recreation.gov.",
+      "from": "National Park Service"
+    },
+    "gear": [["Gloves with grip", "for the steel cables on the last climb"]]
+  },
+  {
+    "id": "everest-base-camp-gorak-shep",
+    "name": "Everest Base Camp from Gorak Shep",
+    "area": "Khumbu, Nepal",
+    "shape": "return",
+    "photo": "Everest Base Camp Khumbu",
+    "points": [
+      [27.9809, 86.8286],
+      [28.0043, 86.857]
+    ],
+    "also": ["Everest Base Camp"],
+    "region": "Asia",
+    "picture": {
+      "title": "File:Khumbutse.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Khumbutse.jpg/500px-Khumbutse.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Khumbutse.jpg",
+      "author": "Peellden",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "permit": {
+      "title": "Two permits needed",
+      "text": "The entry permit of Sagarmatha National Park and the trek permit of the Khumbu Pasang Lhamu municipality.",
+      "from": "Nepal"
+    }
+  },
+  {
+    "id": "tre-cime-di-lavaredo",
+    "name": "Tre Cime di Lavaredo Loop",
+    "area": "Dolomites, Italy",
+    "shape": "loop",
+    "photo": "Tre Cime di Lavaredo",
+    "points": [
+      [46.6122, 12.2947],
+      [46.6167, 12.3135],
+      [46.6366, 12.3107],
+      [46.6243, 12.287],
+      [46.6122, 12.2947]
+    ],
+    "picture": {
+      "title": "File:2019 Tre Cime.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/2019_Tre_Cime.jpg/500px-2019_Tre_Cime.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:2019_Tre_Cime.jpg",
+      "author": "Tiia Monto",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "also": ["Tre Cime di Lavaredo", "Drei Zinnen"],
+    "region": "Europe"
+  },
+  {
+    "id": "angels-landing",
+    "name": "Angels Landing",
+    "area": "Zion, Utah",
+    "shape": "return",
+    "photo": "Angels Landing Zion",
+    "points": [
+      [37.2592, -112.9512],
+      [37.2694, -112.948]
+    ],
+    "picture": {
+      "title": "File:Angels Landing - Zion Canyon.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Angels_Landing_-_Zion_Canyon.jpg/500px-Angels_Landing_-_Zion_Canyon.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Angels_Landing_-_Zion_Canyon.jpg",
+      "author": "Óðinn",
+      "licence": "CC BY-SA 2.5 ca",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en"
+    },
+    "region": "United States"
+  },
+  {
+    "id": "preikestolen",
+    "name": "Preikestolen",
+    "area": "Rogaland, Norway",
+    "shape": "return",
+    "photo": "Preikestolen Pulpit Rock Lysefjord",
+    "points": [
+      [58.9911, 6.1379],
+      [58.9864, 6.1885]
+    ],
+    "picture": {
+      "title": "File:Lyse Fjord et Preikestolen.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Lyse_Fjord_et_Preikestolen.jpg/500px-Lyse_Fjord_et_Preikestolen.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lyse_Fjord_et_Preikestolen.jpg",
+      "author": "Clementp.fr",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "also": ["Pulpit Rock"],
+    "region": "Europe"
+  },
+  {
+    "id": "tongariro-alpine-crossing",
+    "name": "Tongariro Alpine Crossing",
+    "area": "Tongariro, New Zealand",
+    "shape": "oneway",
+    "photo": "Tongariro Alpine Crossing Emerald Lakes",
+    "points": [
+      [-39.1447, 175.5806],
+      [-39.137, 175.653],
+      [-39.0742, 175.6655]
+    ],
+    "also": ["Tongariro Crossing"],
+    "region": "Oceania",
+    "picture": {
+      "title": "File:Central Crater Tongariro.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Central_Crater_Tongariro.jpg/500px-Central_Crater_Tongariro.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Central_Crater_Tongariro.jpg",
+      "author": "Du Hugin Skulblaka",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "delicate-arch",
+    "name": "Delicate Arch",
+    "area": "Arches, Utah",
+    "shape": "return",
+    "photo": "Delicate Arch",
+    "points": [
+      [38.7356, -109.5206],
+      [38.7436, -109.4996]
+    ],
+    "miles": 3,
+    "source": "https://www.nps.gov/arch/planyourvisit/delicate-arch.htm",
+    "picture": {
+      "title": "File:Delicate arch sunset.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Delicate_arch_sunset.jpg/500px-Delicate_arch_sunset.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Delicate_arch_sunset.jpg",
+      "author": "Palacemusic",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "region": "United States"
+  },
+  {
+    "id": "tigers-nest",
+    "name": "Tiger's Nest (Paro Taktsang)",
+    "area": "Paro, Bhutan",
+    "shape": "return",
+    "photo": "Tiger's Nest (Paro Taktsang) Paro",
+    "points": [
+      [27.4863, 89.3575],
+      [27.4919, 89.3633]
+    ],
+    "also": ["Tigers Nest", "Paro Taktsang"],
+    "region": "Asia",
+    "picture": {
+      "title": "File:Paro Taktsang, Bhutan (edited).jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Paro_Taktsang%2C_Bhutan_%28edited%29.jpg/500px-Paro_Taktsang%2C_Bhutan_%28edited%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg",
+      "author": "Original: Nina R from Africa Derivative work: UnpetitproleX",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "id": "table-mountain-platteklip",
+    "name": "Table Mountain by Platteklip Gorge",
+    "area": "Cape Town, South Africa",
+    "shape": "return",
+    "photo": "Table Mountain Cape Town Platteklip",
+    "points": [
+      [-33.9518, 18.415],
+      [-33.9576, 18.4031]
+    ],
+    "picture": {
+      "title": "File:Table Mountain DanieVDM.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Table_Mountain_DanieVDM.jpg/500px-Table_Mountain_DanieVDM.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Table_Mountain_DanieVDM.jpg",
+      "author": "Danie van der Merwe from Cape Town, South Africa",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+    },
+    "also": ["Platteklip Gorge"],
+    "region": "Africa"
+  },
+  {
+    "id": "mirador-las-torres",
+    "name": "Mirador Las Torres",
+    "area": "Torres del Paine, Chile",
+    "shape": "return",
+    "photo": "Mirador Las Torres Torres del Paine",
+    "points": [
+      [-50.9738, -72.871],
+      [-50.9453, -72.9497]
+    ],
+    "also": ["Base of the Towers"],
+    "region": "South America",
+    "picture": {
+      "title": "File:Torres del Paine, Chile by Karen Chan 16.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Torres_del_Paine%2C_Chile_by_Karen_Chan_16.jpg/500px-Torres_del_Paine%2C_Chile_by_Karen_Chan_16.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Torres_del_Paine,_Chile_by_Karen_Chan_16.jpg",
+      "author": "Karen Chan 16",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "id": "mount-fuji-yoshida",
+    "name": "Mount Fuji by the Yoshida Trail",
+    "area": "Yamanashi, Japan",
+    "shape": "return",
+    "photo": "Mount Fuji Yoshida Trail",
+    "points": [
+      [35.3945, 138.733],
+      [35.3665, 138.7325]
+    ],
+    "picture": {
+      "title": "File:View of Mount Fuji from Ōwakudani 20211202.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/500px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+      "author": "Suicasmo",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "region": "Asia",
+    "permit": {
+      "title": "Short season, fee and booking",
+      "text": "In 2026 the trail was open from 1 July to 10 September. Climbers pay 4,000 yen, daily numbers are limited, and the gate is closed from 2 PM to 3 AM unless you have booked a mountain hut.",
+      "from": "Official website for Mt. Fuji climbing"
+    }
+  },
+  {
+    "id": "lake-agnes",
+    "name": "Lake Agnes Tea House",
+    "area": "Banff, Canada",
+    "shape": "return",
+    "photo": "Lake Agnes Tea House Banff",
+    "points": [
+      [51.4166, -116.217],
+      [51.4165, -116.244]
+    ],
+    "also": ["Lake Agnes"],
+    "region": "Canada",
+    "picture": {
+      "title": "File:1 lake agnes pano 2019.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/1_lake_agnes_pano_2019.jpg/500px-1_lake_agnes_pano_2019.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:1_lake_agnes_pano_2019.jpg",
+      "author": "Chensiyuan",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "havasu-falls",
+    "name": "Havasu Falls",
+    "area": "Havasupai, Arizona",
+    "shape": "return",
+    "photo": "Havasu Falls Havasupai",
+    "points": [
+      [36.16, -112.709],
+      [36.2552, -112.698]
+    ],
+    "also": ["Havasupai Falls"],
+    "region": "United States",
+    "picture": {
+      "title": "File:New havasu falls.JPG",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/New_havasu_falls.JPG/500px-New_havasu_falls.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:New_havasu_falls.JPG",
+      "author": "Gonzo fan2007",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "permit": {
+      "title": "Booking needed, no day hikes",
+      "text": "The Havasupai Tribe does not allow day hikes. A campground or lodge booking is the only way in, and it includes the permit.",
+      "from": "Havasupai Tribe"
+    }
+  },
+  {
+    "id": "laguna-69",
+    "name": "Laguna 69",
+    "area": "Huascarán, Peru",
+    "shape": "return",
+    "photo": "Laguna 69 Huascarán",
+    "points": [
+      [-9.0468, -77.6095],
+      [-9.0112, -77.6115]
+    ],
+    "region": "South America",
+    "picture": {
+      "title": "File:Laguna 69, Yungay - Huaraz - Perú.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Laguna_69%2C_Yungay_-_Huaraz_-_Per%C3%BA.jpg/500px-Laguna_69%2C_Yungay_-_Huaraz_-_Per%C3%BA.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Laguna_69,_Yungay_-_Huaraz_-_Per%C3%BA.jpg",
+      "author": "Christian Cruzado",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "id": "grinnell-glacier",
+    "name": "Grinnell Glacier",
+    "area": "Glacier, Montana",
+    "shape": "return",
+    "photo": "Grinnell Glacier",
+    "points": [
+      [48.797, -113.6685],
+      [48.7577, -113.7255]
+    ],
+    "picture": {
+      "title": "File:Grinnell Glacier with Lake and Salamander Glacier.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Grinnell_Glacier_with_Lake_and_Salamander_Glacier.jpg/500px-Grinnell_Glacier_with_Lake_and_Salamander_Glacier.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grinnell_Glacier_with_Lake_and_Salamander_Glacier.jpg",
+      "author": "Alexander Bock",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "region": "United States"
+  },
+  {
+    "id": "hooker-valley",
+    "name": "Hooker Valley Track",
+    "area": "Aoraki / Mount Cook, New Zealand",
+    "shape": "return",
+    "photo": "Hooker Valley Track Aoraki / Mount Cook",
+    "points": [
+      [-43.719, 170.0926],
+      [-43.689, 170.106]
+    ],
+    "also": ["Hooker Valley"],
+    "region": "Oceania",
+    "picture": {
+      "title": "File:Stocking Stream Shelter in Hooker Valley in front of Aoraki Mount Cook Range.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Stocking_Stream_Shelter_in_Hooker_Valley_in_front_of_Aoraki_Mount_Cook_Range.jpg/500px-Stocking_Stream_Shelter_in_Hooker_Valley_in_front_of_Aoraki_Mount_Cook_Range.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Stocking_Stream_Shelter_in_Hooker_Valley_in_front_of_Aoraki_Mount_Cook_Range.jpg",
+      "author": "Pseudopanax at English Wikipedia",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  {
+    "id": "lions-head",
+    "name": "Lion's Head",
+    "area": "Cape Town, South Africa",
+    "shape": "return",
+    "photo": "Lion's Head Cape Town",
+    "points": [
+      [-33.939, 18.396],
+      [-33.9349, 18.389]
+    ],
+    "also": ["Lions Head"],
+    "region": "Africa",
+    "picture": {
+      "title": "File:Fynbos, Lion's Head and trees from Table Mountain trail.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Fynbos%2C_Lion%27s_Head_and_trees_from_Table_Mountain_trail.jpg/500px-Fynbos%2C_Lion%27s_Head_and_trees_from_Table_Mountain_trail.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fynbos,_Lion%27s_Head_and_trees_from_Table_Mountain_trail.jpg",
+      "author": "Daniel Case",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "monterosso-vernazza",
+    "name": "Monterosso to Vernazza",
+    "area": "Cinque Terre, Italy",
+    "shape": "oneway",
+    "photo": "Monterosso to Vernazza Cinque Terre",
+    "points": [
+      [44.1459, 9.6564],
+      [44.135, 9.6848]
+    ],
+    "also": ["Cinque Terre Trail", "Sentiero Azzurro"],
+    "region": "Europe",
+    "picture": {
+      "title": "File:Vernazza and the sea, Cinque Terre, Italy.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Vernazza_and_the_sea%2C_Cinque_Terre%2C_Italy.jpg/500px-Vernazza_and_the_sea%2C_Cinque_Terre%2C_Italy.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Vernazza_and_the_sea,_Cinque_Terre,_Italy.jpg",
+      "author": "https://www.flickr.com/photos/150594450@N07/",
+      "licence": "CC BY 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.0"
+    }
+  },
+  {
+    "id": "mist-trail-nevada-fall",
+    "name": "Mist Trail to Nevada Fall",
+    "area": "Yosemite, California",
+    "shape": "return",
+    "photo": "Nevada Fall Yosemite",
+    "points": [
+      [37.7325, -119.558],
+      [37.7275, -119.5432],
+      [37.7252, -119.5337]
+    ],
+    "miles": 5.4,
+    "source": "https://www.nps.gov/yose/planyourvisit/vernalnevadatrail.htm",
+    "picture": {
+      "title": "File:Nevada Fall, Yosemite NP, CA, US - Diliff.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Nevada_Fall%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg/500px-Nevada_Fall%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Nevada_Fall,_Yosemite_NP,_CA,_US_-_Diliff.jpg",
+      "author": "Diliff",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "also": ["Mist Trail"],
+    "region": "United States"
+  },
+  {
+    "id": "kala-patthar",
+    "name": "Kala Patthar",
+    "area": "Khumbu, Nepal",
+    "shape": "return",
+    "photo": "Kala Patthar Khumbu",
+    "points": [
+      [27.9809, 86.8286],
+      [27.9958, 86.8285]
+    ],
+    "region": "Asia",
+    "picture": {
+      "title": "File:Kala Patthar Mountain, Nepal, Asia.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Kala_Patthar_Mountain%2C_Nepal%2C_Asia.jpg/500px-Kala_Patthar_Mountain%2C_Nepal%2C_Asia.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kala_Patthar_Mountain,_Nepal,_Asia.jpg",
+      "author": "Vyacheslav Argenberg",
+      "licence": "CC BY 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "permit": {
+      "title": "Two permits needed",
+      "text": "The entry permit of Sagarmatha National Park and the trek permit of the Khumbu Pasang Lhamu municipality.",
+      "from": "Nepal"
+    }
+  },
+  {
+    "id": "old-man-of-storr",
+    "name": "Old Man of Storr",
+    "area": "Isle of Skye, Scotland",
+    "shape": "return",
+    "photo": "Old Man of Storr Isle of Skye",
+    "points": [
+      [57.4975, -6.159],
+      [57.5073, -6.176]
+    ],
+    "region": "Europe",
+    "picture": {
+      "title": "File:The Storr by Grinner.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/The_Storr_by_Grinner.jpg/500px-The_Storr_by_Grinner.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:The_Storr_by_Grinner.jpg",
+      "author": "Grinner",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "rainbow-mountain",
+    "name": "Rainbow Mountain (Vinicunca)",
+    "area": "Cusco, Peru",
+    "shape": "return",
+    "photo": "Rainbow Mountain (Vinicunca) Cusco",
+    "points": [
+      [-13.8679, -71.293],
+      [-13.8679, -71.303]
+    ],
+    "also": ["Vinicunca", "Rainbow Mountain"],
+    "region": "South America",
+    "picture": {
+      "title": "File:Montaña Siete Colores Vinicunca.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Monta%C3%B1a_Siete_Colores_Vinicunca.jpg/500px-Monta%C3%B1a_Siete_Colores_Vinicunca.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_Siete_Colores_Vinicunca.jpg",
+      "author": "Jhonatan David Reategui Sifuentes",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "plain-of-six-glaciers",
+    "name": "Plain of Six Glaciers",
+    "area": "Banff, Canada",
+    "shape": "return",
+    "photo": "Plain of Six Glaciers Lake Louise",
+    "points": [
+      [51.4166, -116.217],
+      [51.4003, -116.264]
+    ],
+    "picture": {
+      "title": "File:1 lake louise pano 2019.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/1_lake_louise_pano_2019.jpg/500px-1_lake_louise_pano_2019.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:1_lake_louise_pano_2019.jpg",
+      "author": "Chensiyuan",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "region": "Canada"
+  },
+  {
+    "id": "mount-whitney",
+    "name": "Mount Whitney",
+    "area": "Sierra Nevada, California",
+    "shape": "return",
+    "photo": "Mount Whitney",
+    "points": [
+      [36.587, -118.2402],
+      [36.5713, -118.258],
+      [36.5629, -118.2794],
+      [36.5597, -118.2931],
+      [36.5786, -118.292]
+    ],
+    "miles": 22,
+    "source": "https://www.recreation.gov/permits/445860",
+    "picture": {
+      "title": "File:Mount Whitney 2003-03-25.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Mount_Whitney_2003-03-25.jpg/500px-Mount_Whitney_2003-03-25.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mount_Whitney_2003-03-25.jpg",
+      "author": "Geographer (talk · contribs)",
+      "licence": "CC BY 1.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/1.0"
+    },
+    "also": ["Mount Whitney Trail"],
+    "region": "United States",
+    "permit": {
+      "title": "Permit needed all year",
+      "text": "Every day trip into the Mount Whitney Zone needs a permit for that date. For the main season they are given out by lottery on recreation.gov, with applications in February.",
+      "from": "U.S. Forest Service"
+    },
+    "gear": [["A bag for human waste", "solid waste has to be carried out of the Whitney Zone"]]
+  },
+  {
+    "id": "laguna-de-los-tres",
+    "name": "Laguna de los Tres (Fitz Roy)",
+    "area": "Patagonia, Argentina",
+    "shape": "return",
+    "photo": "Laguna de los Tres Fitz Roy",
+    "points": [
+      [-49.3233, -72.8935],
+      [-49.2797, -72.983]
+    ],
+    "also": ["Fitz Roy Trek"],
+    "region": "South America",
+    "picture": {
+      "title": "File:Fitz Roy 2.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Fitz_Roy_2.jpg/500px-Fitz_Roy_2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fitz_Roy_2.jpg",
+      "author": "Prissantenbär",
+      "licence": "Public domain",
+      "licenceUrl": null
+    }
+  },
+  {
+    "id": "dove-lake-circuit",
+    "name": "Dove Lake Circuit",
+    "area": "Cradle Mountain, Australia",
+    "shape": "loop",
+    "photo": "Dove Lake Circuit Cradle Mountain",
+    "points": [
+      [-41.6502, 145.961],
+      [-41.6635, 145.9615],
+      [-41.657, 145.953],
+      [-41.6502, 145.961]
+    ],
+    "also": ["Dove Lake", "Cradle Mountain walk"],
+    "region": "Oceania",
+    "picture": {
+      "title": "File:Dove-Lake from South-2008.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Dove-Lake_from_South-2008.jpg/500px-Dove-Lake_from_South-2008.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Dove-Lake_from_South-2008.jpg",
+      "author": "Bjørn Christian Tørrissen",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "kilimanjaro-mandara",
+    "name": "Kilimanjaro to Mandara Hut",
+    "area": "Kilimanjaro, Tanzania",
+    "shape": "return",
+    "photo": "Kilimanjaro to Mandara Hut Kilimanjaro",
+    "points": [
+      [-3.243, 37.517],
+      [-3.18, 37.513]
+    ],
+    "also": ["Marangu Route"],
+    "region": "Africa",
+    "picture": {
+      "title": "File:Kilimanjaro from Amboseli.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kilimanjaro_from_Amboseli.jpg/500px-Kilimanjaro_from_Amboseli.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kilimanjaro_from_Amboseli.jpg",
+      "author": "Sergey Pesterev",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "permit": {
+      "title": "Licensed guide and permits required",
+      "text": "Nobody may climb alone. A registered operator provides the guide and arranges the park permits.",
+      "from": "Kilimanjaro National Park"
+    }
+  },
+  {
+    "id": "lac-blanc",
+    "name": "Lac Blanc from La Flégère",
+    "area": "Chamonix, France",
+    "shape": "return",
+    "photo": "Lac Blanc Chamonix",
+    "points": [
+      [45.96, 6.887],
+      [45.9816, 6.892]
+    ],
+    "also": ["Lac Blanc"],
+    "region": "Europe",
+    "picture": {
+      "title": "File:Chamonix - Lac Blanc 4.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Chamonix_-_Lac_Blanc_4.jpg/500px-Chamonix_-_Lac_Blanc_4.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Chamonix_-_Lac_Blanc_4.jpg",
+      "author": "Tiia Monto",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "skyline-loop",
+    "name": "Skyline Trail Loop",
+    "area": "Mount Rainier, Washington",
+    "shape": "loop",
+    "photo": "Skyline Trail Mount Rainier",
+    "points": [
+      [46.7861, -121.7352],
+      [46.8032, -121.7301],
+      [46.7965, -121.7186],
+      [46.7861, -121.7352]
+    ],
+    "miles": 5.5,
+    "source": "https://www.nps.gov/mora/planyourvisit/skyline-trail.htm",
+    "also": ["Skyline Trail"],
+    "region": "United States",
+    "picture": {
+      "title": "File:Rainier20200906.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Rainier20200906.jpg/500px-Rainier20200906.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rainier20200906.jpg",
+      "author": "Caleb Riston",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    }
+  },
+  {
+    "id": "annapurna-base-camp",
+    "name": "Annapurna Base Camp from Machhapuchhre",
+    "area": "Annapurna, Nepal",
+    "shape": "return",
+    "photo": "Annapurna Base Camp Annapurna",
+    "points": [
+      [28.525, 83.905],
+      [28.5308, 83.878]
+    ],
+    "also": ["Annapurna Base Camp", "Annapurna Sanctuary"],
+    "region": "Asia",
+    "picture": {
+      "title": "File:Machapuchre-wow.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Machapuchre-wow.jpg/500px-Machapuchre-wow.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Machapuchre-wow.jpg",
+      "author": "Nancy Collins",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "eiger-trail",
+    "name": "Eiger Trail",
+    "area": "Bernese Oberland, Switzerland",
+    "shape": "oneway",
+    "photo": "Eiger Trail Bernese Oberland",
+    "points": [
+      [46.5747, 7.974],
+      [46.601, 7.996]
+    ],
+    "region": "Europe",
+    "picture": {
+      "title": "File:North face.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/North_face.jpg/500px-North_face.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:North_face.jpg",
+      "author": "Terra3",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "garibaldi-lake",
+    "name": "Garibaldi Lake",
+    "area": "British Columbia, Canada",
+    "shape": "return",
+    "photo": "Garibaldi Lake British Columbia",
+    "points": [
+      [49.9574, -123.1203],
+      [49.943, -123.05]
+    ],
+    "picture": {
+      "title": "File:Garibaldi Lake seen from Panorama Ridge3.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Garibaldi_Lake_seen_from_Panorama_Ridge3.jpg/500px-Garibaldi_Lake_seen_from_Panorama_Ridge3.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Garibaldi_Lake_seen_from_Panorama_Ridge3.jpg",
+      "author": "The Cosmonaut",
+      "licence": "CC BY-SA 2.5 ca",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en"
+    },
+    "region": "Canada"
+  },
+  {
+    "id": "upper-yosemite-fall",
+    "name": "Upper Yosemite Fall",
+    "area": "Yosemite, California",
+    "shape": "return",
+    "photo": "Upper Yosemite Fall",
+    "points": [
+      [37.7424, -119.6022],
+      [37.7571, -119.5972]
+    ],
+    "miles": 7.2,
+    "source": "https://www.nps.gov/yose/planyourvisit/yosemitefallstrail.htm",
+    "picture": {
+      "title": "File:Yosemite Falls from trail, Yosemite NP, CA, US - Diliff.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Yosemite_Falls_from_trail%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg/500px-Yosemite_Falls_from_trail%2C_Yosemite_NP%2C_CA%2C_US_-_Diliff.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Yosemite_Falls_from_trail,_Yosemite_NP,_CA,_US_-_Diliff.jpg",
+      "author": "Diliff",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "region": "United States"
+  },
+  {
+    "id": "mount-kinabalu",
+    "name": "Mount Kinabalu",
+    "area": "Sabah, Malaysia",
+    "shape": "return",
+    "photo": "Mount Kinabalu Sabah",
+    "points": [
+      [6.0286, 116.5467],
+      [6.0745, 116.5585]
+    ],
+    "region": "Asia",
+    "picture": {
+      "title": "File:Kinabalu Sabah Borneo Kampong Kundasang panorama 2.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg/500px-Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg",
+      "author": "kallerna",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "toubkal",
+    "name": "Jebel Toubkal from the Refuge",
+    "area": "High Atlas, Morocco",
+    "shape": "return",
+    "photo": "Jebel Toubkal High Atlas",
+    "points": [
+      [31.0631, -7.938],
+      [31.0595, -7.9157]
+    ],
+    "also": ["Toubkal"],
+    "region": "Africa",
+    "picture": {
+      "title": "File:My Toubkal.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/My_Toubkal.jpg/500px-My_Toubkal.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:My_Toubkal.jpg",
+      "author": "SimonKing74",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "permit": {
+      "title": "Guide required",
+      "text": "Hikers from abroad need a licensed local guide, and papers are checked on the way up from Imlil.",
+      "from": "Moroccan authorities"
+    }
+  },
+  {
+    "id": "bright-angel-havasupai-gardens",
+    "name": "Bright Angel to Havasupai Gardens",
+    "area": "Grand Canyon, Arizona",
+    "shape": "return",
+    "photo": "Bright Angel Trail Grand Canyon",
+    "points": [
+      [36.0575, -112.1437],
+      [36.0777, -112.1262]
+    ],
+    "picture": {
+      "title": "File:Grand Canyon National Park - South - 03.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Grand_Canyon_National_Park_-_South_-_03.jpg/500px-Grand_Canyon_National_Park_-_South_-_03.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_National_Park_-_South_-_03.jpg",
+      "author": "Jarek Tuszyński",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "also": ["Bright Angel Trail"],
+    "region": "United States"
+  },
+  {
+    "id": "longs-peak",
+    "name": "Longs Peak by the Keyhole",
+    "area": "Rocky Mountain, Colorado",
+    "shape": "return",
+    "photo": "Longs Peak",
+    "points": [
+      [40.272, -105.5569],
+      [40.2611, -105.6203],
+      [40.255, -105.6151]
+    ],
+    "picture": {
+      "title": "File:Fall05-LongsPeakCU JPG RSZ md.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Fall05-LongsPeakCU_JPG_RSZ_md.jpg/500px-Fall05-LongsPeakCU_JPG_RSZ_md.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Fall05-LongsPeakCU_JPG_RSZ_md.jpg",
+      "author": "Original uploader was ProfPete (Pete Seel) at en.wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "also": ["Keyhole Route"],
+    "region": "United States"
+  },
+  {
+    "id": "ben-nevis",
+    "name": "Ben Nevis by the Mountain Track",
+    "area": "Highland, Scotland",
+    "shape": "return",
+    "photo": "Ben Nevis summit",
+    "points": [
+      [56.8109, -5.0767],
+      [56.7969, -5.0036]
+    ],
+    "picture": {
+      "title": "File:BenNevis2005.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/BenNevis2005.jpg/500px-BenNevis2005.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:BenNevis2005.jpg",
+      "author": "Thincat",
+      "licence": "Public domain",
+      "licenceUrl": null
+    },
+    "region": "Europe"
+  },
+  {
+    "id": "hidden-lake-overlook",
+    "name": "Hidden Lake Overlook",
+    "area": "Glacier, Montana",
+    "shape": "return",
+    "photo": "Hidden Lake Glacier National Park",
+    "points": [
+      [48.6957, -113.7184],
+      [48.6849, -113.7378]
+    ],
+    "picture": {
+      "title": "File:Glac hidden lake overlook 2000-07-26 072600n.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Glac_hidden_lake_overlook_2000-07-26_072600n.jpg/500px-Glac_hidden_lake_overlook_2000-07-26_072600n.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Glac_hidden_lake_overlook_2000-07-26_072600n.jpg",
+      "author": "NPS Photo",
+      "licence": "Public domain",
+      "licenceUrl": null
+    },
+    "region": "United States"
+  },
+  {
+    "id": "franconia-ridge-loop",
+    "name": "Franconia Ridge Loop",
+    "area": "White Mountains, New Hampshire",
+    "shape": "loop",
+    "photo": "Franconia Ridge",
+    "points": [
+      [44.142, -71.6813],
+      [44.1404, -71.646],
+      [44.1607, -71.6443],
+      [44.1602, -71.6602],
+      [44.142, -71.6813]
+    ],
+    "picture": {
+      "title": "File:AT - Franconia Ridge.JPG",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/AT_-_Franconia_Ridge.JPG/500px-AT_-_Franconia_Ridge.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:AT_-_Franconia_Ridge.JPG",
+      "author": "Paulba. Original uploader was Paulbalegend at en.wikipedia",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "region": "United States"
+  },
+  {
+    "id": "mcafee-knob",
+    "name": "McAfee Knob",
+    "area": "Appalachian Trail, Virginia",
+    "shape": "return",
+    "photo": "McAfee Knob",
+    "points": [
+      [37.3801, -80.0896],
+      [37.3925, -80.0363]
+    ],
+    "picture": {
+      "title": "File:VT Students on McAfee's Knob during winter - panoramio.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/VT_Students_on_McAfee%27s_Knob_during_winter_-_panoramio.jpg/500px-VT_Students_on_McAfee%27s_Knob_during_winter_-_panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:VT_Students_on_McAfee%27s_Knob_during_winter_-_panoramio.jpg",
+      "author": "Idawriter",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "region": "United States"
+  },
+  {
+    "id": "old-rag-circuit",
+    "name": "Old Rag",
+    "area": "Shenandoah, Virginia",
+    "shape": "loop",
+    "photo": "Old Rag Mountain Circuit",
+    "points": [
+      [38.5704, -78.3003],
+      [38.5517, -78.3147],
+      [38.5437, -78.3262],
+      [38.5704, -78.3003]
+    ],
+    "miles": 9.4,
+    "source": "https://www.nps.gov/thingstodo/old-rag-circuit.htm",
+    "picture": {
+      "title": "File:Old Rag from Skyline Drive VA1.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Old_Rag_from_Skyline_Drive_VA1.jpg/500px-Old_Rag_from_Skyline_Drive_VA1.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Old_Rag_from_Skyline_Drive_VA1.jpg",
+      "author": "Acroterion",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "also": ["Old Rag Circuit"],
+    "region": "United States"
+  },
+  {
+    "id": "canyon-overlook",
+    "name": "Canyon Overlook",
+    "area": "Zion, Utah",
+    "shape": "return",
+    "photo": "Canyon Overlook Zion",
+    "points": [
+      [37.2131, -112.941],
+      [37.2135, -112.9463]
+    ],
+    "region": "United States",
+    "picture": {
+      "title": "File:Overlook trail view - Zion Canyon.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Overlook_trail_view_-_Zion_Canyon.jpg/500px-Overlook_trail_view_-_Zion_Canyon.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Overlook_trail_view_-_Zion_Canyon.jpg",
+      "author": "Óðinn",
+      "licence": "CC BY-SA 2.5 ca",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5/ca/deed.en"
+    }
+  },
+  {
+    "id": "fairyland-loop",
+    "name": "Fairyland Loop",
+    "area": "Bryce Canyon, Utah",
+    "shape": "loop",
+    "photo": "Fairyland Loop Bryce Canyon",
+    "points": [
+      [37.6493, -112.1471],
+      [37.64, -112.1372],
+      [37.634, -112.149],
+      [37.6302, -112.1622],
+      [37.6493, -112.1471]
+    ],
+    "miles": 7.8,
+    "source": "https://www.nps.gov/thingstodo/fairyland-loop.htm",
+    "picture": {
+      "title": "File:Inspiration Point Bryce Canyon November 2018 panorama.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Inspiration_Point_Bryce_Canyon_November_2018_panorama.jpg/500px-Inspiration_Point_Bryce_Canyon_November_2018_panorama.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Inspiration_Point_Bryce_Canyon_November_2018_panorama.jpg",
+      "author": "King of Hearts",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "region": "United States"
+  },
+  {
+    "id": "emerald-lake",
+    "name": "Emerald Lake",
+    "area": "Rocky Mountain, Colorado",
+    "shape": "return",
+    "photo": "Emerald Lake Rocky Mountain National Park",
+    "points": [
+      [40.312, -105.6458],
+      [40.3097, -105.6673]
+    ],
+    "picture": {
+      "title": "File:Rocky Mountain NP, Emerald Lake - panoramio.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Rocky_Mountain_NP%2C_Emerald_Lake_-_panoramio.jpg/500px-Rocky_Mountain_NP%2C_Emerald_Lake_-_panoramio.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rocky_Mountain_NP,_Emerald_Lake_-_panoramio.jpg",
+      "author": "Frans-Banja Mulder",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+    },
+    "region": "United States"
+  },
+  {
+    "id": "sky-pond",
+    "name": "Sky Pond",
+    "area": "Rocky Mountain, Colorado",
+    "shape": "return",
+    "photo": "Sky Pond Rocky Mountain National Park",
+    "points": [
+      [40.3104, -105.6404],
+      [40.2785, -105.668]
+    ],
+    "region": "United States",
+    "picture": {
+      "title": "File:Cathedral Spires, Sky Pond.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Cathedral_Spires%2C_Sky_Pond.jpg/500px-Cathedral_Spires%2C_Sky_Pond.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Cathedral_Spires,_Sky_Pond.jpg",
+      "author": "Christine Warner",
+      "licence": "CC BY 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by/3.0"
+    }
+  },
+  {
+    "id": "mount-le-conte",
+    "name": "Mount Le Conte by Alum Cave",
+    "area": "Great Smoky Mountains, Tennessee",
+    "shape": "return",
+    "photo": "Mount Le Conte",
+    "points": [
+      [35.6291, -83.4511],
+      [35.6413, -83.4468],
+      [35.6541, -83.4366]
+    ],
+    "miles": 10,
+    "source": "https://www.nps.gov/thingstodo/leconte-via-alum-cave-trail.htm",
+    "picture": {
+      "title": "File:Mt. LeConte Clingmans Dome 05-31-20.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Mt._LeConte_Clingmans_Dome_05-31-20.jpg/500px-Mt._LeConte_Clingmans_Dome_05-31-20.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Mt._LeConte_Clingmans_Dome_05-31-20.jpg",
+      "author": "Bneu2013",
+      "licence": "CC0",
+      "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+    },
+    "region": "United States"
+  },
+  {
+    "id": "charlies-bunion",
+    "name": "Charlies Bunion",
+    "area": "Great Smoky Mountains, Tennessee",
+    "shape": "return",
+    "photo": "Charlies Bunion",
+    "points": [
+      [35.6112, -83.4253],
+      [35.6378, -83.376]
+    ],
+    "miles": 8,
+    "source": "https://www.nps.gov/thingstodo/charlies-bunion-via-appalachian-trail.htm",
+    "picture": {
+      "title": "File:Charlies-bunion-protrusion.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Charlies-bunion-protrusion.jpg/500px-Charlies-bunion-protrusion.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Charlies-bunion-protrusion.jpg",
+      "author": "Brian Stansberry",
+      "licence": "CC BY 2.5",
+      "licenceUrl": "https://creativecommons.org/licenses/by/2.5"
+    },
+    "region": "United States"
+  },
+  {
+    "id": "rainbow-falls",
+    "name": "Rainbow Falls",
+    "area": "Great Smoky Mountains, Tennessee",
+    "shape": "return",
+    "photo": "Rainbow Falls Great Smoky Mountains",
+    "points": [
+      [35.6757, -83.4857],
+      [35.6614, -83.4648]
+    ],
+    "miles": 5.6,
+    "source": "https://www.nps.gov/thingstodo/hike-to-rainbow-falls.htm",
+    "picture": {
+      "title": "File:Rainbow Falls Trail, Great Smoky Mountain National Park - 52029156833.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Rainbow_Falls_Trail%2C_Great_Smoky_Mountain_National_Park_-_52029156833.jpg/500px-Rainbow_Falls_Trail%2C_Great_Smoky_Mountain_National_Park_-_52029156833.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Rainbow_Falls_Trail,_Great_Smoky_Mountain_National_Park_-_52029156833.jpg",
+      "author": "John Manard",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "region": "United States"
+  },
+  {
+    "id": "guadalupe-peak",
+    "name": "Guadalupe Peak",
+    "area": "Guadalupe Mountains, Texas",
+    "shape": "return",
+    "photo": "Guadalupe Peak",
+    "points": [
+      [31.8966, -104.8282],
+      [31.8915, -104.8605]
+    ],
+    "miles": 8.4,
+    "source": "https://www.nps.gov/thingstodo/gumo_hike_guadalupe_peak.htm",
+    "picture": {
+      "title": "File:Guadalupe Nima2.JPG",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Guadalupe_Nima2.JPG/500px-Guadalupe_Nima2.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Guadalupe_Nima2.JPG",
+      "author": "Zereshk",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "region": "United States"
+  },
+  {
+    "id": "lassen-peak",
+    "name": "Lassen Peak",
+    "area": "Lassen Volcanic, California",
+    "shape": "return",
+    "photo": "Lassen Peak",
+    "points": [
+      [40.4748, -121.5057],
+      [40.4882, -121.505]
+    ],
+    "picture": {
+      "title": "File:Lassen Peak in June 2020.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Lassen_Peak_in_June_2020.jpg/500px-Lassen_Peak_in_June_2020.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Lassen_Peak_in_June_2020.jpg",
+      "author": "Frank Schulenburg",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "region": "United States"
+  },
+  {
+    "id": "taggart-lake",
+    "name": "Taggart Lake",
+    "area": "Grand Teton, Wyoming",
+    "shape": "return",
+    "photo": "Taggart Lake",
+    "points": [
+      [43.6932, -110.7328],
+      [43.704, -110.75]
+    ],
+    "miles": 3,
+    "source": "https://www.nps.gov/thingstodo/taggartlake.htm",
+    "picture": {
+      "title": "File:Bradley and Taggart Lakes.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Bradley_and_Taggart_Lakes.jpg/500px-Bradley_and_Taggart_Lakes.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Bradley_and_Taggart_Lakes.jpg",
+      "author": "National Park Service",
+      "licence": "Public domain",
+      "licenceUrl": null
+    },
+    "region": "United States"
+  },
+  {
+    "id": "hanakapiai-beach",
+    "name": "Hanakapiai Beach on the Kalalau Trail",
+    "area": "Kauai, Hawaii",
+    "shape": "return",
+    "photo": "Kalalau Trail",
+    "points": [
+      [22.2204, -159.5826],
+      [22.2086, -159.5979]
+    ],
+    "miles": 4,
+    "source": "https://dlnr.hawaii.gov/dsp/hiking/kauai/kalalau-trail/",
+    "picture": {
+      "title": "File:Hanakapiai Beach, Na Pali Coast, Kauai, Hawaii.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Hanakapiai_Beach%2C_Na_Pali_Coast%2C_Kauai%2C_Hawaii.jpg/500px-Hanakapiai_Beach%2C_Na_Pali_Coast%2C_Kauai%2C_Hawaii.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Hanakapiai_Beach,_Na_Pali_Coast,_Kauai,_Hawaii.jpg",
+      "author": "Jeff Kubina",
+      "licence": "CC BY-SA 2.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+    },
+    "region": "United States",
+    "permit": {
+      "title": "Reservation needed for visitors",
+      "text": "Visitors from outside Hawaii book entry or parking for Hāʻena State Park before they arrive, up to 30 days ahead. Residents enter free with an ID.",
+      "from": "Hawaii Division of State Parks"
+    }
+  },
+  {
+    "id": "fairy-falls",
+    "name": "Fairy Falls",
+    "area": "Yellowstone, Wyoming",
+    "shape": "return",
+    "photo": "Fairy Falls Yellowstone",
+    "points": [
+      [44.5155, -110.8325],
+      [44.5243, -110.8706]
+    ],
+    "miles": 5.4,
+    "source": "https://www.nps.gov/thingstodo/yell-trail-fairy-falls.htm",
+    "picture": {
+      "title": "File:Aerial image of Grand Prismatic Spring (view from the south).jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_south%29.jpg/500px-Aerial_image_of_Grand_Prismatic_Spring_%28view_from_the_south%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Aerial_image_of_Grand_Prismatic_Spring_(view_from_the_south).jpg",
+      "author": "Carsten Steger",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "also": ["Grand Prismatic Overlook"],
+    "region": "United States"
+  },
+  {
+    "id": "harding-icefield",
+    "name": "Harding Icefield",
+    "area": "Kenai Fjords, Alaska",
+    "shape": "return",
+    "photo": "Harding Icefield Trail",
+    "points": [
+      [60.1888, -149.6313],
+      [60.179, -149.696]
+    ],
+    "miles": 7.8,
+    "source": "https://www.nps.gov/kefj/planyourvisit/harding_icefield_trail.htm",
+    "picture": {
+      "title": "File:HardingExpanse.JPG",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/HardingExpanse.JPG/500px-HardingExpanse.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:HardingExpanse.JPG",
+      "author": "Roman Dial",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "region": "United States"
+  },
+  {
+    "id": "snowdon-llanberis-path",
+    "name": "Snowdon (Yr Wyddfa) by the Llanberis Path",
+    "area": "Eryri, Wales",
+    "shape": "return",
+    "photo": "Snowdon Yr Wyddfa summit",
+    "points": [
+      [53.114, -4.121],
+      [53.0685, -4.0763]
+    ],
+    "region": "Europe",
+    "picture": {
+      "title": "File:Snowdon from Llyn Llydaw.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Snowdon_from_Llyn_Llydaw.jpg/500px-Snowdon_from_Llyn_Llydaw.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Snowdon_from_Llyn_Llydaw.jpg",
+      "author": "User:Gdr",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "samaria-gorge",
+    "name": "Samaria Gorge",
+    "area": "Crete, Greece",
+    "shape": "oneway",
+    "photo": "Samaria Gorge Crete",
+    "points": [
+      [35.3081, 23.919],
+      [35.233, 23.961]
+    ],
+    "region": "Europe",
+    "picture": {
+      "title": "File:Φαράγγι Σαμαριάς.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%CE%A6%CE%B1%CF%81%CE%AC%CE%B3%CE%B3%CE%B9_%CE%A3%CE%B1%CE%BC%CE%B1%CF%81%CE%B9%CE%AC%CF%82.jpg/500px-%CE%A6%CE%B1%CF%81%CE%AC%CE%B3%CE%B3%CE%B9_%CE%A3%CE%B1%CE%BC%CE%B1%CF%81%CE%B9%CE%AC%CF%82.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:%CE%A6%CE%B1%CF%81%CE%AC%CE%B3%CE%B3%CE%B9_%CE%A3%CE%B1%CE%BC%CE%B1%CF%81%CE%B9%CE%AC%CF%82.jpg",
+      "author": "Katsaridaki",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "ulsanbawi",
+    "name": "Ulsanbawi Rock",
+    "area": "Seoraksan, South Korea",
+    "shape": "return",
+    "photo": "Ulsanbawi Rock Seoraksan",
+    "points": [
+      [38.1754, 128.4847],
+      [38.1943, 128.4745]
+    ],
+    "also": ["Seoraksan Ulsanbawi"],
+    "region": "Asia",
+    "picture": {
+      "title": "File:Ulsanbawi.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Ulsanbawi.jpg/500px-Ulsanbawi.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Ulsanbawi.jpg",
+      "author": "No machine-readable author provided. Jkp008~commonswiki assumed (based on copyri",
+      "licence": "Public domain",
+      "licenceUrl": null
+    }
+  },
+  {
+    "id": "adams-peak",
+    "name": "Adam's Peak (Sri Pada)",
+    "area": "Central Province, Sri Lanka",
+    "shape": "return",
+    "photo": "Adam's Peak (Sri Pada) Central Province",
+    "points": [
+      [6.824, 80.517],
+      [6.8094, 80.4994]
+    ],
+    "also": ["Adams Peak", "Sri Pada"],
+    "region": "Asia",
+    "picture": {
+      "title": "File:Sri Pada.JPG",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Sri_Pada.JPG/500px-Sri_Pada.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Sri_Pada.JPG",
+      "author": "Bourgeois",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "tugela-falls-sentinel",
+    "name": "Sentinel Peak to Tugela Falls",
+    "area": "Drakensberg, South Africa",
+    "shape": "return",
+    "photo": "Sentinel Peak to Tugela Falls Drakensberg",
+    "points": [
+      [-28.729, 28.89],
+      [-28.7527, 28.8953]
+    ],
+    "also": ["Tugela Falls", "Drakensberg Amphitheatre"],
+    "region": "Africa",
+    "picture": {
+      "title": "File:Tugela falls.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Tugela_falls.jpg/500px-Tugela_falls.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Tugela_falls.jpg",
+      "author": "Juniper339",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "mount-kosciuszko",
+    "name": "Mount Kosciuszko from Thredbo",
+    "area": "Snowy Mountains, Australia",
+    "shape": "return",
+    "photo": "Mount Kosciuszko Snowy Mountains",
+    "points": [
+      [-36.492, 148.287],
+      [-36.4559, 148.2635]
+    ],
+    "also": ["Kosciuszko Walk"],
+    "region": "Oceania",
+    "picture": {
+      "title": "File:Kosciuszko main range from Scammel Spur Lookout (cropped).jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kosciuszko_main_range_from_Scammel_Spur_Lookout_%28cropped%29.jpg/500px-Kosciuszko_main_range_from_Scammel_Spur_Lookout_%28cropped%29.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:Kosciuszko_main_range_from_Scammel_Spur_Lookout_(cropped).jpg",
+      "author": "Thennicke",
+      "licence": "CC BY-SA 4.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
+  },
+  {
+    "id": "johnston-canyon-ink-pots",
+    "name": "Johnston Canyon to the Ink Pots",
+    "area": "Banff, Canada",
+    "shape": "return",
+    "photo": "Johnston Canyon to the Ink Pots Banff",
+    "points": [
+      [51.2455, -115.839],
+      [51.2786, -115.8236]
+    ],
+    "also": ["Johnston Canyon"],
+    "region": "Canada",
+    "picture": {
+      "title": "File:JohnstonCanyonUpperFalls.jpg",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/JohnstonCanyonUpperFalls.jpg/500px-JohnstonCanyonUpperFalls.jpg",
+      "page": "https://commons.wikimedia.org/wiki/File:JohnstonCanyonUpperFalls.jpg",
+      "author": "Armando Davalos",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "diamond-head",
+    "name": "Diamond Head Summit",
+    "area": "Oʻahu, Hawaii",
+    "shape": "return",
+    "photo": "Diamond Head Summit Oʻahu",
+    "points": [
+      [21.2637, -157.806],
+      [21.2597, -157.8117]
+    ],
+    "also": ["Diamond Head"],
+    "region": "United States",
+    "picture": {
+      "title": "File:Diamond Head Hawaii From Round Top Rd.JPG",
+      "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Diamond_Head_Hawaii_From_Round_Top_Rd.JPG/500px-Diamond_Head_Hawaii_From_Round_Top_Rd.JPG",
+      "page": "https://commons.wikimedia.org/wiki/File:Diamond_Head_Hawaii_From_Round_Top_Rd.JPG",
+      "author": "mar1865",
+      "licence": "CC BY-SA 3.0",
+      "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "permit": {
+      "title": "Reservation needed for visitors",
+      "text": "Visitors from outside Hawaii reserve a time before they arrive. Residents enter free.",
+      "from": "Hawaii Division of State Parks"
+    }
+  }
+]
