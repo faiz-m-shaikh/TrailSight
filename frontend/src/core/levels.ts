@@ -30,7 +30,7 @@ export const PARTS = [
 ] as const;
 
 /** Precipitation falls as snow down to about this temperature. */
-const SNOW_BELOW_C = 0;
+const SNOW_BELOW_C = 1;
 /** Fresh snow is about ten times as deep as the water in it, a little less when it is mild. */
 const SNOW_CM_PER_MM = 0.8;
 
