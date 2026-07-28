@@ -76,3 +76,11 @@ it("puts the famous match first and merges records of one place", () => {
   expect(results.map(({ name }) => name)).toEqual(["The Wave", "Wave Motel"]);
   expect(results[0].image).toBe("Wave.jpg");
 });
+
+it("opens the trail rather than its mountain when someone types trail", () => {
+  const [mountain, trail] = ["Eiger", "Eiger Trail"].map((name) =>
+    prepare({ name, aliases: "", region: "", fame: 1 }),
+  );
+  const query = queryWords("Eiger Trail");
+  expect(rank(relevance(query, trail), 150)).toBeGreaterThan(rank(relevance(query, mountain), 900));
+});
