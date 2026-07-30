@@ -56,5 +56,19 @@ def test_out_of_range_and_missing_values_are_safe() -> None:
     assert encoded.tolist() == [0, 255, 0]
 
 
+def test_faint_model_drizzle_is_removed() -> None:
+    field = next(f for f in FIELDS if f.id == "precipitation")
+    rate = np.array([[TRACE_MM_PER_HOUR / 2, 5.0]], dtype=np.float32) / 3600
+    pixels = np.asarray(render(field, {v: rate for v in field.variables}))
+    assert pixels[0, 0, 0] == 0
+    assert pixels[0, 1, 0] > 0
 
 
+def test_manifest_times_follow_the_model_run() -> None:
+    fields = manifest(datetime(2026, 12, 27, 18, tzinfo=UTC))["fields"]
+    assert isinstance(fields, list)
+    for field in fields:
+        times = [frame["time"] for frame in field["frames"]]
+        assert times == sorted(times)
+        assert times[0] == "2026-12-27T18:00:00+00:00"
+        assert times[-1] == "2026-12-30T18:00:00+00:00"
