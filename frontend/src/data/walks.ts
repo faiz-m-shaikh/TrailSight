@@ -114,6 +114,18 @@ export async function walksFrom(place: Place): Promise<Trail[]> {
   return walks;
 }
 
+/** Of the mapped trails, those that go too high to be hikes, such as the ways up Everest. */
+export async function climbingRoutes(trails: Trail[]): Promise<Set<string>> {
+  const found = new Set<string>();
+  const heights = await fetchElevations(trails.map(({ lines }) => lines[0][0]));
+  const high = trails.filter((_, i) => heights[i] > HIGH_GROUND_M);
+  for (const { id, lines } of high) {
+    const spots = resample(lines[0], 12).map(({ position }) => position);
+    if (Math.max(...(await fetchElevations(spots))) > HIGHEST_M) found.add(id);
+  }
+  return found;
+}
+
 /** The same walk again, from its id and starting point. */
 export async function reopenWalk(id: string, name: string, at: Coordinates): Promise<Trail | null> {
   const [latitude, longitude] = id.slice(PREFIX.length).split("_").map(Number);
