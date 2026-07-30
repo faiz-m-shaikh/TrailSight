@@ -114,6 +114,17 @@ export async function searchArticles(text: string, signal?: AbortSignal): Promis
 const NOT_A_SIGHT =
   /\b(school|company|county|highway|election|person|crash|accident|station|town|city|village|unincorporated|census|hospital|census-designated|district|road|airport|radio|building code|championships?|tournament|season|battle|murder|disaster|event|\d{4}s?)\b/i;
 
+/** Known sights around a point, most visited article first. */
+export async function fetchSights(at: Coordinates, signal?: AbortSignal): Promise<Article[]> {
+  const { query } = await ask(WIKIPEDIA, pagesSchema, {
+    ...ARTICLE_FIELDS, generator: "geosearch", ggsradius: "10000", ggslimit: "50",
+    ggscoord: `${at.latitude.toFixed(3)}|${at.longitude.toFixed(3)}`,
+  }, signal); // prettier-ignore
+  return toArticles(Object.values(query?.pages ?? {}))
+    .filter(({ description, title }) => !NOT_A_SIGHT.test(`${description} ${title}`))
+    .sort((a, b) => b.views - a.views);
+}
+
 export interface Photo extends Picture {
   /** Taken a few kilometres away, for want of a closer one. */
   isNearby?: boolean;
