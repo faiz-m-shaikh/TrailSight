@@ -34,6 +34,23 @@ const TERRAIN_LATITUDE = 78;
 export const isRaised = ({ zoom, latitude }: Pick<CameraView, "zoom" | "latitude">) =>
   zoom >= TILT_FROM_ZOOM && Math.abs(latitude) < TERRAIN_LATITUDE;
 
+/**
+ * Lays the map flat as it zooms out, and brings the tilt back when it returns. For the hook of
+ * MapLibre that sees every change of the camera.
+ */
+export function createTiltLimit(): (camera: { zoom: number; pitch: number }) => { pitch: number } {
+  let [wanted, asked, given] = [0, 0, 0];
+  return ({ zoom, pitch }) => {
+    // The map repeats what it asked for or was given before. Anything else is a new wish.
+    const isKnown = [asked, given].some((known) => Math.abs(pitch - known) < 0.01);
+    if (!isKnown) wanted = pitch;
+    asked = pitch;
+    const share = (zoom - TILT_FROM_ZOOM) / (FULL_TILT_ZOOM - TILT_FROM_ZOOM);
+    given = Math.min(wanted, Math.min(Math.max(share, 0), 1) * MAX_PITCH);
+    return { pitch: given };
+  };
+}
+
 function metersPerPixel(zoom: number, latitude: number): number {
   const cosine = Math.max(Math.cos((latitude * Math.PI) / 180), MIN_COSINE);
   return (EARTH_CIRCUMFERENCE_M * cosine) / (TILE_SIZE * 2 ** zoom);
