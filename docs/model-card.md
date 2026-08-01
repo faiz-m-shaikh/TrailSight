@@ -66,3 +66,10 @@ Boosted trees scored slightly better, but the gap nearly disappears on places an
 seen. The simpler model has 17 weights and an intercept, can be inspected, and needs no
 library in the browser.
 
+## Limits
+
+- Stations are at airports, usually in valleys. Summits are wetter, windier and less predictable.
+- It is only applied in the United States, where it was tested. Elsewhere the forecast provider's own
+  rain chance is shown.
+- Snow is hard for gauges to catch, so winter mountain precipitation is probably underestimated.
+- It corrects typical errors. It cannot foresee an unusual one, and it is not a safety system.
