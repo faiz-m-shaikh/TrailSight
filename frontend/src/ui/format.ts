@@ -5,6 +5,12 @@ type Maybe = number | null | undefined;
 
 export const temperature = (celsius: Maybe, units: Units) =>
   known(celsius) ? `${Math.round(units === "metric" ? celsius : celsius * 1.8 + 32) + 0}°` : "–";
+export const speed = (kmh: Maybe, units: Units) =>
+  known(kmh)
+    ? units === "metric"
+      ? `${Math.round(kmh)} km/h`
+      : `${Math.round(kmh / 1.609)} mph`
+    : "–";
 /** Tenths of a mile say too little about shorter distances. */
 const SHORT_M = 300;
 export const length = (meters: Maybe, units: Units) => {
