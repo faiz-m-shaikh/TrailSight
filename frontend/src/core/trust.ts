@@ -69,3 +69,9 @@ export function rainChanceAt(hours: Hour[], time: number, now: number): number |
 }
 
 export type Confidence = "firm" | "fair" | "rough";
+
+/** In words, from how the forecast error grows with time. */
+export function confidenceAt(time: number, now: number): Confidence {
+  const days = (time - now) / DAY_MS;
+  return days < 1.5 ? "firm" : days < 3.5 ? "fair" : "rough";
+}
