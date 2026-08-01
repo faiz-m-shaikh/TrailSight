@@ -37,6 +37,41 @@ export async function snapToTrail(position: Position): Promise<Position | null> 
   return null;
 }
 
+/** The shortest way between two points along paths. Straight only across real gaps. */
+export async function findLeg(from: Position, to: Position): Promise<Leg> {
+  const direct: LegPart = { line: [from, to], onTrail: false };
+  // Trails wind, so look beyond the two points, as far as the limit allows.
+  const ranges = [0.4, 1.2, 2.2].map((margin) => tilesFor([from, to], margin));
+  const fitting = ranges.filter((tiles) => tileCount(tiles) <= MAX_TILES);
+  if (fitting.length === 0) {
+    const tight = tilesFor([from, to], 0);
+    if (tileCount(tight) > MAX_TILES) return { parts: [direct], problem: "far" };
+    fitting.push(tight);
+  }
+  let best: Leg = { parts: [direct], problem: "off-trail" };
+  for (const range of fitting) {
+    const network = await fetchNetwork(range);
+    const [start, end] = [network.snap(from, ON_PATH_M), network.snap(to, ON_PATH_M)];
+    if (!start || !end) return best;
+    const line = network.route(start, end);
+    if (line) return { parts: [{ line, onTrail: true }], problem: null };
+    const crossing = network.crossing(start, end);
+    if (!crossing) continue;
+    const [before, gap, after] = crossing;
+    // A gap as long as the leg itself means that the paths lead somewhere else.
+    if (distance(gap[0], gap[1]) > distance(from, to) * 0.9) continue;
+    best = {
+      parts: [
+        { line: before, onTrail: true },
+        { line: gap, onTrail: false },
+        { line: after, onTrail: true },
+      ].filter(({ line }) => line.length > 1),
+      problem: "gap",
+    };
+  }
+  return best;
+}
+
 /** Joins the parts of all legs into one line, without repeating the points where they meet. */
 export const joinLegs = (legs: (Leg | null)[]): Line =>
   legs
