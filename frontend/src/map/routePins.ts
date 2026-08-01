@@ -131,6 +131,16 @@ export async function settlePoint(id: string, at: Position): Promise<void> {
   }
 }
 
+/** Adds a tapped point, at the end or in between the points of a leg. */
+export function addRoutePoint(map: maplibregl.Map, at: maplibregl.LngLat, index?: number): void {
+  const { lng, lat } = at.wrap();
+  // A path drawn right below the finger is what was meant, even if another is a little closer.
+  const position = nearestPath(map, map.project(at)) ?? ([lng, lat] as Position);
+  const id = useRoute.getState().add(position, nameAt(map, at), index);
+  if (id) void settlePoint(id, position);
+  else useApp.getState().notify("A route can have up to 60 points");
+}
+
 function toFeatures(
   from: RoutePoint,
   to: RoutePoint,
