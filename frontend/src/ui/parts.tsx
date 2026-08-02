@@ -17,6 +17,22 @@ export function Button({
   );
 }
 
+/** A round button with a picture. The name shows on hover and is read out. */
+export function IconButton({
+  name,
+  ...props
+}: ButtonHTMLAttributes<HTMLButtonElement> & { name: string }) {
+  return (
+    <button
+      type="button"
+      title={name}
+      aria-label={name}
+      {...props}
+      className="bg-wash hover:bg-line aria-pressed:bg-accent aria-pressed:text-accentink grid size-11 shrink-0 place-items-center rounded-full disabled:opacity-45 [&_svg]:size-5 [&:hover_svg]:-translate-y-px"
+    />
+  );
+}
+
 interface SegmentsProps<T extends string> {
   value: T;
   options: readonly (readonly [T, string])[];
