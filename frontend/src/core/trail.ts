@@ -106,7 +106,7 @@ const SAC_DIFFICULTY: Record<string, Difficulty> = {
   difficult_alpine_hiking: "expert",
 };
 
-const LOOP_GAP_M = 60;
+const LOOP_GAP_M = 150;
 const MAX_PATH_STEPS = 20_000;
 
 const nodeKey = ([longitude, latitude]: Position) =>
