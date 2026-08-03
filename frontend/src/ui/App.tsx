@@ -1,0 +1,155 @@
+"use client";
+
+import dynamic from "next/dynamic";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
+
+import { WeatherProvider } from "@/map/WeatherProvider";
+import { useApp, usePick } from "@/state/app";
+import { useSettings } from "@/state/settings";
+import { useRoute } from "@/state/route";
+import { useTheme, type Theme } from "./useTheme";
+import { BasemapSwitch, MapCredit, MapTools, Timeline } from "./MapControls";
+import { DarkSkyScale } from "./DarkSkyScale";
+import { Sheet } from "./Sheet";
+
+const MapCanvas = dynamic(() => import("@/map/MapCanvas"), { ssr: false });
+
+const READING_PX = 60;
+
+export function App() {
+  const [ready, setReady] = useState(false);
+  const theme = useTheme();
+  useEffect(() => {
+    void Promise.all(
+      [useSettings, useRoute].map((store) => store.persist.rehydrate()),
+    ).then(() => setReady(true));
+  }, []);
+  if (!ready) return <noscript>TrailSight needs JavaScript to show its map.</noscript>;
+  return <Site theme={theme} />;
+}
+
+function Site({ theme }: { theme: Theme }) {
+  const { tab, setTab, setSheet, place, trail, weather, sheet, openPlace } = usePick(
+    "tab", "setTab", "setSheet", "place", "trail", "weather", "sheet", "openPlace",
+  ); // prettier-ignore
+  const isDrawing = useRoute((state) => state.drawing);
+  const isOnline = useOnline();
+  const scroller = useRef<HTMLDivElement>(null);
+
+  const page = isDrawing
+    ? "draw"
+    : tab !== "hike"
+        ? tab
+        : (trail?.id ?? (place ? `${place.name}${place.latitude}` : "home"));
+  useEffect(() => {
+    scroller.current?.scrollTo({ top: 0 });
+  }, [page]);
+
+  return (
+    <WeatherProvider>
+      <div className="relative h-dvh overflow-clip">
+        <h1 className="sr-only">TrailSight, a map for planning hikes</h1>
+        <main aria-label="Map" className="absolute inset-0">
+          <MapCanvas theme={theme} />
+        </main>
+        <div
+          className={`${`over-sheet inset-x-0 top-0 p-3 md:bottom-0 md:left-[432px] ${sheet === "full" ? "max-md:invisible" : ""}`} pointer-events-none absolute flex flex-col justify-between gap-2 [&_:is(button,a,input,section)]:pointer-events-auto`}
+        >
+            <>
+              <div className="flex items-start justify-end gap-2">
+              </div>
+              <div className="flex min-h-0 flex-col justify-end gap-2">
+                <Notice />
+                <div className="flex items-end justify-end gap-2">
+                  <BasemapSwitch theme={theme} />
+                  <div className={weather || isDrawing ? "max-md:hidden" : ""}>
+                    <MapTools />
+                  </div>
+                </div>
+                <Timeline />
+                <DarkSkyScale />
+                <div className="self-end">
+                  <MapCredit />
+                </div>
+              </div>
+            </>
+        </div>
+        <Sheet header={null} isHidden={false}>
+          {!isOnline && (
+            <p
+              role="status"
+              className="bg-caution text-accentink rise px-5 py-2 text-[14px] font-semibold"
+            >
+              No connection. Showing what is saved, so the forecast may be old.
+            </p>
+          )}
+          <div
+            ref={scroller}
+            // Whoever starts reading on a phone gets the room for it.
+            onScroll={({ currentTarget }) =>
+              sheet === "half" && currentTarget.scrollTop > READING_PX && setSheet("full")
+            }
+            className="min-h-0 flex-1 overflow-y-auto overscroll-contain"
+          >
+            <div key={page} className="rise">
+              {(
+                null
+              )}
+            </div>
+          </div>
+        </Sheet>
+      </div>
+    </WeatherProvider>
+  );
+}
+
+const NOTICE_MS = 4000;
+
+/** A short confirmation that something happened. */
+function Notice() {
+  const notice = useApp((state) => state.notice);
+  const notify = useApp((state) => state.notify);
+  useEffect(() => {
+    if (!notice) return;
+    const timer = setTimeout(() => notify(null), NOTICE_MS);
+    return () => clearTimeout(timer);
+  }, [notice, notify]);
+  return (
+    <div role="status" className="self-center">
+      {notice && (
+        <p
+          key={notice}
+          className="pop flex items-center gap-2 rounded-full bg-[#0b121b] py-2.5 pr-5 pl-3.5 text-[14px] font-semibold text-[#f3f6f9] shadow-lg"
+        >
+          <svg viewBox="0 0 20 20" className="text-accent size-5" fill="none" aria-hidden="true">
+            <path
+              d="m4 10.500 4 4 8-9"
+              pathLength="1"
+              className="draw"
+              stroke="currentColor"
+              strokeWidth="2.4"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+          {notice}
+        </p>
+      )}
+    </div>
+  );
+}
+
+function useOnline(): boolean {
+  return useSyncExternalStore(
+    (listener) => {
+      addEventListener("online", listener);
+      addEventListener("offline", listener);
+      return () => {
+        removeEventListener("online", listener);
+        removeEventListener("offline", listener);
+      };
+    },
+    () => navigator.onLine,
+    () => true,
+  );
+}
