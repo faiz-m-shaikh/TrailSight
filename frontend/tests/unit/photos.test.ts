@@ -62,3 +62,21 @@ it("does not search by name for a spot without one", () => {
   expect(at("Denver")).toBe(false);
   expect(at("Gorak Shep")).toBe(false);
 });
+
+it("leaves out a photo whose author is not known, because it could not be credited", async () => {
+  serve([], [picture("Canyon at dawn", undefined, ""), picture("Canyon at noon")]);
+  expect(await titles("Watchman Trail")).toEqual(["Canyon at noon"]);
+});
+
+it("credits a photo the way its author asks", async () => {
+  const photo = picture("Canyon at noon");
+  Object.assign(photo.imageinfo[0].extmetadata, { Attribution: { value: "Ann Lee, example.org" } });
+  serve([], [photo]);
+  expect((await fetchPhotos(null, ZION))[0].author).toBe("Ann Lee, example.org");
+});
+
+it("names whose pictures the satellite map shows", () => {
+  expect(imageryCredits(ZION, 14)[0]).toBe("USGS");
+  expect(imageryCredits(ZION, 5)).toEqual([SATELLITE_CREDIT]);
+  expect(seenFromAbove({ latitude: 28, longitude: 86.8 }).author).toContain("EOX");
+});
