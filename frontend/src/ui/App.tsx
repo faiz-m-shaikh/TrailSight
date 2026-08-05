@@ -7,10 +7,12 @@ import { WeatherProvider } from "@/map/WeatherProvider";
 import { useApp, usePick } from "@/state/app";
 import { useSettings } from "@/state/settings";
 import { useRoute } from "@/state/route";
+import { Mark } from "./Mark";
 import { useTheme, type Theme } from "./useTheme";
 import { BasemapSwitch, MapCredit, MapTools, Timeline } from "./MapControls";
 import { DarkSkyScale } from "./DarkSkyScale";
 import { Sheet } from "./Sheet";
+import { Search } from "./Search";
 
 const MapCanvas = dynamic(() => import("@/map/MapCanvas"), { ssr: false });
 
@@ -33,6 +35,7 @@ function Site({ theme }: { theme: Theme }) {
     "tab", "setTab", "setSheet", "place", "trail", "weather", "sheet", "openPlace",
   ); // prettier-ignore
   const isDrawing = useRoute((state) => state.drawing);
+  const isSearching = useApp((state) => state.isSearching);
   const isOnline = useOnline();
   const scroller = useRef<HTMLDivElement>(null);
 
@@ -45,6 +48,31 @@ function Site({ theme }: { theme: Theme }) {
     scroller.current?.scrollTo({ top: 0 });
   }, [page]);
 
+  const goHome = () => {
+    openPlace(null);
+    setTab("hike");
+  };
+  const header = (
+    <>
+      <button
+        type="button"
+        onClick={goHome}
+        className="mb-3 hidden items-center gap-2.5 text-[19px] font-bold tracking-tight md:flex"
+      >
+        <Mark className="size-8" /> TrailSight
+      </button>
+      {/* The comparison has a search of its own, and two would only confuse. */}
+      <div hidden={page === "compare"} className="flex items-start gap-2 [&[hidden]]:hidden">
+        <button type="button" aria-label="TrailSight home" onClick={goHome} className="md:hidden">
+          <Mark className="mt-1 size-10" />
+        </button>
+        <div className="min-w-0 flex-1">
+          <Search />
+        </div>
+      </div>
+      {page !== "compare" && <div className="h-3" />}
+    </>
+  );
   return (
     <WeatherProvider>
       <div className="relative h-dvh overflow-clip">
@@ -74,7 +102,7 @@ function Site({ theme }: { theme: Theme }) {
               </div>
             </>
         </div>
-        <Sheet header={null} isHidden={false}>
+        <Sheet header={header} isHidden={false}>
           {!isOnline && (
             <p
               role="status"
@@ -89,6 +117,8 @@ function Site({ theme }: { theme: Theme }) {
             onScroll={({ currentTarget }) =>
               sheet === "half" && currentTarget.scrollTop > READING_PX && setSheet("full")
             }
+            // Search results take the place of the page instead of covering part of it.
+            hidden={isSearching}
             className="min-h-0 flex-1 overflow-y-auto overscroll-contain"
           >
             <div key={page} className="rise">
