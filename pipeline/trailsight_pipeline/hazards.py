@@ -74,7 +74,7 @@ FIRES_URL = (
 AGENT = {"User-Agent": "site-data-build/1.0"}
 AT_ONCE = 4
 AHEAD = timedelta(days=5)
-LONGEST_TEXT = 600
+LONGEST_TEXT = 320
 # MeteoAlarm counts green as 1. Yellow is the first level that asks for attention.
 YELLOW = 2
 
