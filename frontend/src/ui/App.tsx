@@ -12,6 +12,7 @@ import { useTheme, type Theme } from "./useTheme";
 import { BasemapSwitch, MapCredit, MapTools, Timeline } from "./MapControls";
 import { DarkSkyScale } from "./DarkSkyScale";
 import { Sheet } from "./Sheet";
+import { PlaceView } from "./PlaceView";
 import { Search } from "./Search";
 
 const MapCanvas = dynamic(() => import("@/map/MapCanvas"), { ssr: false });
@@ -122,7 +123,9 @@ function Site({ theme }: { theme: Theme }) {
             className="min-h-0 flex-1 overflow-y-auto overscroll-contain"
           >
             <div key={page} className="rise">
-              {(
+              {place ? (
+                <PlaceView place={place} />
+              ) : (
                 null
               )}
             </div>
