@@ -46,7 +46,39 @@ describe("path network", () => {
     expect(ends[0]).toBeCloseTo(200, -1);
     expect(ends[1]).toBeCloseTo(300, -1);
   });
+
+  it("prefers a slightly longer trail over a road", () => {
+    const choice = new PathNetwork([
+      { line: line([0, 0], [1000, 0]), kind: "road" },
+      trail([0, 0], [500, 200], [1000, 0]),
+    ]);
+    const route = choice.route(choice.snap(at(-1, 0), 5)!, choice.snap(at(1001, 0), 5)!)!;
+    expect(route.some(([, latitude]) => latitude > at(0, 150)[1])).toBe(true);
+  });
 });
 
 describe("cutting at tile borders", () => {
+  it("keeps only what lies inside, in separate parts", () => {
+    const parts = clip(
+      [
+        { x: -50, y: 10 },
+        { x: 50, y: 10 },
+        { x: 50, y: -20 },
+        { x: 80, y: -20 },
+        { x: 80, y: 40 },
+      ],
+      100,
+    );
+    expect(parts).toEqual([
+      [
+        [0, 10],
+        [50, 10],
+        [50, 0],
+      ],
+      [
+        [80, 0],
+        [80, 40],
+      ],
+    ]);
+  });
 });
