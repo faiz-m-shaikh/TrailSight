@@ -45,7 +45,7 @@ const live = (minutes: number) => ({
 });
 /** One shared list, because a new one each time would look like a change. */
 const NO_FACILITIES: Facility[] = [];
-const FORECAST_AGAIN_MS = 2000;
+const FORECAST_AGAIN_MS = 6000;
 const FIRE_REACH_M = 25_000;
 /** Worth a short walk from the trail. Everything else only counts when it is beside it. */
 const FAR_REACHING = new Set<Facility["kind"]>([
