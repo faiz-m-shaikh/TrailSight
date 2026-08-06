@@ -51,7 +51,7 @@ export const paceName = ({ speed, rest }: Pace): PaceName | null =>
 const SAMPLE_SPACING_M = 40;
 const MAX_SAMPLES = 300;
 /** Smaller changes between samples are mostly noise in the terrain data. */
-const CLIMB_THRESHOLD_M = 2;
+const CLIMB_THRESHOLD_M = 5;
 const STEEP_WINDOW_M = 200;
 
 export function profilePositions(route: Line): { along: number; position: Position }[] {
