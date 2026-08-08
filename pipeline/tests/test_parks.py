@@ -81,7 +81,27 @@ def service(remaining: str, seen: list[httpx.Request]) -> parks.ParkService:
     return parks.ParkService(client)
 
 
+def test_reads_every_page_and_keeps_the_key_out_of_addresses(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.setattr(parks, "PAUSE_S", 0)
+    seen: list[httpx.Request] = []
+    assert len(service("900", seen).fetch_all("parks")) == 4
+    assert len(seen) == 2
+    assert all("secret" not in str(request.url) for request in seen)
 
 
+def test_stops_before_the_key_is_used_up(monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.setattr(parks, "PAUSE_S", 0)
+    with pytest.raises(parks.QuotaReached):
+        service("40", []).fetch_all("parks")
 
 
+def test_reads_the_key_from_the_env_file(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    monkeypatch.delenv(parks.KEY_NAME, raising=False)
+    monkeypatch.setattr(parks, "ENV_FILE", tmp_path / ".env")
+    assert parks.read_key() is None
+    (tmp_path / ".env").write_text("# mine\nNPS_API_KEY=\n")
+    assert parks.read_key() is None
+    (tmp_path / ".env").write_text("OTHER=1\nNPS_API_KEY=abc123\n")
+    assert parks.read_key() == "abc123"
