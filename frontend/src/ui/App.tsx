@@ -136,7 +136,7 @@ function Site({ theme }: { theme: Theme }) {
   );
 }
 
-const NOTICE_MS = 4000;
+const NOTICE_MS = 2600;
 
 /** A short confirmation that something happened. */
 function Notice() {
