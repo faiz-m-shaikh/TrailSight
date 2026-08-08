@@ -49,6 +49,27 @@ export const shareTrail = (trail: Pick<Trail, "id" | "name">, route: Line, facts
     url: trailLink(siteAddress(), trail, route),
   });
 
+/** Sends a drawn or imported route as a file, which every hiking app and watch can open. */
+export async function shareRoute(name: string, gpx: string, facts: Facts): Promise<void> {
+  const file = new File([gpx], gpxFileName(name), { type: "application/gpx+xml" });
+  const message = {
+    files: [file],
+    title: name,
+    text: `${name}: ${describe(facts)}. For planning only, not for navigation.`,
+  };
+  if (navigator.canShare?.(message)) {
+    try {
+      await navigator.share(message);
+      return;
+    } catch (error) {
+      if (error instanceof DOMException && error.name === "AbortError") return;
+    }
+  }
+  // Some browsers cannot send this kind of file, but everyone can attach a saved one.
+  downloadGpx(name, gpx);
+  useApp.getState().notify("Saved the GPX file. Attach it to a message");
+}
+
 async function share(message: Message): Promise<void> {
   if (navigator.share) {
     try {
