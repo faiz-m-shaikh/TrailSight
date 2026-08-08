@@ -12,6 +12,7 @@ import { Mark } from "./Mark";
 import { useTheme, type Theme } from "./useTheme";
 import { BasemapSwitch, MapCredit, MapTools, Timeline } from "./MapControls";
 import { DarkSkyScale } from "./DarkSkyScale";
+import { SettingsMenu } from "./SettingsMenu";
 import { Sheet } from "./Sheet";
 import { PlaceView } from "./PlaceView";
 import { Search } from "./Search";
@@ -88,6 +89,7 @@ function Site({ theme }: { theme: Theme }) {
         >
             <>
               <div className="flex items-start justify-end gap-2">
+                <SettingsMenu />
               </div>
               <div className="flex min-h-0 flex-col justify-end gap-2">
                 <Notice />
