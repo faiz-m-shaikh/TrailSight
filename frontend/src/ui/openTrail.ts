@@ -88,3 +88,11 @@ export function matchTrail(trails: Trail[], place: Place): Trail | undefined {
     .sort((a, b) => a.gap - b.gap)
     .find(({ gap }) => gap < 250)?.trail;
 }
+
+/** The trail behind a search result, without opening it. */
+export async function findTrail(client: QueryClient, match: Match): Promise<Trail | null> {
+  if (match.trailId) {
+    return (await loadHikes()).find(({ id }) => id === match.trailId) ?? null;
+  }
+  return matchTrail((await loadArea(client, match)).trails, match) ?? null;
+}
