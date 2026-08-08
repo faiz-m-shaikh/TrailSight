@@ -251,6 +251,36 @@ export function useFindings(site: Site, ground: Finding[] = []) {
   };
 }
 
+/** What the forecast model says about the path itself, which only exists for a trail. */
+export function useGroundFindings(hike: Hike, day: number): Finding[] {
+  const units = useSettings((state) => state.units);
+  const { data } = useGround(hike, day);
+  const fords = hike.facilities.filter(({ kind }) => kind === "ford").length;
+  const isWet = (data?.rain ?? 0) > WET_MM;
+  const findings: Finding[] = [];
+  if (data) {
+    findings.push({
+      id: "ground",
+      tone: GROUND_TONES[data.level],
+      title: data.title,
+      text: `${data.advice} ${describeGround(data, units)}`.trim(),
+      source: "Estimated from the weather model",
+    });
+  }
+  if (fords > 0) {
+    findings.push({
+      id: "fords",
+      tone: isWet ? "care" : "none",
+      title: fords === 1 ? "One stream crossing" : `${fords} stream crossings`,
+      text: isWet
+        ? "Without a bridge, and they can run high after the recent rain."
+        : "Without a bridge. Usually easy when it has been dry.",
+      source: "OpenStreetMap",
+    });
+  }
+  return findings;
+}
+
 const CANADA = "Environment and Climate Change Canada";
 const isAlaska = ({ longitude }: Coordinates) => longitude < -141;
 /** What no source reports for a country, said openly so that it does not pass for good news. */
