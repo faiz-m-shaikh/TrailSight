@@ -12,7 +12,7 @@ import { usePark } from "./useHike";
 import { useNow } from "./useNow";
 import { officialFor } from "./useOfficial";
 
-const SHOWN_ALERTS = 6;
+const SHOWN_ALERTS = 3;
 const SHOWN_CAMPGROUNDS = 4;
 
 /** What the National Park Service itself says about a place or trail. Hidden outside of parks. */
