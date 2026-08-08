@@ -6,6 +6,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { WeatherProvider } from "@/map/WeatherProvider";
 import { useApp, usePick } from "@/state/app";
 import { useSettings } from "@/state/settings";
+import { useComparison } from "@/state/comparison";
 import { useRoute } from "@/state/route";
 import { Home } from "./Home";
 import { Mark } from "./Mark";
@@ -13,6 +14,7 @@ import { useTheme, type Theme } from "./useTheme";
 import { BasemapSwitch, MapCredit, MapTools, Timeline } from "./MapControls";
 import { DarkSkyScale } from "./DarkSkyScale";
 import { SettingsMenu } from "./SettingsMenu";
+import { CompareTray, CompareView } from "./Compare";
 import { Sheet } from "./Sheet";
 import { PlaceView } from "./PlaceView";
 import { Search } from "./Search";
@@ -40,13 +42,16 @@ function Site({ theme }: { theme: Theme }) {
     "tab", "setTab", "setSheet", "place", "trail", "weather", "sheet", "openPlace",
   ); // prettier-ignore
   const isDrawing = useRoute((state) => state.drawing);
+  const isComparing = useComparison((state) => state.open);
   const isSearching = useApp((state) => state.isSearching);
   const isOnline = useOnline();
   const scroller = useRef<HTMLDivElement>(null);
 
   const page = isDrawing
     ? "draw"
-    : tab !== "hike"
+    : isComparing
+      ? "compare"
+      : tab !== "hike"
         ? tab
         : (trail?.id ?? (place ? `${place.name}${place.latitude}` : "home"));
   useEffect(() => {
@@ -128,7 +133,9 @@ function Site({ theme }: { theme: Theme }) {
             className="min-h-0 flex-1 overflow-y-auto overscroll-contain"
           >
             <div key={page} className="rise">
-              {tab === "sources" ? (
+              {page === "compare" ? (
+                <CompareView />
+              ) : tab === "sources" ? (
                 <SourcesTab />
               ) : trail ? (
                 <TrailView opened={trail} />
@@ -139,6 +146,7 @@ function Site({ theme }: { theme: Theme }) {
               )}
             </div>
           </div>
+          {!isSearching && page !== "compare" && page !== "draw" && <CompareTray />}
         </Sheet>
       </div>
     </WeatherProvider>
