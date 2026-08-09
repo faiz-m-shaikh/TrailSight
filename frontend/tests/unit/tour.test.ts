@@ -40,7 +40,19 @@ describe("a preview", () => {
     }
     expect(frameAt(frames, 1).center[1]).toBeCloseTo(SWITCHBACKS.at(-1)![1], 5);
   });
+
+  it("reads heights between the points of the profile", () => {
+    expect(pointAt(profileOf(SWITCHBACKS), 0.25).elevation).toBeCloseTo(1050);
+  });
 });
 
 describe("the tilt of the map", () => {
+  it("goes flat for the whole world and comes back up close", () => {
+    const limit = createTiltLimit();
+    expect(limit({ zoom: 12, pitch: 60 }).pitch).toBe(60);
+    expect(limit({ zoom: 3, pitch: 60 }).pitch).toBe(0);
+    // The map goes on from what it was given.
+    expect(limit({ zoom: 3, pitch: 0 }).pitch).toBe(0);
+    expect(limit({ zoom: 12, pitch: 0 }).pitch).toBe(60);
+  });
 });
