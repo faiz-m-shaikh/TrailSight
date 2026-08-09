@@ -1,5 +1,6 @@
 "use client";
 
+import { useQueryClient } from "@tanstack/react-query";
 import dynamic from "next/dynamic";
 import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 
@@ -9,10 +10,14 @@ import { useSettings } from "@/state/settings";
 import { useTour } from "@/state/tour";
 import { useComparison } from "@/state/comparison";
 import { useRoute } from "@/state/route";
+import { ShareMenu } from "./share";
 import { Home } from "./Home";
 import { Mark } from "./Mark";
+import { useBackButton } from "./useBackButton";
 import { useTheme, type Theme } from "./useTheme";
 import { BasemapSwitch, MapCredit, MapTools, Timeline } from "./MapControls";
+import { readLink } from "@/core/share";
+import { reopen } from "./openTrail";
 import { DarkSkyScale } from "./DarkSkyScale";
 import { SettingsMenu } from "./SettingsMenu";
 import { TourCover, Walkthrough } from "./Walkthrough";
@@ -45,12 +50,19 @@ function Site({ theme }: { theme: Theme }) {
   const { tab, setTab, setSheet, place, trail, weather, sheet, openPlace } = usePick(
     "tab", "setTab", "setSheet", "place", "trail", "weather", "sheet", "openPlace",
   ); // prettier-ignore
+  const client = useQueryClient();
   const isDrawing = useRoute((state) => state.drawing);
   const isComparing = useComparison((state) => state.open);
   const isTouring = useTour((state) => state.tour !== null);
   const isSearching = useApp((state) => state.isSearching);
   const isOnline = useOnline();
   const scroller = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const shared = readLink(location.href);
+    if (shared) void reopen(client, { ...shared, region: "", kind: "trail" });
+  }, [client]);
+
+  useBackButton(isDrawing || isComparing || isTouring || tab !== "hike" || !!trail || !!place);
 
   const page = isDrawing
     ? "draw"
@@ -167,6 +179,7 @@ function Site({ theme }: { theme: Theme }) {
           {!isSearching && trail && page === trail.id && <TrailBar key={trail.id} trail={trail} />}
         </Sheet>
       </div>
+      <ShareMenu />
     </WeatherProvider>
   );
 }
