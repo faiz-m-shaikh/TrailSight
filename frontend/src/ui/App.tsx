@@ -10,6 +10,8 @@ import { useSettings } from "@/state/settings";
 import { useTour } from "@/state/tour";
 import { useComparison } from "@/state/comparison";
 import { useRoute } from "@/state/route";
+import { keepSite } from "@/data/offline";
+import { siteUrl } from "@/data/site";
 import { ShareMenu } from "./share";
 import { Home } from "./Home";
 import { Mark } from "./Mark";
@@ -56,6 +58,7 @@ function Site({ theme }: { theme: Theme }) {
   const isTouring = useTour((state) => state.tour !== null);
   const isSearching = useApp((state) => state.isSearching);
   const isOnline = useOnline();
+  useOfflineSupport();
   const scroller = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const shared = readLink(location.href);
@@ -218,6 +221,18 @@ function Notice() {
       )}
     </div>
   );
+}
+
+/** Lets the site open without a signal. Not in development, where it would serve old code. */
+function useOfflineSupport(): void {
+  useEffect(() => {
+    if (process.env.NODE_ENV !== "production" || !("serviceWorker" in navigator)) return;
+    navigator.serviceWorker
+      .register(siteUrl("sw.js"))
+      .then(() => keepSite())
+      // Everything works without this, as long as there is a connection.
+      .catch(() => {});
+  }, []);
 }
 
 function useOnline(): boolean {
