@@ -19,7 +19,7 @@ import { matchTrail, openTrail } from "./openTrail";
 import { Busy, Note, Problem } from "./parts";
 import { usePark, useSights, useTrailArea } from "./useHike";
 
-const REACH_M = 5000;
+const REACH_M = 8000;
 
 /** The trails around a place, best known first. Also puts them on the map. */
 export function TrailList({ place }: { place: Place }) {
