@@ -10,7 +10,7 @@ import { FACILITY_NAMES } from "./facilityNames";
 import * as f from "./format";
 import type { Hike } from "./useHike";
 
-const NEAR_DARK_MS = 45 * 60_000;
+const NEAR_DARK_MS = 90 * 60_000;
 /** A walk this short needs little, whatever the day is like. */
 const USUAL_HOURS = 4;
 const WATER_REACH_M = 200;
