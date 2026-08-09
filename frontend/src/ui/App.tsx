@@ -15,6 +15,7 @@ import { BasemapSwitch, MapCredit, MapTools, Timeline } from "./MapControls";
 import { DarkSkyScale } from "./DarkSkyScale";
 import { SettingsMenu } from "./SettingsMenu";
 import { CompareTray, CompareView } from "./Compare";
+import { RouteBuilder } from "./RouteBuilder";
 import { Sheet } from "./Sheet";
 import { PlaceView } from "./PlaceView";
 import { Search } from "./Search";
@@ -133,7 +134,9 @@ function Site({ theme }: { theme: Theme }) {
             className="min-h-0 flex-1 overflow-y-auto overscroll-contain"
           >
             <div key={page} className="rise">
-              {page === "compare" ? (
+              {page === "draw" ? (
+                <RouteBuilder />
+              ) : page === "compare" ? (
                 <CompareView />
               ) : tab === "sources" ? (
                 <SourcesTab />
