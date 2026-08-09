@@ -6,6 +6,7 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { WeatherProvider } from "@/map/WeatherProvider";
 import { useApp, usePick } from "@/state/app";
 import { useSettings } from "@/state/settings";
+import { useTour } from "@/state/tour";
 import { useComparison } from "@/state/comparison";
 import { useRoute } from "@/state/route";
 import { Home } from "./Home";
@@ -14,12 +15,14 @@ import { useTheme, type Theme } from "./useTheme";
 import { BasemapSwitch, MapCredit, MapTools, Timeline } from "./MapControls";
 import { DarkSkyScale } from "./DarkSkyScale";
 import { SettingsMenu } from "./SettingsMenu";
+import { TourCover, Walkthrough } from "./Walkthrough";
 import { CompareTray, CompareView } from "./Compare";
 import { RouteBuilder } from "./RouteBuilder";
 import { Sheet } from "./Sheet";
 import { PlaceView } from "./PlaceView";
 import { Search } from "./Search";
 import { SourcesTab } from "./SourcesTab";
+import { TrailBar } from "./TrailBar";
 import { TrailView } from "./TrailView";
 
 const MapCanvas = dynamic(() => import("@/map/MapCanvas"), { ssr: false });
@@ -44,6 +47,7 @@ function Site({ theme }: { theme: Theme }) {
   ); // prettier-ignore
   const isDrawing = useRoute((state) => state.drawing);
   const isComparing = useComparison((state) => state.open);
+  const isTouring = useTour((state) => state.tour !== null);
   const isSearching = useApp((state) => state.isSearching);
   const isOnline = useOnline();
   const scroller = useRef<HTMLDivElement>(null);
@@ -90,10 +94,19 @@ function Site({ theme }: { theme: Theme }) {
         <h1 className="sr-only">TrailSight, a map for planning hikes</h1>
         <main aria-label="Map" className="absolute inset-0">
           <MapCanvas theme={theme} />
+          <TourCover />
         </main>
         <div
-          className={`${`over-sheet inset-x-0 top-0 p-3 md:bottom-0 md:left-[432px] ${sheet === "full" ? "max-md:invisible" : ""}`} pointer-events-none absolute flex flex-col justify-between gap-2 [&_:is(button,a,input,section)]:pointer-events-auto`}
+          className={`${isTouring ? "inset-0 flex flex-col justify-end p-3" : `over-sheet inset-x-0 top-0 p-3 md:bottom-0 md:left-[432px] ${sheet === "full" ? "max-md:invisible" : ""}`} pointer-events-none absolute flex flex-col justify-between gap-2 [&_:is(button,a,input,section)]:pointer-events-auto`}
         >
+          {isTouring ? (
+            <>
+              <Walkthrough />
+              <div className="self-center">
+                <MapCredit />
+              </div>
+            </>
+          ) : (
             <>
               <div className="flex items-start justify-end gap-2">
                 <SettingsMenu />
@@ -113,8 +126,9 @@ function Site({ theme }: { theme: Theme }) {
                 </div>
               </div>
             </>
+          )}
         </div>
-        <Sheet header={header} isHidden={false}>
+        <Sheet header={header} isHidden={isTouring}>
           {!isOnline && (
             <p
               role="status"
@@ -150,6 +164,7 @@ function Site({ theme }: { theme: Theme }) {
             </div>
           </div>
           {!isSearching && page !== "compare" && page !== "draw" && <CompareTray />}
+          {!isSearching && trail && page === trail.id && <TrailBar key={trail.id} trail={trail} />}
         </Sheet>
       </div>
     </WeatherProvider>
