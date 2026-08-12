@@ -29,7 +29,7 @@ API_URL = "https://developer.nps.gov/api/v1"
 ENV_FILE = Path(__file__).parents[2] / ".env"
 KEY_NAME = "NPS_API_KEY"
 PAGE = 500
-PAUSE_S = 0.1
+PAUSE_S = 0.4
 # A free key allows 1,000 requests an hour. One run needs well under 100.
 MOST_REQUESTS = 200
 LEAVE_UNUSED = 100
