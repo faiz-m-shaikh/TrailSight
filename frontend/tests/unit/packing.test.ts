@@ -40,4 +40,17 @@ describe("packing", () => {
     expect(names({ hours: 5 })).toContain("All the water you need");
     expect(names({ entry: { cost: 35, per: "car", takesNationalPass: true } })).toContain("$35 a car, or your annual pass"); // prettier-ignore
   });
+
+  it("follows the rules of the park on bear spray and dogs", () => {
+    expect(names({ park: "glac" })).toContain("Bear spray");
+    expect(names({ park: "yose" })).not.toContain("Bear spray");
+    expect(names({ withDog: true, dogs: "no" })).toContain("Leave the dog at home");
+    expect(names({ withDog: true, dogs: "leashed" })).toContain("Leash");
+  });
+
+  it("says nothing about water before the map has been read", () => {
+    expect(names({ hours: 5, isMapped: false, hasToilet: false })).not.toMatch(
+      /All the water|Toilet/,
+    );
+  });
 });
