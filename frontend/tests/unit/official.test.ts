@@ -80,3 +80,40 @@ it("reads the avalanche danger of a European valley", async () => {
   answer = () => undefined;
   expect(await fetchAvalanche(chamonix)).toBeNull();
 });
+
+it("shows Canadian warnings, but not those that have ended", async () => {
+  const properties = { alert_type: "warning", alert_name_en: "snowfall warning" };
+  answer = () => ({
+    features: [
+      { id: "a", properties: { ...properties, status_en: "active" } },
+      { id: "b", properties: { ...properties, status_en: "ended" } },
+    ],
+  });
+  const alerts = await fetchAlerts({ latitude: 51.2, longitude: -115.6 });
+  expect(alerts).toMatchObject([{ id: "a", event: "Snowfall warning", severity: "Severe" }]);
+});
+
+it("does not pass off old or missing European warnings as good news", async () => {
+  const jotunheimen = { latitude: 61.6, longitude: 8.3 };
+  const copy = { updated: Date.now(), missing: [] as string[], warnings: [] };
+  answer = () => copy;
+  expect(await fetchEuropeanWarnings(jotunheimen)).toMatchObject({ warnings: [] });
+  answer = () => ({ ...copy, missing: ["NO"] });
+  expect(await fetchEuropeanWarnings(jotunheimen)).toBeNull();
+  answer = () => ({ ...copy, updated: Date.now() - 13 * 3_600_000 });
+  expect(await fetchEuropeanWarnings(jotunheimen)).toBeNull();
+});
+
+it("has a source for every distance it calls official", async () => {
+  for (const { name, known } of await loadHikes()) {
+    expect(Boolean(known.miles), name).toBe(Boolean(known.source));
+    const off = known.miles ? known.length / 1609.344 / known.miles : 1;
+    expect(Math.abs(off - 1), name).toBeLessThan(0.15);
+  }
+});
+
+it("shares well-known hikes by name", async () => {
+  const [hike] = await loadHikes();
+  const link = trailLink("https://example.org/", hike, hike.lines[0]);
+  expect(readLink(link)).toMatchObject({ trailId: "h-half-dome", name: "Half Dome" });
+});
