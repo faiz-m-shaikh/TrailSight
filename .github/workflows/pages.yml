@@ -1,0 +1,55 @@
+name: Publish site
+on:
+  push: { branches: [main] }
+  # Every three hours, for fresh warnings and park notices. 5, 11, 17 and 23 follow new GFS runs.
+  schedule: [{ cron: "20 2/3 * * *" }]
+  workflow_dispatch:
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.13" }
+      # The last copies, so that a source that is down for a while leaves older data instead of none.
+      # The site shows how old they are, or leaves them out once they say nothing about today.
+      - uses: actions/cache@v4
+        with:
+          path: |
+            frontend/public/data/fields
+            frontend/public/data/parks
+            frontend/public/data/hazards
+          key: data-${{ github.run_id }}
+          restore-keys: data-
+      - run: pip install ./pipeline
+      - run: python -m trailsight_pipeline.fields --out frontend/public/data/fields
+        continue-on-error: true
+      # Without the secret, the site is published without park details.
+      - run: python -m trailsight_pipeline.parks --out frontend/public/data/parks
+        continue-on-error: true
+        env:
+          NPS_API_KEY: ${{ secrets.NPS_API_KEY }}
+      # Without it, the site says that these warnings could not be checked.
+      - run: python -m trailsight_pipeline.hazards --out frontend/public/data/hazards
+        continue-on-error: true
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      # Reports the github.io address, or the custom domain once one is set for the repository.
+      - id: pages
+        uses: actions/configure-pages@v5
+      # New code is tested. A new copy of the data must not wait for that.
+      - if: github.event_name != 'schedule'
+        run: npm ci && npm test
+        working-directory: frontend
+      - run: npm ci && npm run build
+        working-directory: frontend
+        env:
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
+          NEXT_PUBLIC_SITE_URL: ${{ steps.pages.outputs.base_url }}
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: frontend/out }
+      - id: deploy
+        uses: actions/deploy-pages@v4
