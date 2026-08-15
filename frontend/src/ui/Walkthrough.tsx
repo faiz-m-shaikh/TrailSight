@@ -13,7 +13,7 @@ import { TourProfile } from "./Profile";
 const SPEEDS = [1, 2, 0.5];
 const [TURN, ZOOM] = [45, 0.7];
 /** After the end the map goes back by itself, unless someone is still looking around. */
-const LINGER_MS = 2500;
+const LINGER_MS = 5000;
 /** Numbers change this often along the way, which is as fast as anyone can read. */
 const READINGS = 400;
 
