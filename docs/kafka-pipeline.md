@@ -74,3 +74,29 @@ Kafka delivers at least once. The effect on the database is once:
 3. The offset is committed after that transaction. A crash in between causes a redelivery, which
    step 2 absorbs.
 
+## Errors
+
+| Problem | Handling |
+| --- | --- |
+| Not valid JSON, or breaks the schema | Dead-letter topic |
+| Rejected by a database constraint | Dead-letter topic, because a retry cannot succeed |
+| Database unreachable | Retry with backoff up to 30 seconds. The partition waits, so nothing is lost |
+| Provider fails | Recorded in `provider_status` and retried at the next interval |
+
+Dead letters keep the original bytes, with the reason and origin in headers:
+
+```bash
+docker compose exec kafka /opt/kafka/bin/kafka-console-consumer.sh \
+  --bootstrap-server localhost:9092 --topic environmental.dead-letter \
+  --from-beginning --property print.headers=true
+```
+
+To check consumer lag:
+
+```bash
+docker compose exec kafka /opt/kafka/bin/kafka-consumer-groups.sh \
+  --bootstrap-server localhost:9092 --describe --group environmental-processor
+```
+
+`tests/integration/test_pipeline.py` covers storage, duplicates, dead letters and a crash between the
+two commits, against a real broker.
