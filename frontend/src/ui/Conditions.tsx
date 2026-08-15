@@ -76,7 +76,7 @@ function Row({ finding }: { finding: Finding }) {
   );
 }
 
-const MOST_URGENT = 5;
+const MOST_URGENT = 3;
 
 /** The few things that can rule a hike out, shown before anything else. */
 export function Urgent({
