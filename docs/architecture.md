@@ -97,6 +97,15 @@ A question is matched to an intent, and only the data that intent needs is loade
 receive exactly those facts. The rule engine fills in sentences. Claude gets the facts as JSON and is
 told to use nothing else. If Claude fails before writing anything, the rules answer instead.
 
+## Security
+
+- The Anthropic key exists only in the backend and is stored as a secret type that does not print.
+- All input is validated. SQL uses bound parameters.
+- Error responses never include upstream bodies or stack traces.
+- Requests are limited per client address, with a lower limit for the assistant. Behind a reverse
+  proxy, run Uvicorn with `--forwarded-allow-ips` or every visitor shares one limit.
+- Compose publishes ports on localhost only, and its database password is for development.
+
 ## Deployment
 
 The images build independently. The frontend needs `NEXT_PUBLIC_API_URL` at build time, and the API
