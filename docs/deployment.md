@@ -40,3 +40,17 @@ once its forecast runs out. Everything else keeps working.
 The only secret is the optional `NPS_API_KEY`. Never give it a name that starts with `NEXT_PUBLIC_`, because those are
 built into the page.
 
+## Being a good guest
+
+The services behind this site are free because people use them considerately.
+
+- `frontend/src/data/courtesy.ts` limits how many requests go to each service at once, spaces them out, and
+  stops for a while when a service says it is busy.
+- Answers are kept on the visitor's device: trails for a week, articles and searches for a day.
+- Trails and nearby places come from the Overpass server of [Private.coffee](https://overpass.private.coffee), a non-profit
+  that welcomes any website. It is often busy. Then the OpenFreeMap tiles answer instead, with the same trails and
+  places from OpenStreetMap, but no phone numbers or trail ratings, and hotels only within a few kilometres. The main
+  Overpass server is not used, because it discourages websites and requires an e-mail address on them.
+- Open-Meteo, the satellite map and the light pollution atlas are free for **non-commercial** use only. Do not add advertising or payments while
+  using them.
+
