@@ -62,3 +62,13 @@ of the National Weather Service at ten hikes over three days: temperatures diffe
 mostly on the cold side. Gusts could be far too low on exposed summits, which is why the official wind is used wherever
 it is stronger. Outside the United States there is no such correction.
 
+## Known limits
+
+- It is a planning aid. Trail damage and ice are not known anywhere, and closures only for US national parks.
+- A road or trail is marked closed when a park notice names it, even if only a part is closed.
+- Conditions describe today. Only the forecast looks ahead.
+- Records of tribal land can be incomplete. No note does not prove open access.
+- Permits outside the US national parks are only known for a few of the well-known hikes, and rules change.
+- The state of the ground is estimated from the weather model. Where a USDA snow station is near, its measurement is shown.
+- Trail details are as good as OpenStreetMap.
+- Light pollution is from 2015. It lies within one Bortle class at 28 of 30 places whose class is widely reported.
