@@ -82,6 +82,18 @@ export function Agreement({ theme }: { theme: Theme }) {
           <Button primary disabled={!isChecked} onClick={agree} className="mt-4 min-h-12 w-full">
             Agree and enter
           </Button>
+          <p className="text-soft mt-3 text-center text-[13px]">
+            You can also view the code on{" "}
+            <a
+              href="https://github.com/faiz-m-shaikh/TrailSight"
+              target="_blank"
+              rel="noreferrer"
+              className="underline"
+            >
+              GitHub
+            </a>
+            .
+          </p>
         </div>
       </div>
     </div>

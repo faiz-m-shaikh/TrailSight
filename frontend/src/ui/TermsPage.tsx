@@ -43,6 +43,18 @@ export function TermsPage() {
             </li>
           ))}
         </ol>
+        <p className="text-soft mt-10 text-[14px]">
+          You can also view the code on{" "}
+          <a
+            href="https://github.com/faiz-m-shaikh/TrailSight"
+            target="_blank"
+            rel="noreferrer"
+            className="underline"
+          >
+            GitHub
+          </a>
+          .
+        </p>
       </article>
     </main>
   );
