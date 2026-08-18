@@ -4,6 +4,7 @@ import { ArrowLeft } from "lucide-react";
 
 import { siteUrl } from "@/data/site";
 import { useApp } from "@/state/app";
+import { TermsLink } from "./TermsLink";
 
 const SOURCES: [what: string, who: string, terms: string, url: string][] = [
   [
@@ -267,6 +268,7 @@ export function SourcesTab() {
           Trail damage and ice are missing everywhere. Walking times are estimates. Plan here, then
           check with whoever manages the land.
         </p>
+        <TermsLink className="text-link mt-2 inline-block font-semibold" />
       </section>
     </article>
   );

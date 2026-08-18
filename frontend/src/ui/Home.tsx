@@ -18,6 +18,7 @@ import { openKnownHike, openTrail, reopen } from "./openTrail";
 import { Busy, Button, Problem, SkyIcon } from "./parts";
 import { Credit } from "./Photos";
 import { ScrollRow } from "./ScrollRow";
+import { TermsLink } from "./TermsLink";
 
 const [FIRST_SHOWN, MORE] = [6, 12];
 const TODAY_AGAIN_MS = 30 * 60_000;
@@ -41,6 +42,7 @@ export function Home() {
       <OwnRoute />
       <footer>
         <CheckFirst about="site" />
+        <TermsLink className="text-soft mt-1 inline-block py-1 text-[13px] underline" />
       </footer>
     </div>
   );

@@ -6,6 +6,7 @@ import { useRef, useState } from "react";
 import { useApp } from "@/state/app";
 import { useSettings, type Theme, type Units } from "@/state/settings";
 import { Choice } from "./parts";
+import { TermsLink } from "./TermsLink";
 import { useDismiss } from "./useDismiss";
 
 /** Units and appearance. Opens over the map, so it never covers the search or the panel. */
@@ -63,6 +64,7 @@ export function SettingsMenu() {
           >
             About and sources
           </button>
+          <TermsLink className="hover:bg-wash -mt-2! flex min-h-10 items-center rounded-xl px-2 text-[14px] font-semibold" />
         </section>
       )}
     </div>
