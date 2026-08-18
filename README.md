@@ -8,7 +8,7 @@ I'm a student and a hiking enthusiast, and whenever I plan a trip I end up going
 
 You search for a hike and get the forecast from the base to the summit, along with any closures, weather warnings, fires or avalanche danger around it. It also works out how long the hike would take at your pace and when you'd have to leave to be back before dark. It works for many trails all over the world, from famous ones like Half Dome and Everest Base Camp to small local paths.
 
-This is a passion project, and it isn't meant to recommend any hike, place or activity or tell you what you should do. It's there to help you learn about a trail, and how you use that is up to you. I'm not an expert in hiking, weather or safety, so please check the official sources before you head out.
+This is a passion project, and it isn't meant to recommend any hike, place or activity or tell you what you should do. It's there to help you learn about a trail, and how you use that is up to you. I'm not an expert in hiking, weather or safety, so please check the official sources before you head out. There's a longer [disclaimer](#disclaimer) at the bottom.
 
 ## A look around
 
@@ -117,3 +117,13 @@ Photos on the site come from Wikimedia Commons, and each one shows its author an
 - [Central Crater Tongariro](https://commons.wikimedia.org/wiki/File:Central_Crater_Tongariro.jpg) by Du Hugin Skulblaka, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)
 
 If you think something is credited wrong or shouldn't be here, please [open an issue](https://github.com/faiz-m-shaikh/TrailSight/issues) and I'll fix it or take it down.
+
+## Disclaimer
+
+I'm a student who's passionate about hiking, and I made TrailSight as a passion project. I'm not a guide, a ranger or a meteorologist, and nothing on it is me recommending a hike, a place or an activity. If a trail shows up on the site, is listed as popular or gets a good rating for the day, that's just information and it doesn't mean you should go or that it's safe. It's there for your own knowledge, and what you do with it is up to you.
+
+Hiking comes with real risks, even on trails that look easy, and conditions can change a lot faster than a website does. Some of what you see here may be out of date, incomplete or wrong, so please don't use it to navigate. Check with the people who manage the trail, bring a real map and proper gear, and turn around if something doesn't feel right. You know best what you're ready for.
+
+The same goes if you download, run or build on anything from here, including the code, the data and the GPX files. You're welcome to try it out, but it's all shared as is and using it is at your own risk. I do my best with it, but I can't promise that everything is right or take responsibility for what comes out of using it. If you share your own version, please keep the credits and let the people using it know about this too.
+
+The full details are in the [Terms of Use](frontend/src/core/terms.ts), which apply to using the site and to downloading anything from here. Visitors are asked to agree to them before the site opens. TrailSight isn't connected to the National Park Service or any of the other sources it uses, and none of them have checked or approved it.
