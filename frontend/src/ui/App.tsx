@@ -6,12 +6,14 @@ import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 
 import { WeatherProvider } from "@/map/WeatherProvider";
 import { useApp, usePick } from "@/state/app";
+import { hasAgreed, useAgreement } from "@/state/agreement";
 import { useSettings } from "@/state/settings";
 import { useTour } from "@/state/tour";
 import { useComparison } from "@/state/comparison";
 import { useRoute } from "@/state/route";
 import { keepSite } from "@/data/offline";
 import { siteUrl } from "@/data/site";
+import { Agreement } from "./Agreement";
 import { ShareMenu } from "./share";
 import { Home } from "./Home";
 import { Mark } from "./Mark";
@@ -36,16 +38,21 @@ const MapCanvas = dynamic(() => import("@/map/MapCanvas"), { ssr: false });
 
 const READING_PX = 60;
 
+/**
+ * Nothing of the site is there before someone has agreed to the terms, so there is nothing to get
+ * to by another address, a shared link or by taking the question off the screen.
+ */
 export function App() {
   const [ready, setReady] = useState(false);
   const theme = useTheme();
+  const isAgreed = useAgreement(hasAgreed);
   useEffect(() => {
     void Promise.all(
-      [useSettings, useRoute].map((store) => store.persist.rehydrate()),
+      [useSettings, useRoute, useAgreement].map((store) => store.persist.rehydrate()),
     ).then(() => setReady(true));
   }, []);
   if (!ready) return <noscript>TrailSight needs JavaScript to show its map.</noscript>;
-  return <Site theme={theme} />;
+  return isAgreed ? <Site theme={theme} /> : <Agreement theme={theme} />;
 }
 
 function Site({ theme }: { theme: Theme }) {
